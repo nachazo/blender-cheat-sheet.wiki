@@ -1,6 +1,6 @@
 Listado de recursos gratuitos para Blender y 3D.
 
-## TEXTURAS
+## 🎨 TEXTURAS
 
 ### Sitios de texturas gratuitas
 
@@ -51,7 +51,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
-## ASSETS/MODELOS
+## 🗿 ASSETS/MODELOS
 
 ### Sitios SOLO de assets/modelos gratuitos
 
@@ -80,7 +80,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
-## ADD-ONS
+## ⚙️ ADD-ONS
 
 (En *cursiva*, add-ons <b>nativos</b> (built-in): simplemente activar desde Preferences → Add-ons).
 
@@ -283,7 +283,7 @@ Listado de recursos gratuitos para Blender y 3D.
 </details>
 &nbsp;
 
-## OTROS
+## 🖼️ OTROS
 
 ### IA, captura 3D, retopología y fotogrametria
 
