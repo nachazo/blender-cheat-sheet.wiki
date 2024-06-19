@@ -1,4 +1,4 @@
-Listado de recursos gratuitos para Blender y 3D
+Listado de recursos gratuitos para Blender y 3D.
 
 ## TEXTURAS
 
