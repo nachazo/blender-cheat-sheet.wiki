@@ -4,7 +4,8 @@ Lo interesante aquí es:
 - El _cheatsheet_: https://raw.githubusercontent.com/nachazo/blender-cheat-sheet/main/blender-cheat-sheet.pdf
 - El listado de recursos gratuitos: https://github.com/nachazo/blender-cheat-sheet/wiki/Recursos-gratuitos
 
-### Posibles cambios a futuro para cheatsheet, anotaciones, etc
+### Anotaciones, trucos, posibles cambios a futuro para cheatsheet etc
 
 - Uso de "lattice" en lugar de shrinkwrap (_Using the Lattice to deform high-poly meshes_): https://youtu.be/Kw-RRyAXumc?si=R6WgqEbA6ygCg6Ba&t=335
 - Uso de displacement para generar decoraciones/patrones: https://www.youtube.com/watch?v=iv4ka8uax6A
+- Uso de ivygen: https://www.youtube.com/watch?v=MVVeQD59T5g
