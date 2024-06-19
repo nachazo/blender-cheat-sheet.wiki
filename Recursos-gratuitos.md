@@ -29,7 +29,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [Texture Ninja](https://texture.ninja/) | `5` | CC0 | ~5.000 | No | No | No | Mucha cantidad, poca calidad, no PBR |
 | [Texture Box](https://texturebox.com/free) | `5` | Gratis, NO uso comercial | ~133 | No | No | Sí | Algunos terrazos interesantes |
 | [BlendSwap](https://www.blendswap.com/blends/category/21) | `4` | CC0 y CC-By | ~? | Sí  | No | No | Poco ordenado, materiales/assets/escenas sueltos antiguos |
-| [textures.com](https://www.textures.com/free) | `4` | De pago | ~1.300 free | Sí | Sí | Sí | Ya no tiene parte gratis. Lo poco gratis, sí uso comercial |
+| [textures.com](https://www.textures.com/free) | `?` | De pago | ~1.300 free | Sí | Sí | Sí | Ya no tiene parte gratis. Lo poco gratis, sí uso comercial |
 
 &nbsp;
 
