@@ -18,8 +18,8 @@ Listado de recursos gratuitos para Blender y 3D.
 | [cgbookcase.com](https://www.cgbookcase.com) | `7` | CC0 | ~530 | No  | No | No | - |
 | [TextureCan](https://www.texturecan.com) | `7` | CC0 | ~600 | No  | No | Sí | - |
 | [Quixel Megascans](https://quixel.com/megascans/home?category=surface) | `?` | Gratis. Licencia solo para Unreal. Fuera, de pago | ~10.000 | **Sí** (top) | No | No | Fuera de Unreal Engine **necesita licencia de pago** (19$/mes?) |
+| [HDRMaps](https://hdrmaps.com/freebies/) | `6` | CC-CBY | ~200 | No | **Sí** | No | Interesantes HDRi maps. Tiene add-on |
 | [LotPixel](https://www.lotpixel.com) | `6` | Parte gratis, sí uso comercial | ~1.300 free | No (ninguno gratis) | No | No | - |
-| [HDRMaps](https://hdrmaps.com/freebies/) | `6` | CC-CBY | ~200 | No | Sí | No | Interesantes HDRi maps. Tiene add-on |
 | [PBR Materials](https://pbrmaterials.com/) | `6` | CC0 | ~200 free | No | No | No | - |
 | [CGAxis](https://cgaxis.com/all-access/?ep-tax-assets=7273) | `6` | Royalty free license | ~100 free | No | No | Sí | Parte gratis pequeña |
 | [CGMood](https://cgmood.com) | `6` | Gratis, no especifica uso comerical | ~320 free | Sí | No | No | Principalmente arquitectura |
