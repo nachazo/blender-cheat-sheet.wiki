@@ -8,16 +8,16 @@ Listado de recursos gratuitos para Blender y 3D.
 
 | *Sitio* | *Nota* | *Licencia* | *Nº texturas* | *Assets* | *HDRi* | *sbsar* | *Otros* | 
 | -       | :---:  | -          | -             | :---:    | :---:  | :---:   | -       |
-| [BlenderKit](https://www.blenderkit.com/) | `8` | Royalty free y CC0 | ~10.000 | **Sí** (top) | Sí | No | Requiere **Blender add-on** |
+| [BlenderKit](https://www.blenderkit.com/) | `8` | Royalty free y CC0 | ~10.000 | **Sí** ⭐️ | Sí | No | Requiere **Blender add-on** |
 | [AmbientCG](https://ambientcg.com/) | `8` | CC0 | ~2.300 | No | Sí | Sí | [Add-on no oficial](https://github.com/strike-digital/asset_bridge) (*Asset Bridge*) |
 | [Substance 3D Community Assets](https://substance3d.adobe.com/community-assets?assetType=substanceMaterial) | `8` | Gratis, sí uso comercial | ~1.200 free | No (pocos) | No | Todos | Necesita Substance 3D o usar [**add-on para Blender**](https://substance3d.adobe.com/plugins/substance-in-blender/)|
-| [Poly Haven](https://polyhaven.com/) | `7` | CC0 | ~420 | No | Sí (top) | No | [Add-on no oficial](https://github.com/strike-digital/asset_bridge) (*Asset Bridge*) |
+| [Poly Haven](https://polyhaven.com/) | `7` | CC0 | ~420 | No | Sí ⭐️ | No | [Add-on no oficial](https://github.com/strike-digital/asset_bridge) (*Asset Bridge*) |
 | [MaterialX Library AMD](https://matlib.gpuopen.com) | `7` | MIT (Dominio público) | ~450 | No | No | No | - |
 | [3dassets.one](https://3dassets.one) | `7` | Meta buscador | ~ | **Sí** | Sí | Sí | Meta buscador |
 | [sharetextures](https://www.sharetextures.com/) | `7` | CC0 | ~1.475 | No (pocos) | No | No | - |
 | [cgbookcase.com](https://www.cgbookcase.com) | `7` | CC0 | ~530 | No  | No | No | - |
 | [TextureCan](https://www.texturecan.com) | `7` | CC0 | ~600 | No  | No | Sí | - |
-| [Quixel Megascans](https://quixel.com/megascans/home?category=surface) | `?` | Gratis. Licencia solo para Unreal. Fuera, de pago | ~10.000 | **Sí** (top) | No | No | Fuera de UE **necesita licencia de pago** (19$/mes?) |
+| [Quixel Megascans](https://quixel.com/megascans/home?category=surface) | `?` | Gratis. Licencia solo para Unreal. Fuera, de pago | ~10.000 | **Sí** (top) | No | No | Fuera de Unreal Engine **necesita licencia de pago** (19$/mes?) |
 | [LotPixel](https://www.lotpixel.com) | `6` | Parte gratis, sí uso comercial | ~1.300 free | No (ninguno gratis) | No | No | - |
 | [HDRMaps](https://hdrmaps.com/freebies/) | `6` | CC-CBY | ~200 | No | Sí | No | Interesantes HDRi maps. Tiene add-on |
 | [PBR Materials](https://pbrmaterials.com/) | `6` | CC0 | ~200 free | No | No | No | - |
@@ -41,7 +41,7 @@ Listado de recursos gratuitos para Blender y 3D.
   * *Aplicación **gratuita** que facilita la conversión de imágenes en mapas de texturas y materiales PBR (Physically Based Rendering) para su uso en entornos 3D.*
 
 * **Quixel Mixer**: https://quixel.com/mixer
-  * *Herramienta de edición de materiales y texturas que permite a los usuarios crear y personalizar materiales fotorealistas de manera intuitiva. De Epic Games (UE). La **licencia** de SUS materiales es la misma que Megascans, si no los usas, **gratis**.*
+  * *Herramienta de edición de materiales y texturas que permite a los usuarios crear y personalizar materiales fotorealistas de manera intuitiva. De Epic Games (Unreal Engine). La **licencia** de SUS materiales es la misma que Megascans, si no los usas, es **gratis**.*
 
 * **Adobe Substance 3D**: https://www.adobe.com/es/creativecloud/3d-ar.html
   * *Suite de herramientas líder en la industria para la creación de materiales, texturas y modelos 3D de alta calidad. **DE PAGO**.*
@@ -49,7 +49,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **ArmorLab & ArmorPaint**: https://armorlab.org & https://armorpaint.org
   * *Herramientas de creación y pintura de texturas PBR (Physically Based Rendering) desarrolladas por Armory, que permiten a los usuarios diseñar y texturizar modelos 3D con gran detalle y realismo. **Gratis compilando** desde código fuente: [uno](https://github.com/armory3d/armortools/tree/main/armorlab) y [dos](https://github.com/armory3d/armortools/tree/main/armorpaint)*
  
-* Alternativas gratuitas open soruce a Photoshop para edición de imagen (también texturas): [krita](https://krita.org/es), [GIMP](https://www.gimp.org), [paint.net](https://www.getpaint.net), [Inkscape](https://inkscape.org/es/)
+* Alternativas gratuitas _open source_ a Photoshop para edición de imagen (también texturas): [krita](https://krita.org/es), [GIMP](https://www.gimp.org), [paint.net](https://www.getpaint.net), [Inkscape](https://inkscape.org/es/)
 
 &nbsp;
 
@@ -62,17 +62,17 @@ Listado de recursos gratuitos para Blender y 3D.
 | [Sketchfab](https://sketchfab.com/) | `9` | Varias, hay de pago, CC-BY, etc | ~740.000 | Tiene [add-on para Blender](https://github.com/sketchfab/blender-plugin/releases) |
 | [BlenderKit](https://www.blenderkit.com/) | `8` | Royalty free y CC0 | ~10.000 | Requiere **Blender add-on** |
 | [cgtrader](https://www.cgtrader.com/free-3d-models) | `8` | Gratis, royalty free | ~9.000 | De todo |
-| [The Plant Library](https://blendermarket.com/products/the-plant-library) + [Biome Reader](https://www.geoscatter.com/download.html#biome-reader) | `8` | Gratis, royalty free | ~170 | Vegetación. Tiene [add-on Biome Reader](https://www.geoscatter.com/download.html#biome-reader) |
-| [Gscatter](https://store.gscatter.com/assets) | `8` | Gratis, sí uso comercial | 200 | Vegetación. Tiene [add-on para Blender](https://store.gscatter.com/account/gscatter) |
+| [The Plant Library](https://blendermarket.com/products/the-plant-library) + [Biome Reader](https://www.geoscatter.com/download.html#biome-reader) | `8` | Gratis, royalty free | ~170 | 🌳 Vegetación. Tiene [add-on Biome Reader](https://www.geoscatter.com/download.html#biome-reader) |
+| [Gscatter](https://store.gscatter.com/assets) | `8` | Gratis, sí uso comercial | 200 | 🌳 Vegetación. Tiene [add-on para Blender](https://store.gscatter.com/account/gscatter) |
 | [Thangs](https://thangs.com) | `8` | Varias, hay CC0 | ~? Multisitio | Tiene [add-on para Blender](https://github.com/physna/thangs-blender-addon/releases) |
-| [JangaFX Free VDB](https://www.jangafx.com/software/embergen/download/free-vdb-animations/) | `8` | CC0 | 15 | Nubes, fuego, humo... en formato VDB |
+| [JangaFX Free VDB](https://www.jangafx.com/software/embergen/download/free-vdb-animations/) | `8` | CC0 | 15 | ☁️ Nubes, fuego, humo... en formato VDB |
 | [Turbosquid](https://www.turbosquid.com) | `8` | Varias, hay free | ~? | - |
 | [The Base Mesh](https://www.thebasemesh.com/) | `7` | CC0 | ~1.000 | Modelado básico, sin texturas |
 | [Three D Scans](https://threedscans.com) | `7` | Libre | ~? | Escaneos de estatuas museos |
 | [Free3D](https://free3d.com/3d-models/) | `7` | Varias, hay free | ~10.000 | - |
-| [Clara.io](https://clara.io/library) | `7` | Dominio público o CC | ~100.000 | - |
 | [MyMiniFactory](https://www.myminifactory.com) | `7` | Varias, CC-BY, no comercial, de pago, etc | ~? | Sobretodo impresión 3D de juegos de mesa |
 | [3DExport](https://es.3dexport.com/free-3d-models) | `7` | Gratis, royalty free | ~13.000 | De todo un poco |
+| [Clara.io](https://clara.io/library) | `6` | Dominio público o CC | ~100.000 | No mucha calidad |
 | [wolfstudio.io Furniture](https://wolfstudio.io/assets/) | `6` | CC0 | ~60 | Muebles de hogar buenos |
 | [poly.piza](https://poly.pizza/) | `6` | Varias, hay CC-BY, CC0, etc | ~9.400 | Modelos low poly |
 | [Archive3D](https://archive3d.net/) | `6` | Gratis | ~7.200 | Sobretodo arquitectura |
@@ -91,21 +91,21 @@ Listado de recursos gratuitos para Blender y 3D.
   <summary>💡 <b>QoL (calidad de vida)</b></summary>
 &nbsp;
 
- - ⭐️ *Extra Objects*: Más formas y tipos de objeto como base de modelados.
+ - ⭐️ *Extra Objects*: Más formas y tipos de objeto, como base de modelados.
  - ⭐️ *Tissue*: Para aplicar un objeto sobre otro (para hacer patrones p.ej.) sustituyendo o superponiendo a su geometría de forma sencilla.
  - ⭐️ *Loop Tools*: Opciones extra cuando tienes un loop seleccionado.
  - *Bool Tool*: Herramientas más rápidas para aplicar y usar booleanas.
  - *Copy Attributes Menu*: Al copiar objetos, más opciones para copiar-pegar distintos atributos (modificadores, escala...).
  - ⭐️ *Align Tools*: Alinea los objetos seleccionados respecto al objeto activo.
- - *3D Navigation*: Herramientas de navegación comunes y emula los atajos del teclado numérico.
+ - *3D Navigation*: Herramientas de navegación comunes y emulación de los atajos del teclado numérico.
  - ⭐️ [UV Squares](https://github.com/Radivarig/UvSquares): Corrige el mapeado UV en zonas curvas.
  - [Unwrap Me](https://github.com/3e33/UnwrapMe): Para generar mapeados UV con mejores marcas ([descripción](https://blendermarket.com/products/unwrap-me)).
  - ⭐️ [Set Origin](https://emilsvfx.gumroad.com/l/cidqwp): Cambia el origen del objeto de forma más rápida.
  - [Drop It](https://andreasaust.gumroad.com/l/drop_it): Tan sencillo como dejar "caer" objetos por colisión hacia "el suelo".
  - [Dynamic Radial Arrays](https://ethansubblue.gumroad.com/l/DynamicRadialArray): Arrays circulares/radiales desde el punto de origen fáciles.
- - ⭐️ [Align and Distribute](https://amanbairwal.gumroad.com/l/AlignAndDistribute): De forma sencilla ordena, alinea y distribuye objetos.
- - [Select Sim](https://kushiro.gumroad.com/l/smjsbe): Selecciona caras o vertices "similares" (selecciona más rápido).
- - [Easy Lattice](https://blenderaddons.store/b/easy-lattice-modifier): Facilita la transformación del modelado por zonas.
+ - ⭐️ [Align and Distribute](https://amanbairwal.gumroad.com/l/AlignAndDistribute): De forma sencilla ordena, alinea y re-distribuye objetos (más opciones que *Align Tools*).
+ - [Select Sim](https://kushiro.gumroad.com/l/smjsbe): Selecciona caras o vertices "similares" (para seleccionar más rápido).
+ - [Easy Lattice](https://blenderaddons.store/b/easy-lattice-modifier): Facilita la transformación del modelado diviendo por zonas el objeto.
 </details>
 &nbsp;
 
@@ -113,7 +113,7 @@ Listado de recursos gratuitos para Blender y 3D.
   <summary>🎨 <b>Materiales y assets</b></summary>
 &nbsp;
 
- - ⭐️ *Node Wrangler*: Amplía funcionalidades de nodos en Shaders (materiales).
+ - ⭐️ *Node Wrangler*: Amplía funcionalidades de los nodos en Shaders (materiales).
  - *Node Arrange*: Para ordenar nodos de shading.
  - ⭐️ *Material Utilities*: Añade opciones de gestión en materiales y limpieza duplicados.
 
@@ -123,7 +123,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ [Asset Bridge](https://github.com/strike-digital/asset_bridge): Add-on no oficial para utilizar materiales de AmbientCG y PolyHaven.
  - ⭐️ [Sketchfab](https://github.com/sketchfab/blender-plugin/releases): Colección de miles de assets/modelos.
  - [Thangs](https://github.com/physna/thangs-blender-addon/releases): Colección de miles de assets/modelos.
- - ⭐️ [Substance 3D Community Assets](https://substance3d.adobe.com/community-assets?assetType=substanceMaterial): Para utilizar las texturas/materiales de Substance 3D.
+ - ⭐️ [Substance 3D add-on for Blender](https://www.adobe.com/products/substance3d/plugins/substance-in-blender.html): Para utilizar las texturas/materiales de Substance 3D (*sbsar*) en Blender.
  - [Sanctus Library](https://blendermarket.com/products/sanctus-library-addon---procedural-shaders-collection-for-blender): Pack que, en la versión gratis, tiene texturas procedurales y generadores interesantes.
  - [Baga Pie](https://blendermarket.com/products/bagapie-assets): La versión gratis trae herramientas y generadores simples.
  - [Engon](https://blendermarket.com/products/engon/): Otra libería que tiene materiales y assets (con algunos paquetes gratis).
