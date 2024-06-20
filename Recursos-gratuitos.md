@@ -337,7 +337,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 ## 🖼️ OTROS
 
-### ● IA, captura 3D, retopología y fotogrametria
+### ● IA, captura 3D, retopología y fotogrametría
 
 * **Polycam**: https://poly.cam - *Herramientas IA online para generar modelos 3D simples, capturas 3D y trabajo con texturas.* 
 * **lumalabs**: https://lumalabs.ai - *Herramientas IA online para generar modelos 3D simples o capturas escenas con Gaussian Splating.*
