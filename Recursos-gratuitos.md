@@ -2,7 +2,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 ## 🎨 TEXTURAS Y MATERIALES
 
-### Sitios de texturas gratuitas
+### ● Sitios de texturas gratuitas
 
 | *Sitio* | *Nota* | *Licencia* | *Nº texturas* | *Assets* | *HDRi* | *sbsar* | *Otros* | 
 | -       | :---:  | -          | -             | :---:    | :---:  | :---:   | -       |
@@ -33,7 +33,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
-### Aplicaciones de texturas
+### ● Aplicaciones de texturas
 
 * **Materialize**: https://boundingboxsoftware.com/materialize
   * *Aplicación **gratuita** que facilita la conversión de imágenes en mapas de texturas y materiales PBR (Physically Based Rendering) para su uso en entornos 3D.*
@@ -53,7 +53,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 ## 🗿 MODELOS Y ASSETS
 
-### Sitios SOLO de assets/modelos gratuitos
+### ● Sitios SOLO de assets/modelos gratuitos
 
 | *Sitio* | *Nota* | *Licencia* | *Nº assets/modelos* | *Otros* | 
 | -       | :---:  | -          | -                   | -       |
@@ -337,7 +337,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 ## 🖼️ OTROS
 
-### IA, captura 3D, retopología y fotogrametria
+### ● IA, captura 3D, retopología y fotogrametria
 
 * **Polycam**: https://poly.cam - *Herramientas IA online para generar modelos 3D simples, capturas 3D y trabajo con texturas.* 
 * **lumalabs**: https://lumalabs.ai - *Herramientas IA online para generar modelos 3D simples o capturas escenas con Gaussian Splating.*
@@ -372,7 +372,7 @@ Listado de recursos gratuitos para Blender y 3D.
  
 &nbsp;
 
-### Librerías de imagenes gratuitas
+### ● Librerías de imagenes gratuitas
 
 Para fondos, cielos, imagenes de referencia u otros.
 
@@ -382,7 +382,7 @@ Para fondos, cielos, imagenes de referencia u otros.
 
 &nbsp;
 
-### VFX
+### ● VFX
 
 * **ActionVFX**: https://www.actionvfx.com/collections/free-vfx/category
   * *Free footage for VFX.*
