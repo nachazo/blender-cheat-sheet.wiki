@@ -2,7 +2,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 - Puedes echar un ojo a la hoja de "trucos" y acciones rápidas (_cheat sheet_): **[blender-cheat-sheet.pdf](https://raw.githubusercontent.com/nachazo/blender-cheat-sheet/main/blender-cheat-sheet.pdf)**
 
-## 🎨 TEXTURAS Y MATERIALES
+## 🎨 **TEXTURAS Y MATERIALES**
 
 ### ● Sitios de texturas gratuitas
 
