@@ -18,7 +18,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [cgbookcase.com](https://www.cgbookcase.com) | `7` | CC0 | ~530 | No  | No | No | - |
 | [TextureCan](https://www.texturecan.com) | `7` | CC0 | ~600 | No  | No | Sí | - |
 | [Quixel Megascans](https://quixel.com/megascans/home?category=surface) | `?` | Gratis. Licencia solo para Unreal. Fuera, de pago | ~10.000 | **Sí** (top) | No | No | Fuera de Unreal Engine **necesita licencia de pago** (19$/mes?) |
-| [HDRMaps](https://hdrmaps.com/freebies/) | `6` | CC-CBY | ~200 | No | **Sí** | No | Interesantes HDRi maps. Tiene add-on |
+| [HDRMaps](https://hdrmaps.com/freebies/) | `6` | CC-BY | ~200 | No | **Sí** | No | Interesantes HDRi maps. Tiene add-on |
 | [LotPixel](https://www.lotpixel.com) | `6` | Parte gratis, sí uso comercial | ~1.300 free | No (ninguno gratis) | No | No | - |
 | [PBR Materials](https://pbrmaterials.com/) | `6` | CC0 | ~200 free | No | No | No | - |
 | [CGAxis](https://cgaxis.com/all-access/?ep-tax-assets=7273) | `6` | Royalty free license | ~100 free | No | No | Sí | Parte gratis pequeña |
@@ -30,7 +30,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [3D Textures](https://3dtextures.me) | `5` | CC0 | ~800 | No | No | No | No mucha calidad |
 | [Texture Ninja](https://texture.ninja/) | `5` | CC0 | ~5.000 | No | No | No | Mucha cantidad, poca calidad, no PBR |
 | [Texture Box](https://texturebox.com/free) | `5` | Gratis, NO uso comercial | ~133 | No | No | Sí | Algunos terrazos interesantes |
-| [BlendSwap](https://www.blendswap.com/blends/category/21) | `4` | CC0 y CC-By | ~? | Sí  | No | No | Poco ordenado, materiales/assets/escenas sueltos antiguos |
+| [BlendSwap](https://www.blendswap.com/blends/category/21) | `4` | CC0 y CC-BY | ~? | Sí  | No | No | Poco ordenado, materiales/assets/escenas sueltos antiguos |
 | [textures.com](https://www.textures.com/free) | `?` | De pago | ~1.300 free | Sí | Sí | Sí | Ya no tiene parte gratis. Lo poco gratis, sí uso comercial |
 
 &nbsp;
