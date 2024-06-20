@@ -305,10 +305,6 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
- - [Parallax Occlusion Nodesetup](https://mrrolord.gumroad.com/l/BlenderPOM): Otra forma de generar geometria con displacement y normals.
-
-&nbsp;
-
  - [Edge Damage Modifier](https://bbbn19.gumroad.com/l/ildyzs): Geonode para generar daños en bordes de objetos.
  - [Erode It](https://blendermarket.com/products/erode-it): Otra para añadir daños a bordes de objetos en un click.
  - ⭐️ [Grungit](https://abdoubouam.gumroad.com/l/grungit): Añade suciedad y óxido en un click.
@@ -327,13 +323,14 @@ Listado de recursos gratuitos para Blender y 3D.
 
  - [Mesh Tension](https://github.com/chiragraman/mesh-tension): Modificador para replicar "tensión" y arrugas en zonas comprimidas por fuerza de un objeto.
  - [KH Memory](https://www.youtube.com/watch?v=6kLQPC2B_qc): Algunas herramientas para limpiar memoria y alternar entre high poly y low poly.
- - [Bystedts cloth builder](https://3dbystedt.gumroad.com/l/bystedtsClothBuilder): Ayuda a generar el efecto de la ropa.
+ - [Bystedts cloth builder](https://3dbystedt.gumroad.com/l/bystedtsClothBuilder): Ayuda a generar el efecto de forma de la ropa.
 
 &nbsp;
 
  - ⭐️ [Digital Lens Dirt Pack](https://hellfx.gumroad.com/l/digitallensdirt): Añade de forma sencilla un efecto de suciedad de lente.
  - [Free Welder Objects](https://blender-addons.gumroad.com/l/free_welder_generator): "Mezcla" objetos de forma "natural" añadiendo un efecto de reborde en las uniones.
  - [MACHIN3tools](https://github.com/nessaki/MACHIN3tools): Paquete de herramientas para modelado avanzado en más detalle (versión 2021 gratis, [info de pago](https://machin3.gumroad.com/l/MACHIN3tools)).
+ - [Parallax Occlusion Nodesetup](https://mrrolord.gumroad.com/l/BlenderPOM): Otra forma de generar geometria con displacement y normals.
 </details>
 &nbsp;
 
