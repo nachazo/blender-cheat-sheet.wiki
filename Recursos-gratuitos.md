@@ -11,7 +11,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [BlenderKit](https://www.blenderkit.com/) | `8` | Royalty free y CC0 | ~10.000 | **Sí** ⭐️ | Sí | No | Requiere **Blender add-on** |
 | [AmbientCG](https://ambientcg.com/) | `8` | CC0 | ~2.300 | No | Sí | Sí | [Add-on no oficial](https://github.com/strike-digital/asset_bridge) (*Asset Bridge*) |
 | [Substance 3D Community Assets](https://substance3d.adobe.com/community-assets?assetType=substanceMaterial) | `8` | Gratis, sí uso comercial | ~1.200 free | No (pocos) | No | Todos | Necesita Substance 3D o usar [**add-on para Blender**](https://substance3d.adobe.com/plugins/substance-in-blender/)|
-| [Poly Haven](https://polyhaven.com/) | `7` | CC0 | ~420 | No | Sí ⭐️ | No | [Add-on no oficial](https://github.com/strike-digital/asset_bridge) (*Asset Bridge*) |
+| [Poly Haven](https://polyhaven.com/) | `7` | CC0 | ~420 | No | Sí⭐️ | No | [Add-on no oficial](https://github.com/strike-digital/asset_bridge) (*Asset Bridge*) |
 | [MaterialX Library AMD](https://matlib.gpuopen.com) | `7` | MIT (Dominio público) | ~450 | No | No | No | - |
 | [3dassets.one](https://3dassets.one) | `7` | Meta buscador | ~ | **Sí** | Sí | Sí | Meta buscador |
 | [sharetextures](https://www.sharetextures.com/) | `7` | CC0 | ~1.475 | No (pocos) | No | No | - |
@@ -143,10 +143,13 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
  
+ - ⭐️ [DeepBump](https://github.com/HugoTini/DeepBump): Genera mapa de normales, displacement, etc desde la textura de color en un click.
  - [Anti-Seam](https://thatimster.gumroad.com/l/juLNpq): Elimina bordes repetitivos en texturas.
- - ⭐️ [DeepBump](https://github.com/HugoTini/DeepBump): Genera mapa de normales, displacement, etc desde la textura de color.
  - [Dream Textures](https://github.com/carson-katri/dream-textures): Integra la IA Stable Diffusion para crear texturas, upscale, etc (se ejecuta en local).
- - [DT2DB](https://amanbairwal.gumroad.com/l/dt2db): Combinado con Dream Textures para que no solo sea textura de imagen, si no PBR.
+ - [DT2DB](https://amanbairwal.gumroad.com/l/dt2db): Combinado con Dream Textures, sirve para que no solo sea textura de imagen, si no PBR.
+
+&nbsp;
+
  - [Easy PBR](https://codeofart.gumroad.com/l/EasyPBR): Algunas facilidades para manejar texturas PBR (y bakear).
  - [Auto-bake Tools](https://github.com/GarikDog/autobake_tools): Bakeo fácil de texturas.
  - ⭐️ [Bystedts Blender Baker](https://3dbystedt.gumroad.com/l/JAqLT): Otra para gestionar el bakeo de texturas.
@@ -154,7 +157,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
- - [MakeHuman MPFB](http://www.makehumancommunity.org/): Aplicación gratuita con integración en Blender para hacer modelados humanos de calidad mediana.
+ - [MakeHuman MPFB](http://www.makehumancommunity.org/): Aplicación gratuita con integración en Blender para hacer modelados humanoides de calidad media.
  - [MB-Lab](https://mb-lab-community.github.io/MB-Lab.github.io/): Creación de modelos humanoides.
  - [Daz3D](https://www.daz3d.com/): Software de terceros para crear personajes. Permite exportar e importar a Blender.
  - [Home Builder 3](https://creativedesigner3d.com/2023/03/03/home-builder-3/): Herramienta de arquitectura para diseño de interiores de viviendas.
@@ -165,9 +168,9 @@ Listado de recursos gratuitos para Blender y 3D.
   <summary>🌳 <b>Terreno y vegetación</b></summary>
 &nbsp;
  
- - *ANT Landscape*: Para hacer terrenos sencillos.
- - ⭐️ [The Plant Library](https://blendermarket.com/products/the-plant-library) + [Biome Reader](https://www.geoscatter.com/download.html#biome-reader): Add-on para vegetación y entorno.
- - ⭐️ [Gscatter](https://store.gscatter.com/account/gscatter): Add-on para vegetación y entorno.
+ - *ANT Landscape*: Para generar terrenos sencillos.
+ - ⭐️ [The Plant Library](https://blendermarket.com/products/the-plant-library) + [Biome Reader](https://www.geoscatter.com/download.html#biome-reader): Add-on para vegetación, biomas y entorno natural.
+ - ⭐️ [Gscatter](https://store.gscatter.com/account/gscatter): Add-on para vegetación, biomas y entorno natural.
  - [Vegeta](https://cgcool.gumroad.com/l/wwxpyf): Añade vegetación sencilla en objetos, simple.
  - [Gaea](https://quadspinner.com/download): Software para generar entornos naturales, que luego se puede utilizar en Blender ([otro](https://www.world-machine.com/)).
 
@@ -175,25 +178,25 @@ Listado de recursos gratuitos para Blender y 3D.
  
  - [Real Terrain](https://maroc777772.gumroad.com/l/iznvi): Genera terreno, 35 tipos diferentes.
  - [Auto-Terrainer](https://unicornhunter.gumroad.com/l/AutoTerrainer): Generación simple y sencilla de terreno.
- - [e-on software](https://es-la.bentley.com/software/e-on-software-free-downloads/): Varios softwares de terceros para vegetación y entorno (eran de pago y ahora son gratis).
+ - [e-on software](https://es-la.bentley.com/software/e-on-software-free-downloads/): Varios softwares de terceros para vegetación y entorno (eran de pago y ahora son gratis) para luego importar en Blender.
  - [Natural Set](https://chuckcg.gumroad.com/l/joGTC): Sistema sencillo de vegetación, configurable y con zonas de calor.
 
 &nbsp;
 
- - ⭐️ [Blender GIS](https://github.com/domlysz/BlenderGIS): Obtiene terreno con relieve directamente de servicios de satélite/mapas.
- - [Blender OSM](https://prochitecture.gumroad.com/l/blender-osm): Obtiene terreno con relieve directamente de servicios de satélite/mapas.
+ - [Blender GIS](https://github.com/domlysz/BlenderGIS): Obtiene terreno con relieve directamente de servicios de satélite/mapas.
+ - [Blosm for Blender](https://prochitecture.gumroad.com/l/blender-osm): Obtiene terreno con relieve directamente de servicios de satélite/mapas.
 
 &nbsp;
 
- - [Ivy Gen](https://abaga.gumroad.com/l/ivygen): Geometry node para generar hiedras, musgo, etc.
- - [Ivy Generator Pro](https://maroc777772.gumroad.com/l/IvyGeneratorPro): Otro para generar hiedras de forma fácil.
+ - [Ivy Gen](https://abaga.gumroad.com/l/ivygen): Geometry node para generar hiedras, musgo, etc sobre objetos.
+ - [Ivy Generator Pro](https://maroc777772.gumroad.com/l/IvyGeneratorPro): Otro para generar hiedras de forma fácil sobre objetos.
 
 &nbsp;
 
  - [GBH Tool](https://gixo.gumroad.com/l/GBHTool): Herramientas avanzadas para pelo.
- - [Geometry Nodes Hair Generator](https://xeofrios.gumroad.com/l/gnhair): Geometry Node para añadir pelo pintando.
+ - [Geometry Nodes Hair Generator](https://xeofrios.gumroad.com/l/gnhair): Geometry node para añadir pelo, marcando con pincel.
  - [Rock Generator Blender Geometry Nodes](https://blenderaddons.store/b/rock-generator-blender-geometry-nodes): Generador de rocas.
- - [Free Stair Generator Blender Geometry Node](https://blenderaddons.store/b/free-stair-generator-blender-geometry-node): Generador de escaleras (opciones, etc).
+ - [Free Stair Generator Blender Geometry Node](https://blenderaddons.store/b/free-stair-generator-blender-geometry-node): Generador de escaleras (nº de escalones, tamaños, etc).
 </details>
 &nbsp;
 
@@ -201,7 +204,7 @@ Listado de recursos gratuitos para Blender y 3D.
   <summary>🌥️ <b>Iluminación, nubes, ambientación y detalles</b></summary>
 &nbsp;
 
-  - ⭐️ *Dinamic Sky*: Gestiona luz ambiente, cielo y nubles con pocas opciones pero rápido.
+  - ⭐️ *Dinamic Sky*: Gestiona luz ambiente, cielo y nubles, con pocas opciones pero rápido.
   - ⭐️ [Easy HDRI](https://codeofart.gumroad.com/l/EasyHDRI): Ayuda a la gestión de iluminación HDRi.
   - [Gaffer](https://github.com/gregzaal/Gaffer): Gestión rápida de iluminación y HDRi.
 
@@ -216,14 +219,13 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
-  - [Dust Particles+](https://blendermarket.com/products/dust-particles): Añade partículas de forma sencilla.
-  - [Bird Generator Setup](https://blenderesse.gumroad.com/l/birdgenerator): Para generar pájaros (por ejemplo de fondo).
+  - [Dust Particles+](https://blendermarket.com/products/dust-particles): Añade partículas en suspensión de forma sencilla.
+  - [Bird Generator Setup](https://blenderesse.gumroad.com/l/birdgenerator): Para generar aves (por ejemplo como decoración de fondo).
   - [Cobweb Generator](https://vicube-animation.com/free-assets/geometry-nodes/): Para generar telas de araña.
+  - [wolfstudio.io Generators](https://wolfstudio.io/assets/): Pack de generadores (fuego, partículas, enredaderas, rayos, etc).
   - [Light Painter](https://github.com/semagnum/light-painter): Genera iluminación pintando por zonas.
   - [Blender QLE](https://github.com/don1138/blender-qle): Genera un ambiente de iluminación rápido, en un click.
-  - [wolfstudio.io Generators](https://wolfstudio.io/assets/): Pack de generadores (fuego, partículas, enredaderas, rayos, etc).
   - [Screen Space Global Illumination for Eevee](https://n0451.gumroad.com/l/PgyXc): Mejora la iluminación en el renderizador Eevee.
-  - [Procedural Cloudscape Generation](https://blenderartists.org/t/procedural-cloudscape-generation-in-cycles-now-eevee/694700): Archivo .blend con un generador procedural de nubes.
 </details>
 &nbsp;
 
@@ -232,24 +234,24 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
   - ⭐️ *Real Snow*: Para añadir nieve de forma sencilla.
-  - [Alt Tab Easy Fog 2](https://blendermarket.com/products/alt-tab-easy-fog2/): Nieblas, un par gratis ([versión anterior](https://blendermarket.com/products/alt-tab-easy-fog)).
-  - [Dynamic Rain](https://cgcool.gumroad.com/l/lxmii): Genera lluvia (sin charcos).
-  - [Rain Generator](https://jepe.gumroad.com/l/raingenerator): Genera lluvia.
-  - [Rainy Window Shader](https://blueinversion.gumroad.com/l/ZXBOB): Genera efecto de gotas de agua.
-  - [Alt Tab Ocean & Water](https://blendermarket.com/products/alt-tab-water): Genera océanos y zonas de agua.
-  - [Underwater Surface Caustics](https://smouse.gumroad.com/l/dztcdm): Para generar efecto bajo el agua.
-  - [Liquid Bubble Addon](https://maroc777772.gumroad.com/l/Liquid-Bubble-Addon): Para generar líquidos.
-  - [Dynamic Stylized Water](https://dnslv.gumroad.com/l/dynwaterGN): Geometry node para generar agua.
-
-&nbsp;
-
   - [Snow + Procedural Ice Generator](https://blendermarket.com/products/free-snow/): Para generar nieve y hielo en superificies.
   - [Snowify](https://ninodefoq.gumroad.com/l/Snowify): Para generar nieve en superficies (comparar con el nativo).
 
 &nbsp;
 
-  - [Smoke Scatter](https://cgcool.gumroad.com/l/ybsfu): Genera humo de forma sencilla (¿sólo Eevee?).
-  - [Fire Scatter](https://cgcool.gumroad.com/l/xrwyo): Genera fuego de forma sencilla (¿sólo Eevee?).
+  - [Alt Tab Easy Fog 2](https://blendermarket.com/products/alt-tab-easy-fog2/): Nieblas, un par gratis ([versión anterior](https://blendermarket.com/products/alt-tab-easy-fog)).
+  - [Dynamic Rain](https://cgcool.gumroad.com/l/lxmii): Genera lluvia (sin efecto de charco).
+  - [Rain Generator](https://jepe.gumroad.com/l/raingenerator): Genera lluvia.
+  - [Rainy Window Shader](https://blueinversion.gumroad.com/l/ZXBOB): Genera efecto de gotas de agua y condensación.
+  - [Alt Tab Ocean & Water](https://blendermarket.com/products/alt-tab-water): Genera océanos y zonas de agua.
+  - [Underwater Surface Caustics](https://smouse.gumroad.com/l/dztcdm): Para generar efecto bajo el agua.
+  - [Liquid Bubble Addon](https://maroc777772.gumroad.com/l/Liquid-Bubble-Addon): Para generar líquidos.
+  - ⭐️ [Dynamic Stylized Water](https://dnslv.gumroad.com/l/dynwaterGN): Geometry node para generar masas de agua.
+
+&nbsp;
+
+  - ⭐️ [Smoke Scatter](https://cgcool.gumroad.com/l/ybsfu): Genera humo de forma sencilla.
+  - ⭐️ [Fire Scatter](https://cgcool.gumroad.com/l/xrwyo): Genera fuego de forma sencilla.
   - ⭐️ [Smoke & Fire FX](https://studio.blender.org/films/charge/gallery/?asset=6132): Efecto de fuego y humo con geometry nodes.
   - [Ultimate Lightning Pack](https://hellfx.gumroad.com/l/lightningpack): Genera rayos fácilmente.
   - [Blender Dynamic VFX](https://blendermarket.com/products/blender-dynamic-vfx---elemental-asset-pack): Otro pack con versión gratis para efectos de fuego, rayos, etc.
@@ -260,33 +262,33 @@ Listado de recursos gratuitos para Blender y 3D.
   <summary>🎥 <b>Animación y cámara</b></summary>
 &nbsp;
 
- - *Turnaround Camera*: Genera animación de camara rotando un objeto fácilmente.
+ - *Turnaround Camera*: Genera la animación de una camara rotando un objeto fácilmente.
  - ⭐️ *Rigify*: Rigs rápidos y automáticos.
  - [BoneDynamics Free](https://morelewd.gumroad.com/l/LhbhP): Mejora movimientos en bones.
- - [VirtuCamera](https://virtucamera.com/): Genera animaciones con videos.
- - [Real Camera](https://web.archive.org/web/20230506170743/https://3d-wolf.com/products/camera/): Añade opciones de control como si fuera una cámara real (exposición, etc).
  - [mixamo](https://www.adobe.com/products/substance3d/plugins/mixamo-in-blender.html): En un click, genera IK control rig y permite importar animaciones (de Adobe).
  - [BlenRig](https://blendermarket.com/products/blenrig): Mejoras en rigging.
 
 &nbsp;
 
- - [Wiggle 2](https://github.com/shteeve3d/blender-wiggle-2): Movimiento de wiggles más realista.
+ - [Wiggle 2](https://github.com/shteeve3d/blender-wiggle-2): Movimiento de wiggles más realista y con colisiones.
  - ⭐️ [Camera Shakify](https://github.com/EatTheFuture/camera_shakify): Añade un pequeño movimiento que dota de realismo a la cámara en una animación.
- - [Physics Dropper](https://blendermarket.com/products/physics-dropper): Replica físicas para colocar objetos (link gratis a github dentro).
+ - [Physics Dropper](https://blendermarket.com/products/physics-dropper): Replica físicas para colocar objetos (link a la [versión gratis a github](https://github.com/Ladypoly/Serpens-Bledner-Addons/tree/main/PhysicsDropper) en el texto).
 
 &nbsp;
 
- - ⭐️ [Right Mouse Navigation](https://github.com/SpectralVectors/RightMouseNavigation): Usa el walk/fly navigation con el botón derecho del ratón.
+ - ⭐️ [Right Mouse Navigation](https://github.com/SpectralVectors/RightMouseNavigation): Usa la navegación *walk/fly* de forma rápida pulsando el botón derecho del ratón.
 
 &nbsp;
 
- - [Camera Plane](https://extensions.blender.org/add-ons/lfs-camera-plane/): Para poner fondos de imagen detrás y orientado con la vista de cámara.
- - [fSpy](https://fspy.io/) + [add-on](https://github.com/stuffmatic/fSpy-Blender): Cuadra la perspectiva 3D de la cámara sobre un video, para añadir trabajo en 3D a un video.
+ - [Camera Plane](https://extensions.blender.org/add-ons/lfs-camera-plane/): Para poner fondos de imagen detrás y orientados a la vista de cámara.
+ - [VirtuCamera](https://virtucamera.com/): Genera animaciones replicando movimientos de cámara con un vídeo real.
+ - [Real Camera](https://web.archive.org/web/20230506170743/https://3d-wolf.com/products/camera/): Añade más opciones de control como si fuera una cámara real (exposición, etc).
+ - [fSpy](https://fspy.io/) + [add-on](https://github.com/stuffmatic/fSpy-Blender): Cuadra la perspectiva 3D de tu cámara sobre un video, para superponer/integrar trabajo en 3D a un video.
 
 &nbsp;
 
- - [Ragdoll](https://learn.ragdolldynamics.com/download/): Aplica físicas en tiempo real para tus animaciones (gratis no comercial).
- - [meshcapade](https://meshcapade.com/): Aplicación web para exportar animaciones sobre modelos (librería y generación).
+ - [Ragdoll](https://learn.ragdolldynamics.com/download/): Aplica físicas en tiempo real a tus animaciones (gratis no comercial).
+ - [meshcapade](https://meshcapade.com/): Aplicación web para exportar animaciones sobre modelos (librería y generación). Luego, importas en Blender.
 </details>
 &nbsp;
 
@@ -294,12 +296,12 @@ Listado de recursos gratuitos para Blender y 3D.
   <summary>🛠️ <b>Otros</b></summary>
 &nbsp;
 
- - *Images as Planes*: Método más sencillo para importar imagenes planas.
+ - *Images as Planes*: Método más sencillo/rápido para importar imagenes planas.
  - ⭐️ *Scatter Objects*: Permite distribuir un objeto sobre el espacio de otro, con distintas opciones.
  - *Cell Fracture*: Herramienta para fracturar/romper objetos.
  - [Super Fast Render 3](https://pidgeontools.gumroad.com/l/SuperFastRender): Opciones para optimizar tiempo de renderizado.
  - [Camera Cull Pro](https://blenderlabs.gumroad.com/l/cameracullprov2): Elimina los modelados fuera del marco de cámara de renderizado (optimiza tiempos).
- - [nView Live](https://github.com/semagnum/nview-live): Otra como la anterior, por si no funcionara alguna de las dos.
+ - [nView Live](https://github.com/semagnum/nview-live): Otra como la anterior.
 
 &nbsp;
 
@@ -316,25 +318,22 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
  - [Pixel Art rendering](https://lucasroedel.gumroad.com/l/pixel_art): Para renderizar en estilo pixel art.
+ - [Painterly Planes](https://blenderaddons.store/b/1gFPe): Aplica un efecto de pintura acrílica artística a los objetos.
  - [Image 2 Mesh](https://www.youtube.com/watch?v=cXnETy9wHp4): Genera geometría desde imagenes.
  - [RetopoFlow](https://github.com/CGCookie/retopoflow): Repotología (optimización de modelos) para Blender.
- - [JRemesh Tools](https://github.com/jayanam/jremesh-tools): Wrapper para la aplicación de repotología Instant Meshes.
+ - [JRemesh Tools](https://github.com/jayanam/jremesh-tools): Wrapper para la aplicación de repotología con [Instant Meshes](https://github.com/wjakob/instant-meshes).
 
 &nbsp;
 
- - [Mesh Tension](https://github.com/chiragraman/mesh-tension): Modificador para replicar "tensión" y arrugas en zonas comprimidas de un objeto.
+ - [Mesh Tension](https://github.com/chiragraman/mesh-tension): Modificador para replicar "tensión" y arrugas en zonas comprimidas por fuerza de un objeto.
  - [KH Memory](https://www.youtube.com/watch?v=6kLQPC2B_qc): Algunas herramientas para limpiar memoria y alternar entre high poly y low poly.
  - [Bystedts cloth builder](https://3dbystedt.gumroad.com/l/bystedtsClothBuilder): Ayuda a generar el efecto de la ropa.
 
 &nbsp;
 
  - ⭐️ [Digital Lens Dirt Pack](https://hellfx.gumroad.com/l/digitallensdirt): Añade de forma sencilla un efecto de suciedad de lente.
- - [Free Welder Objects](https://blender-addons.gumroad.com/l/free_welder_generator): "Mezcla" objetos de forma "natural" añadiendo un efecto de reborde.
- - [MACHIN3tools](https://github.com/nessaki/MACHIN3tools): Paquete de herramientas para modelado más en detalle (versión 2021 gratis, [info de pago](https://machin3.gumroad.com/l/MACHIN3tools)).
-
-&nbsp;
-
- - [Painterly Planes](https://blenderaddons.store/b/1gFPe): Aplica un efecto de pintura acrílica artística a los objetos.
+ - [Free Welder Objects](https://blender-addons.gumroad.com/l/free_welder_generator): "Mezcla" objetos de forma "natural" añadiendo un efecto de reborde en las uniones.
+ - [MACHIN3tools](https://github.com/nessaki/MACHIN3tools): Paquete de herramientas para modelado avanzado en más detalle (versión 2021 gratis, [info de pago](https://machin3.gumroad.com/l/MACHIN3tools)).
 </details>
 &nbsp;
 
