@@ -1,6 +1,6 @@
 Listado de recursos gratuitos para Blender y 3D.
 
-## 🎨 TEXTURAS
+## 🎨 TEXTURAS Y MATERIALES
 
 ### Sitios de texturas gratuitas
 
@@ -51,7 +51,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
-## 🗿 ASSETS/MODELOS
+## 🗿 MODELOS Y ASSETS
 
 ### Sitios SOLO de assets/modelos gratuitos
 
