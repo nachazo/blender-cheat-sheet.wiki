@@ -253,6 +253,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - ⭐️ [Smoke Scatter](https://cgcool.gumroad.com/l/ybsfu): Genera humo de forma sencilla.
   - ⭐️ [Fire Scatter](https://cgcool.gumroad.com/l/xrwyo): Genera fuego de forma sencilla.
   - ⭐️ [Smoke & Fire FX](https://studio.blender.org/films/charge/gallery/?asset=6132): Efecto de fuego y humo con geometry nodes.
+  - [Explode FX](https://blendermarket.com/products/explode-fx): Va versión trial trae unos 20 VDB de fuego, humo, explosiones...
   - [Ultimate Lightning Pack](https://hellfx.gumroad.com/l/lightningpack): Genera rayos fácilmente.
   - [Blender Dynamic VFX](https://blendermarket.com/products/blender-dynamic-vfx---elemental-asset-pack): Otro pack con versión gratis para efectos de fuego, rayos, etc.
 </details>
