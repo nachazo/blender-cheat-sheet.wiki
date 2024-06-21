@@ -226,6 +226,14 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Light Painter](https://github.com/semagnum/light-painter): Genera iluminación pintando por zonas.
   - [Blender QLE](https://github.com/don1138/blender-qle): Genera un ambiente de iluminación rápido, en un click.
   - [Screen Space Global Illumination for Eevee](https://n0451.gumroad.com/l/PgyXc): Mejora la iluminación en el renderizador Eevee.
+
+&nbsp;
+
+ - [Edge Damage Modifier](https://bbbn19.gumroad.com/l/ildyzs): Geonode para generar daños en bordes de objetos.
+ - [Erode It](https://blendermarket.com/products/erode-it): Otra para añadir daños a bordes de objetos en un click.
+ - ⭐️ [Grungit](https://abdoubouam.gumroad.com/l/grungit): Añade suciedad y óxido en un click.
+ - [Smudge Mask Generator](https://blenderesse.gumroad.com/l/smudgemaskgenerator): Geometrynode para generar suciedad.
+ - [Free Cell Fracture](https://blenderaddons.store/b/free-cell-fracture-modifier-for-blender-4-1): Geometry node para fracturar objetos.
 </details>
 &nbsp;
 
@@ -303,14 +311,6 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Super Fast Render 3](https://pidgeontools.gumroad.com/l/SuperFastRender): Opciones para optimizar tiempo de renderizado.
  - [Camera Cull Pro](https://blenderlabs.gumroad.com/l/cameracullprov2): Elimina los modelados fuera del marco de cámara de renderizado (optimiza tiempos).
  - [nView Live](https://github.com/semagnum/nview-live): Otra como la anterior.
-
-&nbsp;
-
- - [Edge Damage Modifier](https://bbbn19.gumroad.com/l/ildyzs): Geonode para generar daños en bordes de objetos.
- - [Erode It](https://blendermarket.com/products/erode-it): Otra para añadir daños a bordes de objetos en un click.
- - ⭐️ [Grungit](https://abdoubouam.gumroad.com/l/grungit): Añade suciedad y óxido en un click.
- - [Smudge Mask Generator](https://blenderesse.gumroad.com/l/smudgemaskgenerator): Geometrynode para generar suciedad.
- - [Free Cell Fracture](https://blenderaddons.store/b/free-cell-fracture-modifier-for-blender-4-1): Geometry node para fracturar objetos.
 
 &nbsp;
 
