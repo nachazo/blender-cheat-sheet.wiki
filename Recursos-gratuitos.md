@@ -202,7 +202,7 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
 <details>
-  <summary>🌥️ <b>Iluminación, nubes, ambientación y detalles</b></summary>
+  <summary>🌥️ <b>Iluminación, nubes, detalles y ambientación</b></summary>
 &nbsp;
 
   - ⭐️ *Dinamic Sky*: Gestiona luz ambiente, cielo y nubles, con pocas opciones pero rápido.
