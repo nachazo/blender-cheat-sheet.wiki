@@ -279,6 +279,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [BoneDynamics Free](https://morelewd.gumroad.com/l/LhbhP): Mejora movimientos en bones.
  - [mixamo](https://www.adobe.com/products/substance3d/plugins/mixamo-in-blender.html): En un click, genera IK control rig y permite importar animaciones (de Adobe).
  - [BlenRig](https://blendermarket.com/products/blenrig): Mejoras en rigging.
+ - [Quick Attach](https://blendermarket.com/products/quick-attach--transfer-weight/): En un click adjunta objetos a modelos riggeados.
 
 &nbsp;
 
@@ -292,6 +293,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [VirtuCamera](https://virtucamera.com/): Genera animaciones replicando movimientos de cámara con un vídeo real.
  - [Real Camera](https://web.archive.org/web/20230506170743/https://3d-wolf.com/products/camera/): Añade más opciones de control como si fuera una cámara real (exposición, etc).
  - [fSpy](https://fspy.io/) + [add-on](https://github.com/stuffmatic/fSpy-Blender): Cuadra la perspectiva 3D de tu cámara sobre un video, para superponer/integrar trabajo en 3D a un video.
+ - [Tracky](https://github.com/Shopify/Tracky): Otra para, con un video, integrar la perspectiva para añadir trabajo en Blender.
 
 &nbsp;
 
