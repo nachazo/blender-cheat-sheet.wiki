@@ -18,7 +18,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [cgbookcase.com](https://www.cgbookcase.com) | `7` | CC0 | ~530 | No  | No | No | - |
 | [TextureCan](https://www.texturecan.com) | `7` | CC0 | ~600 | No  | No | Sí | - |
 | [Quixel Megascans](https://quixel.com/megascans/home?category=surface) | `?` | Gratis. Licencia solo para Unreal. Fuera, de pago | ~10.000 | **Sí** (top) | No | No | Fuera de Unreal Engine **necesita licencia de pago** (19$/mes?) |
-| [SketchupTextureClub ](https://www.sketchuptextureclub.com/textures/free-pbr-textures) | `6` | Royalty free | 55 free | Sí | No | No | También algunos modelos arquitectura y fondos png |
+| [SketchupTextureClub ](https://www.sketchuptextureclub.com/textures/free-pbr-textures) | `6` | Royalty free | 55 free | Sí | No | No | También algunos modelos arquitectura, packs 🌳 y fondos png |
 | [HDRMaps](https://hdrmaps.com/freebies/) | `6` | CC-BY | ~200 | No | **Sí** | No | Interesantes HDRi maps. Tiene add-on |
 | [LotPixel](https://www.lotpixel.com) | `6` | Parte gratis, sí uso comercial | ~1.300 free | No (ninguno gratis) | No | No | - |
 | [PBR Materials](https://pbrmaterials.com/) | `6` | CC0 | ~200 free | No | No | No | - |
