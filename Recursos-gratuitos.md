@@ -21,7 +21,8 @@ Listado de recursos gratuitos para Blender y 3D.
 | [HDRMaps](https://hdrmaps.com/freebies/) | `6` | CC-BY | ~200 | No | **Sí** | No | Interesantes HDRi maps. Tiene add-on |
 | [LotPixel](https://www.lotpixel.com) | `6` | Parte gratis, sí uso comercial | ~1.300 free | No (ninguno gratis) | No | No | - |
 | [PBR Materials](https://pbrmaterials.com/) | `6` | CC0 | ~200 free | No | No | No | - |
-| [CGAxis](https://cgaxis.com/all-access/?ep-tax-assets=7273) | `6` | Royalty free license | ~100 free | No | No | Sí | Parte gratis pequeña |
+| [CGAxis](https://cgaxis.com/all-access/?ep-tax-assets=7273) | `6` | Royalty free | ~100 free | No | No | Sí | Parte gratis pequeña |
+| [SketchupTextureClub ](https://www.sketchuptextureclub.com/textures/free-pbr-textures) | `6` | Royalty free | 55 free | No | No | Sí | - |
 | [CGMood](https://cgmood.com) | `6` | Gratis, no especifica uso comerical | ~320 free | Sí | No | No | Principalmente arquitectura |
 | [Polycam Texture Generator](https://poly.cam/tools/ai-texture-generator) | `6` | Gratis, sí uso comercial | ∞ | No | No | No | **Generador por IA**, 768x768 gratis |
 | [Poliigon](https://www.poliigon.com/search/free) | `5` | Parte gratis, sí uso comercial | ~100 free | Sí | Sí | No | Blender add-on |
