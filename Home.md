@@ -17,3 +17,4 @@ Lo interesante aquí es:
 - Uso de displacement para generar decoraciones/patrones: https://www.youtube.com/watch?v=iv4ka8uax6A
 - Uso de ivygen: https://www.youtube.com/watch?v=MVVeQD59T5g
 - Generar personajes con MakeHuman con poses de mixamo: https://www.youtube.com/watch?v=a6Jd6rBDk-0
+- Utilizar HDRi como entorno 3D: https://www.youtube.com/watch?v=rrZiSwXoBVA
