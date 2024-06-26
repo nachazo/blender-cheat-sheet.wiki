@@ -142,7 +142,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
  - [UltimateSkin](https://kuhantilope.gumroad.com/l/ultimate-skin): Material procedural realista de piel.
  - [Procedural Crowds](https://cgcool.gumroad.com/l/tmnky): Manera sencilla y rápida de añadir multitudes.
- - [Buildify](https://paveloliva.gumroad.com/l/buildify): Generador de edificios de distintos tipos.
+ - [Buildify](https://paveloliva.gumroad.com/l/buildify): Generador de edificios de distintos tipos ([otro tipo ciudad moderna](https://maroc777772.gumroad.com/l/dnhsq)).
 
 &nbsp;
  
