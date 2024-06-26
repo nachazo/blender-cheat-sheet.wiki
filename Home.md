@@ -4,7 +4,7 @@ Lo interesante aquí es:
 - El _cheatsheet_: https://raw.githubusercontent.com/nachazo/blender-cheat-sheet/main/blender-cheat-sheet.pdf
 - El listado de recursos gratuitos: https://github.com/nachazo/blender-cheat-sheet/wiki/Recursos-gratuitos
 
-### Anotaciones, trucos, posibles cambios a futuro para cheatsheet etc
+## Anotaciones, trucos, posibles cambios a futuro para cheatsheet etc
 
 - `M` en un nodo de Shader: Activa/desactiva el nodo!
 - Añadir/insistir en uso del nodo de Shader "ambient occlusion" para añadir detalles (con noise texture, etc): https://www.youtube.com/watch?v=42K8Hc3fbtA
