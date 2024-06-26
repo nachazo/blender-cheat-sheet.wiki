@@ -175,7 +175,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ [The Plant Library](https://blendermarket.com/products/the-plant-library) + [Biome Reader](https://www.geoscatter.com/download.html#biome-reader): Add-on para vegetación, biomas y entorno natural.
  - ⭐️ [Gscatter](https://store.gscatter.com/account/gscatter): Add-on para vegetación, biomas y entorno natural.
  - [Vegeta](https://cgcool.gumroad.com/l/wwxpyf): Añade vegetación sencilla en objetos, simple.
- - [Gaea](https://quadspinner.com/download): Software para generar entornos naturales, que luego se puede utilizar en Blender ([un tutorial](https://www.youtube.com/watch?v=so_cX_WR4r0)) ([otro similar](https://www.world-machine.com/)).
+ - [Gaea](https://quadspinner.com/download): Software para generar entornos naturales, que luego se puede utilizar en Blender ([un tutorial](https://www.youtube.com/watch?v=so_cX_WR4r0)) ([otro software similar](https://www.world-machine.com/)).
 
 &nbsp;
  
