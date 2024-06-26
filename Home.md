@@ -7,8 +7,11 @@ Lo interesante aquí es:
 ### Anotaciones, trucos, posibles cambios a futuro para cheatsheet etc
 
 - `M` en un nodo de Shader: Activa/desactiva el nodo!
+- Añadir/insistir en uso del nodo de Shader "ambient occlusion" para añadir detalles (con noise texture, etc): https://www.youtube.com/watch?v=42K8Hc3fbtA
 - Uso de "lattice" en lugar de shrinkwrap (_Using the Lattice to deform high-poly meshes_): https://youtu.be/Kw-RRyAXumc?si=R6WgqEbA6ygCg6Ba&t=335
+- Mezclar texturas usando máscara: https://i.ibb.co/Y0TDm0G/mezclar-texturas-con-mascara.png
+
+## Videos con procedimientos:
 - Uso de displacement para generar decoraciones/patrones: https://www.youtube.com/watch?v=iv4ka8uax6A
 - Uso de ivygen: https://www.youtube.com/watch?v=MVVeQD59T5g
-- Mezclar texturas usando máscara: https://i.ibb.co/Y0TDm0G/mezclar-texturas-con-mascara.png
 - Generar personajes con MakeHuman con poses de mixamo: https://www.youtube.com/watch?v=a6Jd6rBDk-0
