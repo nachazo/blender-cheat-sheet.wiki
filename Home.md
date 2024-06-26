@@ -11,7 +11,7 @@ Lo interesante aquí es:
 - Uso de "lattice" en lugar de shrinkwrap (_Using the Lattice to deform high-poly meshes_): https://youtu.be/Kw-RRyAXumc?si=R6WgqEbA6ygCg6Ba&t=335
 - Mezclar texturas usando máscara: https://i.ibb.co/Y0TDm0G/mezclar-texturas-con-mascara.png
 
-## Videos con procedimientos:
+### Videos con procedimientos:
 - Uso de displacement para generar decoraciones/patrones: https://www.youtube.com/watch?v=iv4ka8uax6A
 - Uso de ivygen: https://www.youtube.com/watch?v=MVVeQD59T5g
 - Generar personajes con MakeHuman con poses de mixamo: https://www.youtube.com/watch?v=a6Jd6rBDk-0
