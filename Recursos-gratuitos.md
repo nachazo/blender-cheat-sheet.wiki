@@ -334,8 +334,8 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Free Welder Objects](https://blender-addons.gumroad.com/l/free_welder_generator): "Mezcla" objetos de forma "natural" añadiendo un efecto de reborde en las uniones.
  - [MACHIN3tools](https://github.com/nessaki/MACHIN3tools): Paquete de herramientas para modelado avanzado en más detalle (versión 2021 gratis, [info de pago](https://machin3.gumroad.com/l/MACHIN3tools)).
  - [Parallax Occlusion Nodesetup](https://mrrolord.gumroad.com/l/BlenderPOM): Otra forma de generar geometria con displacement y normals.
-</details>
  - [https://cgboost.ck.page/sculpting-brushes](https://cgboost.ck.page/sculpting-brushes): Colección de brushes (pinceles) para esculpido (valen para pintar).
+</details>
 &nbsp;
 
 ## 🖼️ OTROS
