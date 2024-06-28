@@ -7,6 +7,7 @@ Lo interesante aquí es:
 ## Anotaciones, trucos, posibles cambios a futuro para cheatsheet etc
 
 - `M` en un nodo de Shader: Activa/desactiva el nodo!
+- En shading, cambia la unión de salida principal entre nodos pulsándolos con `CTRL` + `SHIFT` + `L`🖱
 - Si mueves pulsando `CTRL`, el objeto se pega a los cuadrados de la rejilla (grid).
 - Añadir/insistir en uso del nodo de Shader "ambient occlusion" para añadir detalles (con noise texture, otras texturas en mix, etc): https://www.youtube.com/watch?v=42K8Hc3fbtA
 - Uso de "lattice" en lugar de shrinkwrap (_Using the Lattice to deform high-poly meshes_): https://youtu.be/Kw-RRyAXumc?si=R6WgqEbA6ygCg6Ba&t=335
