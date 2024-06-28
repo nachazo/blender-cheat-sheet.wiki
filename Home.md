@@ -9,9 +9,11 @@ Lo interesante aquí es:
 - `M` en un nodo de Shader: Activa/desactiva el nodo!
 - En shading, cambia la unión de salida principal entre nodos pulsándolos con `CTRL` + `SHIFT` + `L`🖱
 - Si mueves pulsando `CTRL`, el objeto se pega a los cuadrados de la rejilla (grid).
+- Hacer suelo sencillo: Divisiones + Displacement, "New texture" -> Cloud.
 - Añadir/insistir en uso del nodo de Shader "ambient occlusion" para añadir detalles (con noise texture, otras texturas en mix, etc): https://www.youtube.com/watch?v=42K8Hc3fbtA
 - Uso de "lattice" en lugar de shrinkwrap (_Using the Lattice to deform high-poly meshes_): https://youtu.be/Kw-RRyAXumc?si=R6WgqEbA6ygCg6Ba&t=335
 - Mezclar texturas usando máscara: https://i.ibb.co/Y0TDm0G/mezclar-texturas-con-mascara.png
+- Nodo "Mussgrave" o Grandient" Texture para usarlo como mapa automático de Factor en "mix" de texturas (con Text. Coordinate y UV controlas la pos.).
 
 ### Videos con procedimientos:
 - Añadir decals pintando con textura: https://www.youtube.com/watch?v=ilaD-V8R1gI
