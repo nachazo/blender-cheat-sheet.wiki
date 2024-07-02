@@ -26,6 +26,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [CGAxis](https://cgaxis.com/all-access/?ep-tax-assets=7273) | `6` | Royalty free | ~100 free | No | No | Sí | Parte gratis pequeña |
 | [CGMood](https://cgmood.com) | `6` | Gratis, no especifica uso comerical | ~320 free | Sí | No | No | Principalmente arquitectura |
 | [Polycam Texture Generator](https://poly.cam/tools/ai-texture-generator) | `6` | Gratis, sí uso comercial | ∞ | No | No | No | **Generador por IA**, 768x768 gratis |
+| [Viz-People](https://www.viz-people.com/free-stuff/) | `6` | Gratis, sí uso comercial | ? | Sí | Sí | No | Algún packs gratis (texturas, árboles...) |
 | [Poliigon](https://www.poliigon.com/search/free) | `5` | Parte gratis, sí uso comercial | ~100 free | Sí | Sí | No | Blender add-on |
 | [Texture Lab](https://www.texturelab.xyz/) | `5` | CreativeML Open RAIL-M (gratis) | ∞ | No | No | No | **Generador por IA**, 512x512 gratis, 100 generaciones |
 | [Free PBR](https://freepbr.com/) | `5` | Gratis, NO uso comercial | ~500 | No | No | No | No mucha calidad |
