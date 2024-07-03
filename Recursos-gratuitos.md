@@ -234,6 +234,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Light Painter](https://github.com/semagnum/light-painter): Genera iluminación pintando por zonas.
   - [Blender QLE](https://github.com/don1138/blender-qle): Genera un ambiente de iluminación rápido, en un click.
   - [Screen Space Global Illumination for Eevee](https://n0451.gumroad.com/l/PgyXc): Mejora la iluminación en el renderizador Eevee.
+  - [Curvify](https://blendermarket.com/products/curvify/): Versión gratis con algunos generadores (carreteras, cuerdas, etc).
 
 &nbsp;
 
@@ -284,6 +285,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [BoneDynamics Free](https://morelewd.gumroad.com/l/LhbhP): Mejora movimientos en bones.
  - [mixamo](https://www.adobe.com/products/substance3d/plugins/mixamo-in-blender.html): En un click, genera IK control rig y permite importar animaciones (de Adobe).
  - [BlenRig](https://blendermarket.com/products/blenrig): Mejoras en rigging.
+ - [Rig Creator](https://blenderaddons.store/b/rig-creator): Alternativa gratuita a Auto Rig Pro (genera bones con Def, FK, Fingers, y IK generators).
  - [Quick Attach](https://blendermarket.com/products/quick-attach--transfer-weight/): En un click adjunta objetos a modelos riggeados.
 
 &nbsp;
