@@ -253,6 +253,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - ⭐️ *Real Snow*: Para añadir nieve de forma sencilla.
   - [Snow + Procedural Ice Generator](https://blendermarket.com/products/free-snow/): Para generar nieve y hielo en superificies.
   - [Snowify](https://ninodefoq.gumroad.com/l/Snowify): Para generar nieve en superficies (comparar con el nativo).
+  - [Freezing Effect Generator](https://maroc777772.gumroad.com/l/Freezing-Effect-Generator): Genera efecto de congelación o nieve sobre un objeto.
 
 &nbsp;
 
