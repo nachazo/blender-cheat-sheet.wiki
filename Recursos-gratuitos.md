@@ -140,6 +140,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [MatLayer](https://github.com/LoganFairbairn/matlayer): Solución de edición y exportación de materiales basada en capas con muchas funciones.
  - [Ucupaint](https://github.com/ucupumar/ucupaint): Para administrar/pintar capas de texturas.
  - [HAS Paint layers](https://hirourk.gumroad.com/l/haspaintlayers): Más para pintar por capas.
+ - [Ravage 2](https://thefauxrogue.gumroad.com/l/ravage): Otro más con versión gratis que imita el workflow de programas tipo Substance Painter ([pequeño manual rápido](https://www.youtube.com/watch?v=UBHnCOmTXWY))
 
 &nbsp;
 
