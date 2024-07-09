@@ -6,6 +6,7 @@ Lo interesante aquí es:
 
 ## Anotaciones, trucos, posibles cambios a futuro para cheatsheet etc
 
+- `ALT` + `P` → Clear parent: Elimina el manejador en objetos importados.
 - `M` en un nodo de Shader: Activa/desactiva el nodo!
 - En shading, cambia la unión de salida principal entre nodos pulsándolos con `CTRL` + `SHIFT` + `L`🖱
 - Si mueves pulsando `CTRL`, el objeto se pega a los cuadrados de la rejilla (grid).
