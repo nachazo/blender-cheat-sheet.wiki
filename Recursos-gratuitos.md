@@ -190,7 +190,8 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Auto-Terrainer](https://unicornhunter.gumroad.com/l/AutoTerrainer): Generación simple y sencilla de terreno.
  - [e-on software](https://es-la.bentley.com/software/e-on-software-free-downloads/) (_PlantFactory, PlantCatalog, VUE_): Varios softwares de terceros para vegetación y entorno (eran de pago y ahora son gratis) para luego importar en Blender.
  - [Natural Set](https://chuckcg.gumroad.com/l/joGTC): Sistema sencillo de vegetación, configurable y con zonas de calor.
- - [Simple Geometry Nodes Scatter Tool](https://leonardoambrosini.gumroad.com/l/jhspyz): Sistema sencillo para poblar con vegetación mediante un Geometry Node. 
+ - [Simple Geometry Nodes Scatter Tool](https://leonardoambrosini.gumroad.com/l/jhspyz): Sistema sencillo para poblar con vegetación mediante un Geometry Node.
+ - [Terrain Sketcher](https://abhiraaid.gumroad.com/l/Terrain-Sketcher): Pack de geonodes para dibujar y configurar bases sencillas de terreno.
 
 &nbsp;
 
