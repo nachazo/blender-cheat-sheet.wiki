@@ -112,6 +112,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Select Sim](https://kushiro.gumroad.com/l/smjsbe): Selecciona caras o vertices "similares" (para seleccionar más rápido).
  - [Easy Lattice](https://blenderaddons.store/b/easy-lattice-modifier): Facilita la transformación del modelado diviendo por zonas el objeto.
  - ⭐️ [Right Mouse Navigation](https://github.com/SpectralVectors/RightMouseNavigation): Usa la navegación *walk/fly* de forma rápida pulsando el botón derecho del ratón.
+ - [Action Recorder](https://github.com/InamuraJIN/ActionRecorder): Te permite hacer "macros" (una serie de acciones repetitivas para re-aplicar con un solo click).
 </details>
 &nbsp;
 
@@ -330,6 +331,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Image 2 Mesh](https://www.youtube.com/watch?v=cXnETy9wHp4): Genera geometría desde imagenes.
  - [RetopoFlow](https://github.com/CGCookie/retopoflow): Repotología (optimización de modelos) para Blender.
  - [JRemesh Tools](https://github.com/jayanam/jremesh-tools): Wrapper para la aplicación de repotología con [Instant Meshes](https://github.com/wjakob/instant-meshes).
+ - [AI Render](https://airender.gumroad.com/l/ai-render): Haces una escena básica y la "renderizas" con IA (Stable Diffusion).
 
 &nbsp;
 
