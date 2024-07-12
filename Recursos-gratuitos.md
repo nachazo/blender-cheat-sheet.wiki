@@ -192,8 +192,8 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Natural Set](https://chuckcg.gumroad.com/l/joGTC): Sistema sencillo de vegetación, configurable y con zonas de calor.
  - [Simple Geometry Nodes Scatter Tool](https://leonardoambrosini.gumroad.com/l/jhspyz): Sistema sencillo para poblar con vegetación mediante un Geometry Node.
  - [Terrain Sketcher](https://abhiraaid.gumroad.com/l/Terrain-Sketcher): Pack de geonodes para dibujar y configurar bases sencillas de terreno.
- - [10 brushes/pinceles para esculpido de terreno](https://www.turbosquid.com/FullPreview/1311740): Lo de indica el nombre.
- - [16 brushes/pinceles para esculpido de terreno](https://www.blendernation.com/2017/08/30/16-free-brushes-landscape-pack/): Lo de indica el nombre.
+ - [10 brushes/pinceles para esculpido de terreno](https://www.turbosquid.com/FullPreview/1311740): Lo que indica el nombre.
+ - [16 brushes/pinceles para esculpido de terreno](https://www.blendernation.com/2017/08/30/16-free-brushes-landscape-pack/): Lo que indica el nombre.
 
 &nbsp;
 
