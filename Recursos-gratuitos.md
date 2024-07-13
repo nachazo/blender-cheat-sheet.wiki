@@ -192,8 +192,6 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Natural Set](https://chuckcg.gumroad.com/l/joGTC): Sistema sencillo de vegetación, configurable y con zonas de calor.
  - [Simple Geometry Nodes Scatter Tool](https://leonardoambrosini.gumroad.com/l/jhspyz): Sistema sencillo para poblar con vegetación mediante un Geometry Node.
  - [Terrain Sketcher](https://abhiraaid.gumroad.com/l/Terrain-Sketcher): Pack de geonodes para dibujar y configurar bases sencillas de terreno.
- - [10 brushes/pinceles para esculpido de terreno](https://www.turbosquid.com/FullPreview/1311740): Lo que indica el nombre.
- - [16 brushes/pinceles para esculpido de terreno](https://brandonfunk.gumroad.com/l/16-landscape): Lo que indica el nombre.
 
 &nbsp;
 
@@ -349,6 +347,13 @@ Listado de recursos gratuitos para Blender y 3D.
  - [MACHIN3tools](https://github.com/nessaki/MACHIN3tools): Paquete de herramientas para modelado avanzado en más detalle (versión 2021 gratis, [info de pago](https://machin3.gumroad.com/l/MACHIN3tools)).
  - [Parallax Occlusion Nodesetup](https://mrrolord.gumroad.com/l/BlenderPOM): Otra forma de generar geometria con displacement y normals.
  - [CG Boost Sculpting Brushes](https://cgboost.ck.page/sculpting-brushes): Colección de brushes (pinceles) para esculpido (valen para pintar).
+
+&nbsp;
+
+ - **Pinceles/brushes**
+ - Para esculpido de terreno: [pack 1 (11)](https://www.turbosquid.com/FullPreview/1311439), [pack 2 (11)](https://www.turbosquid.com/FullPreview/1311740) y [pack 3 (11)](https://www.turbosquid.com/FullPreview/1311743).
+ - [6 para esculpido de troncos de árbol](https://www.turbosquid.com/FullPreview/1418715).
+ - [16 para esculpido de terreno](https://brandonfunk.gumroad.com/l/16-landscape).
 </details>
 &nbsp;
 
