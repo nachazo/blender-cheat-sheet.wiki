@@ -346,11 +346,11 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Free Welder Objects](https://blender-addons.gumroad.com/l/free_welder_generator): "Mezcla" objetos de forma "natural" añadiendo un efecto de reborde en las uniones.
  - [MACHIN3tools](https://github.com/nessaki/MACHIN3tools): Paquete de herramientas para modelado avanzado en más detalle (versión 2021 gratis, [info de pago](https://machin3.gumroad.com/l/MACHIN3tools)).
  - [Parallax Occlusion Nodesetup](https://mrrolord.gumroad.com/l/BlenderPOM): Otra forma de generar geometria con displacement y normals.
- - [CG Boost Sculpting Brushes](https://cgboost.ck.page/sculpting-brushes): Colección de brushes (pinceles) para esculpido (valen para pintar).
 
 &nbsp;
 
- - **Pinceles/brushes**
+ **Pinceles/brushes**
+ - [CG Boost Sculpting Brushes](https://cgboost.ck.page/sculpting-brushes): Colección de brushes (pinceles) para esculpido (valen para pintar).
  - Para esculpido de terreno: [pack 1 (11)](https://www.turbosquid.com/FullPreview/1311439), [pack 2 (11)](https://www.turbosquid.com/FullPreview/1311740) y [pack 3 (11)](https://www.turbosquid.com/FullPreview/1311743).
  - [6 para esculpido de troncos de árbol](https://www.turbosquid.com/FullPreview/1418715).
  - [16 para esculpido de terreno](https://brandonfunk.gumroad.com/l/16-landscape).
