@@ -299,6 +299,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Wiggle 2](https://github.com/shteeve3d/blender-wiggle-2): Movimiento de wiggles más realista y con colisiones.
  - ⭐️ [Camera Shakify](https://github.com/EatTheFuture/camera_shakify): Añade un pequeño movimiento que dota de realismo a la cámara en una animación.
  - [Physics Dropper](https://blendermarket.com/products/physics-dropper): Replica físicas para colocar objetos (link a la [versión gratis a github](https://github.com/Ladypoly/Serpens-Bledner-Addons/tree/main/PhysicsDropper) en el texto).
+ - [Simplicage](https://blendermarket.com/products/simplicage/): Físicas simples (deformaciones etc) aprovechándose del sistema de ropa de Blender.
 
 &nbsp;
 
