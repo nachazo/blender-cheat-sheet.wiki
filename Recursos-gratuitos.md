@@ -373,6 +373,10 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
+** **Marigold-LCM Depth Estimation**: https://huggingface.co/spaces/prs-eth/marigold-lcm - *Calcula el displacement de una imagen con IA.*
+
+&nbsp;
+
 * **Meshy**: https://www.meshy.ai - *Herramienta IA online para generar modelos 3D simples o capturados en 3D y trabajo con texturas.*
 * **CSM**: https://3d.csm.ai - *Herramienta IA online para generar modelos 3D simples desde imagen.*
 * **Spline**: https://spline.design - *Herramienta IA online para generar modelos 3D simples desde imagen.*
