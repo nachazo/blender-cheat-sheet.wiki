@@ -269,6 +269,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Underwater Surface Caustics](https://smouse.gumroad.com/l/dztcdm): Para generar efecto bajo el agua.
   - [Liquid Bubble Addon](https://maroc777772.gumroad.com/l/Liquid-Bubble-Addon): Para generar líquidos.
   - ⭐️ [Dynamic Stylized Water](https://dnslv.gumroad.com/l/dynwaterGN): Geometry node para generar masas de agua.
+  - [Aqua Shader](https://chuckcg.gumroad.com/l/sxbcnw): Pack de agua (y algún terreno) ([explicación](https://www.youtube.com/watch?v=eaC546fvv0o)).
 
 &nbsp;
 
