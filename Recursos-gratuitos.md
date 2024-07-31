@@ -139,7 +139,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
  - [PSD-Layers](https://splitcg.gumroad.com/l/psd-layers) ([web](https://psd-layers.com/)): Permite pintar texturas por capas, como si fuera un editor de imagenes.
  - [MatLayer](https://github.com/LoganFairbairn/matlayer): Solución de edición y exportación de materiales basada en capas con muchas funciones.
- - [Ucupaint](https://github.com/ucupumar/ucupaint): Para administrar/pintar capas de texturas.
+ - [Ucupaint](https://extensions.blender.org/add-ons/ucupaint/): Para administrar/pintar capas de texturas.
  - [HAS Paint layers](https://hirourk.gumroad.com/l/haspaintlayers): Más para pintar por capas.
  - [Ravage 2](https://thefauxrogue.gumroad.com/l/ravage): Otro más con versión gratis que imita el workflow de programas tipo Substance Painter ([pequeño manual rápido](https://www.youtube.com/watch?v=UBHnCOmTXWY)).
 
