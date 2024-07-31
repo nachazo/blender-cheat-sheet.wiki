@@ -167,7 +167,7 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
  - [MakeHuman MPFB](http://www.makehumancommunity.org/): Aplicación gratuita con integración en Blender para hacer modelados humanoides de calidad media.
- - [MB-Lab](https://github.com/animate1978/MB-Lab/): Creación de modelos humanoides.
+ - [MB-Lab](https://github.com/animate1978/MB-Lab/): Creación de modelos humanoides ([archivo](https://web.archive.org/web/20240418233318/https://mb-lab-community.github.io/MB-Lab.github.io/)).
  - [Daz3D](https://www.daz3d.com/): Software de terceros para crear personajes. Permite exportar e importar a Blender.
  - [Home Builder 3](https://creativedesigner3d.com/2023/03/03/home-builder-3/): Herramienta de arquitectura para diseño de interiores de viviendas.
 </details>
