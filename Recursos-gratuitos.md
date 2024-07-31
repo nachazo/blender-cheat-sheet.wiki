@@ -292,6 +292,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [mixamo](https://www.adobe.com/products/substance3d/plugins/mixamo-in-blender.html): En un click, genera IK control rig y permite importar animaciones (de Adobe).
  - [BlenRig](https://blendermarket.com/products/blenrig): Mejoras en rigging.
  - [Rig Creator](https://blenderaddons.store/b/rig-creator): Alternativa gratuita a Auto Rig Pro (genera bones con Def, FK, Fingers, y IK generators).
+ - [CloudRig](https://extensions.blender.org/add-ons/cloudrig/): Ayuda creando bones y controladores.
  - [Quick Attach](https://blendermarket.com/products/quick-attach--transfer-weight/): En un click adjunta objetos a modelos riggeados.
 
 &nbsp;
@@ -326,6 +327,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Super Fast Render 3](https://pidgeontools.gumroad.com/l/SuperFastRender): Opciones para optimizar tiempo de renderizado.
  - [Camera Cull Pro](https://blenderlabs.gumroad.com/l/cameracullprov2): Elimina los modelados fuera del marco de cámara de renderizado (optimiza tiempos).
  - [nView Live](https://github.com/semagnum/nview-live): Otra como la anterior.
+ - [View Culling](https://tawansunflower.gumroad.com/l/view?a=742446579): Otra que optimiza la escena liberando carga de elementos que no se ven en la cámara. Con un Geometry Node.
 
 &nbsp;
 
