@@ -235,7 +235,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Bird Generator Setup](https://blenderesse.gumroad.com/l/birdgenerator): Para generar aves (por ejemplo como decoración de fondo).
   - [Cobweb Generator](https://vicube-animation.com/free-assets/geometry-nodes/): Para generar telas de araña.
   - [wolfstudio.io Generators](https://wolfstudio.io/assets/): Pack de generadores (fuego, partículas, enredaderas, rayos, etc).
-  - [Light Painter](https://github.com/semagnum/light-painter): Genera iluminación pintando por zonas.
+  - [Light Painter](https://extensions.blender.org/add-ons/lightpainter/): Genera iluminación pintando por zonas.
   - [Blender QLE](https://github.com/don1138/blender-qle): Genera un ambiente de iluminación rápido, en un click.
   - [Screen Space Global Illumination for Eevee](https://n0451.gumroad.com/l/PgyXc): Mejora la iluminación en el renderizador Eevee.
   - [Curvify](https://blendermarket.com/products/curvify/): Versión gratis con algunos generadores (carreteras, cuerdas, etc).
@@ -376,7 +376,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
-** **Marigold-LCM Depth Estimation**: https://huggingface.co/spaces/prs-eth/marigold-lcm - *Calcula el displacement de una imagen con IA.*
+* **Marigold-LCM Depth Estimation**: https://huggingface.co/spaces/prs-eth/marigold-lcm - *Calcula el displacement de una imagen con IA.*
 
 &nbsp;
 
