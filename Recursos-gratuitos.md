@@ -114,6 +114,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Easy Lattice](https://blenderaddons.store/b/easy-lattice-modifier): Facilita la transformación del modelado diviendo por zonas el objeto.
  - ⭐️ [Right Mouse Navigation](https://github.com/SpectralVectors/RightMouseNavigation): Usa la navegación *walk/fly* de forma rápida pulsando el botón derecho del ratón.
  - [Action Recorder](https://github.com/InamuraJIN/ActionRecorder): Te permite hacer "macros" (una serie de acciones repetitivas para re-aplicar con un solo click).
+ - [Booltron](https://extensions.blender.org/add-ons/booltron): Opciones para booleanas más rápidas y sencillas.
 </details>
 &nbsp;
 
