@@ -104,6 +104,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ *Align Tools*: Alinea los objetos seleccionados respecto al objeto activo.
  - *3D Navigation*: Herramientas de navegación comunes y emulación de los atajos del teclado numérico.
  - ⭐️ [UV Squares](https://github.com/Radivarig/UvSquares): Corrige el mapeado UV en zonas curvas.
+ - [Zen UV Checker](https://extensions.blender.org/add-ons/zenuvchecker/): Activa en un click texturas preparadas para comprobar el mapeado UV de un objeto.
  - [Unwrap Me](https://github.com/3e33/UnwrapMe): Para generar mapeados UV con mejores marcas ([descripción](https://blendermarket.com/products/unwrap-me)).
  - ⭐️ [Set Origin](https://emilsvfx.gumroad.com/l/cidqwp): Cambia el origen del objeto de forma más rápida.
  - [Drop It](https://andreasaust.gumroad.com/l/drop_it): Tan sencillo como dejar "caer" objetos por colisión hacia "el suelo".
@@ -149,6 +150,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Procedural Crowds](https://cgcool.gumroad.com/l/tmnky): Manera sencilla y rápida de añadir multitudes.
  - [Buildify](https://paveloliva.gumroad.com/l/buildify): Generador de edificios de distintos tipos ([otro tipo ciudad moderna](https://maroc777772.gumroad.com/l/dnhsq)).
  - [Procedural Coating Effect](https://maroc777772.gumroad.com/l/Procedural-Coating-Effect): Efecto procedural para recubir un objeto (con aspecto líquido, semi sólido, etc).
+ - [Noise Nodes](https://extensions.blender.org/add-ons/noise-nodes/): Añade más tipos de nodos de ruido para texturas procedurales o utilizar en la opción de Shading.
 
 &nbsp;
  
