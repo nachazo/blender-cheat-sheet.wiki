@@ -331,6 +331,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Camera Cull Pro](https://blenderlabs.gumroad.com/l/cameracullprov2): Elimina los modelados fuera del marco de cámara de renderizado (optimiza tiempos).
  - [nView Live](https://github.com/semagnum/nview-live): Otra como la anterior.
  - [View Culling](https://tawansunflower.gumroad.com/l/view?a=742446579): Otra que optimiza la escena liberando carga de elementos que no se ven en la cámara. Con un Geometry Node.
+ - [Level Of Detail Generator](https://blendermarket.com/products/lods-maker--create-level-of-details-in-1-click/): Genera con un click versiones de distinta calidad (para visualización por distancia, LOD) de un objeto, con distinto grado de decimado (recorte en nº de geometría).
 
 &nbsp;
 
