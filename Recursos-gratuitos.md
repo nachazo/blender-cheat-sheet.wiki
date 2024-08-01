@@ -293,6 +293,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ *Rigify*: Rigs rápidos y automáticos.
  - [BoneDynamics Free](https://morelewd.gumroad.com/l/LhbhP): Mejora movimientos en bones.
  - [mixamo](https://www.adobe.com/products/substance3d/plugins/mixamo-in-blender.html): En un click, genera IK control rig y permite importar animaciones (de Adobe).
+ - [Plask](https://plask.ai/): Software que con IA convierte un video real a animación. Versión free con límite de tiempo.
  - [BlenRig](https://blendermarket.com/products/blenrig): Mejoras en rigging.
  - [Rig Creator](https://blenderaddons.store/b/rig-creator): Alternativa gratuita a Auto Rig Pro (genera bones con Def, FK, Fingers, y IK generators).
  - [CloudRig](https://extensions.blender.org/add-ons/cloudrig/): Ayuda creando bones y controladores.
@@ -377,6 +378,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 * **Stable Projectorz**: https://stableprojectorz.com - *Genera texturas mediante IA en local, con Stable Diffusion.* 
 * **Texture Lab**: https://www.texturelab.xyz - *Herramienta IA online para generar texturas simples.*
+* **Skybox AI**: https://skybox.blockadelabs.com - *Herramienta IA online para generar HDRi desde texto.*
 
 &nbsp;
 
@@ -387,6 +389,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Meshy**: https://www.meshy.ai - *Herramienta IA online para generar modelos 3D simples o capturados en 3D y trabajo con texturas.*
 * **CSM**: https://3d.csm.ai - *Herramienta IA online para generar modelos 3D simples desde imagen.*
 * **Spline**: https://spline.design - *Herramienta IA online para generar modelos 3D simples desde imagen.*
+* **HyperHuman**: https://hyperhuman.deemos.com/rodin - *Herramienta IA online para generar modelos 3D desde texto y/o imagen.*
 
 &nbsp;
 
