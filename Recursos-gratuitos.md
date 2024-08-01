@@ -53,7 +53,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **ArmorLab & ArmorPaint**: https://armorlab.org & https://armorpaint.org
   * *Herramientas de creación y pintura de texturas PBR (Physically Based Rendering) desarrolladas por Armory, que permiten a los usuarios diseñar y texturizar modelos 3D con gran detalle y realismo. **Gratis compilando** desde código fuente: [uno](https://github.com/armory3d/armortools/tree/main/armorlab) y [dos](https://github.com/armory3d/armortools/tree/main/armorpaint)*
  
-* Alternativas gratuitas _open source_ a Photoshop para edición de imagen (también texturas): [Krita](https://krita.org/es) (+ [AI Diffusion](https://github.com/Acly/krita-ai-diffusion)), [GIMP](https://www.gimp.org), [paint.net](https://www.getpaint.net), [Inkscape](https://inkscape.org/es/)
+* Alternativas gratuitas _open source_ a Photoshop para edición de imagen (también texturas): [Krita](https://krita.org/es) (+[AI Diffusion](https://github.com/Acly/krita-ai-diffusion)), [GIMP](https://www.gimp.org), [paint.net](https://www.getpaint.net), [Inkscape](https://inkscape.org/es/)
 
 &nbsp;
 
@@ -376,6 +376,7 @@ Listado de recursos gratuitos para Blender y 3D.
   
 &nbsp;
 
+* **[Krita](https://krita.org/es) AI Diffusion**: https://github.com/Acly/krita-ai-diffusion - Plug-in para Krita que integra Stable Diffusion. Puedes generar y usar IA en tu workflow con imagenes (y generar albedo de texturas).
 * **Stable Projectorz**: https://stableprojectorz.com - *Genera texturas mediante IA en local, con Stable Diffusion.* 
 * **Texture Lab**: https://www.texturelab.xyz - *Herramienta IA online para generar texturas simples.*
 * **Skybox AI**: https://skybox.blockadelabs.com - *Herramienta IA online para generar HDRi desde texto.*
