@@ -376,7 +376,7 @@ Listado de recursos gratuitos para Blender y 3D.
   
 &nbsp;
 
-* **[Krita](https://krita.org/es) AI Diffusion**: https://github.com/Acly/krita-ai-diffusion - Plug-in para Krita que integra Stable Diffusion. Puedes generar y usar IA en tu workflow con imagenes (y generar albedo de texturas).
+* **[Krita](https://krita.org/es) AI Diffusion**: https://github.com/Acly/krita-ai-diffusion - Plug-in para Krita que integra Stable Diffusion. Puedes generar y usar IA en tu workflow con imagenes (y generar albedo de texturas) ([video 1](https://www.youtube.com/watch?v=yY4Kt5TQMFE), [video 2](https://www.youtube.com/watch?v=dGA10ejVSCk)).
 * **Stable Projectorz**: https://stableprojectorz.com - *Genera texturas mediante IA en local, con Stable Diffusion.* 
 * **Texture Lab**: https://www.texturelab.xyz - *Herramienta IA online para generar texturas simples.*
 * **Skybox AI**: https://skybox.blockadelabs.com - *Herramienta IA online para generar HDRi desde texto.*
