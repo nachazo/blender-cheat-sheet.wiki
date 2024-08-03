@@ -237,6 +237,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
   - [Dust Particles+](https://blendermarket.com/products/dust-particles): Añade partículas en suspensión de forma sencilla.
   - [Bird Generator Setup](https://blenderesse.gumroad.com/l/birdgenerator): Para generar aves (por ejemplo como decoración de fondo).
+  - [Flock Simulation](https://sagado.gumroad.com/l/udbzxw): Geometry Node para simulación de bandadas, coge un objeto y genera bandadas de pájaros, insectos...
   - [Cobweb Generator](https://vicube-animation.com/free-assets/geometry-nodes/): Para generar telas de araña.
   - [wolfstudio.io Generators](https://wolfstudio.io/assets/): Pack de generadores (fuego, partículas, enredaderas, rayos, etc).
   - [Light Painter](https://extensions.blender.org/add-ons/lightpainter/): Genera iluminación pintando por zonas.
@@ -251,6 +252,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ [Grungit](https://abdoubouam.gumroad.com/l/grungit): Añade suciedad y óxido en un click.
  - [Smudge Mask Generator](https://blenderesse.gumroad.com/l/smudgemaskgenerator): Geometrynode para generar suciedad.
  - [Free Cell Fracture](https://blenderaddons.store/b/free-cell-fracture-modifier-for-blender-4-1): Geometry node para fracturar objetos.
+ - [Shatter Addon](https://cgcool.gumroad.com/l/pqgwb): Geometry node para fracturar proceduralmente objetos.
 </details>
 &nbsp;
 
