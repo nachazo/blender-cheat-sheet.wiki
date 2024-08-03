@@ -211,6 +211,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [GBH Tool](https://gixo.gumroad.com/l/GBHTool): Herramientas avanzadas para pelo.
  - [Geometry Nodes Hair Generator](https://xeofrios.gumroad.com/l/gnhair): Geometry node para añadir pelo, marcando con pincel.
  - [Rock Generator Blender Geometry Nodes](https://blenderaddons.store/b/rock-generator-blender-geometry-nodes): Generador de rocas.
+ - [Rock Cliff Maker](https://maroc777772.gumroad.com/l/rzhlr): Otro generado de rocas.
  - [Free Stair Generator Blender Geometry Node](https://blenderaddons.store/b/free-stair-generator-blender-geometry-node): Generador de escaleras (nº de escalones, tamaños, etc).
 </details>
 &nbsp;
