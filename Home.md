@@ -22,3 +22,4 @@ Lo interesante aquí es:
 - Uso de ivygen: https://www.youtube.com/watch?v=MVVeQD59T5g
 - Generar personajes con MakeHuman con poses de mixamo: https://www.youtube.com/watch?v=a6Jd6rBDk-0
 - Utilizar HDRi como entorno 3D: https://www.youtube.com/watch?v=rrZiSwXoBVA
+- Algunos trucos generales: https://www.youtube.com/watch?v=bhJFQAXyLpg
