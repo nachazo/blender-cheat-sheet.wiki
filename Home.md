@@ -23,3 +23,4 @@ Lo interesante aquí es:
 - Generar personajes con MakeHuman con poses de mixamo: https://www.youtube.com/watch?v=a6Jd6rBDk-0
 - Utilizar HDRi como entorno 3D: https://www.youtube.com/watch?v=rrZiSwXoBVA
 - Algunos trucos generales: https://www.youtube.com/watch?v=bhJFQAXyLpg
+- Molduras sencillas y rápidas con perfiles: https://www.youtube.com/watch?v=96hKdsLmvK0
