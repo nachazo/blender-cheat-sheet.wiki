@@ -106,7 +106,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ [UV Squares](https://github.com/Radivarig/UvSquares): Corrige el mapeado UV en zonas curvas.
  - [Zen UV Checker](https://extensions.blender.org/add-ons/zenuvchecker/): Activa en un click texturas preparadas para comprobar el mapeado UV de un objeto.
  - [Unwrap Me](https://github.com/3e33/UnwrapMe): Para generar mapeados UV con mejores marcas ([descripción](https://blendermarket.com/products/unwrap-me)).
- - ⭐️ [Orient and Origin to Selected](https://extensions.blender.org/add-ons/orient-and-origin-to-selected/): Acceso más rápido para cambiar el origen del objeto y la orientación de transformación.
+ - ⭐️ [Orient and Origin to Selected](https://extensions.blender.org/add-ons/orient-and-origin-to-selected/): Acceso más rápido/cómodo para cambiar el origen del objeto y la orientación de transformación.
  - ⭐️ [Set Origin](https://emilsvfx.gumroad.com/l/cidqwp): Cambia el origen del objeto de forma más rápida.
  - [Drop It](https://andreasaust.gumroad.com/l/drop_it): Tan sencillo como dejar "caer" objetos por colisión hacia "el suelo".
  - [Dynamic Radial Arrays](https://ethansubblue.gumroad.com/l/DynamicRadialArray): Arrays circulares/radiales desde el punto de origen fáciles.
