@@ -24,3 +24,6 @@ Lo interesante aquí es:
 - Utilizar HDRi como entorno 3D: https://www.youtube.com/watch?v=rrZiSwXoBVA
 - Algunos trucos generales: https://www.youtube.com/watch?v=bhJFQAXyLpg
 - Molduras sencillas y rápidas con perfiles: https://www.youtube.com/watch?v=96hKdsLmvK0
+
+### Otros enlaces:
+- Blender Shortcuts: https://hollisbrown.github.io/blendershortcuts
