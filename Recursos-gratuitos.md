@@ -365,6 +365,7 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
  - [T3D GN Presets](https://extensions.blender.org/add-ons/t3d-gn-presets/): Pack de nodos versátiles variados para Geometry Nodes. Algunas funciones intersantes listas para usar.
+ - [PolyQuilt For Retopology](https://blenderaddons.store/b/polyquilt-free-addon-for-retopology-in-blender): Para retoplogía y crear malla sobre un objeto. Alternativa gratuita a Retopoflow.
 
  **Pinceles/brushes**
  - [CG Boost Sculpting Brushes](https://cgboost.ck.page/sculpting-brushes): Colección de brushes (pinceles) para esculpido (valen para pintar).
