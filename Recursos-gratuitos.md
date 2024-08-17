@@ -392,7 +392,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
-* **Marigold-LCM Depth Estimation**: https://huggingface.co/spaces/prs-eth/marigold-lcm - *Calcula el displacement de una imagen con IA.*
+* **Marigold-LCM Depth Estimation**: https://huggingface.co/spaces/prs-eth/marigold-lcm - *Genera el displacement de una imagen con IA.*
 
 &nbsp;
 
@@ -415,6 +415,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
+* **Jawset Postshot**: https://www.jawset.com/ - *Aplicación para convertir videos a splats 3D con Gaussian Splatting [tutorial rápido](https://www.youtube.com/watch?v=Xn4h0vJ-wYQ).*
 * **3D Gaussian Splatting Blender Addon**: https://github.com/ReshotAI/gaussian-splatting-blender-addon - *Add-on para cargar escenas de Gaussian Splatting en Blender, experimental.*
  
 &nbsp;
