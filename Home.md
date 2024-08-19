@@ -6,6 +6,7 @@ Lo interesante aquí es:
 
 ## Anotaciones, trucos, posibles cambios a futuro para cheatsheet etc
 
+- Corregir: en pág 2, en "Merge Base Names" añadir que hay que marcar "Auto Rename/Replace".
 - `ALT` + `P` → _Clear parent and keep transformation_: Elimina el manejador en objetos importados.
 - `M` en un nodo de Shader: Activa/desactiva el nodo!
 - En shading, cambia la unión de salida principal entre nodos pulsándolos con `CTRL` + `SHIFT` + `L`🖱
