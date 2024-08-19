@@ -26,6 +26,7 @@ Lo interesante aquí es:
 - Molduras sencillas y rápidas con perfiles: https://www.youtube.com/watch?v=96hKdsLmvK0
 - Evitar repetición excesiva en texturas tileadas (interesante uso de voronoi y UV): https://www.youtube.com/watch?v=o0Mc8fjSAA0
 - Uso sencillo de varios UV maps en un shader en un solo objeto: https://www.youtube.com/watch?v=JArsx558uCw
+- ⭐ Técnicas básicas con texturas/shaders (variación de tiles, suciedad, displacement fácil): https://www.youtube.com/watch?v=MOb8_uumaFw
 
 ### Otros enlaces:
 - Blender Shortcuts: https://hollisbrown.github.io/blendershortcuts
