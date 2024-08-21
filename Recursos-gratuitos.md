@@ -73,6 +73,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [Turbosquid](https://www.turbosquid.com) | `8` | Varias, hay free | ~? | - |
 | [The Base Mesh](https://www.thebasemesh.com/) | `7` | CC0 | ~1.000 | Modelado básico, sin texturas |
 | [Three D Scans](https://threedscans.com) | `7` | Libre | ~? | Escaneos de estatuas museos |
+| [rileyb3d](https://www.rileyb3d.com/#library) | `7` | CC0 | ~434 | Sobretodo muebles, alguna cosa más |
 | [Free3D](https://free3d.com/3d-models/) | `7` | Varias, hay free | ~10.000 | - |
 | [MyMiniFactory](https://www.myminifactory.com) | `7` | Varias, CC-BY, no comercial, de pago, etc | ~? | Sobretodo impresión 3D de juegos de mesa |
 | [3DExport](https://es.3dexport.com/free-3d-models) | `7` | Gratis, royalty free | ~13.000 | De todo un poco |
