@@ -139,6 +139,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Sanctus Library](https://blendermarket.com/products/sanctus-library-addon---procedural-shaders-collection-for-blender): Pack que, en la versión gratis, tiene texturas procedurales y generadores interesantes.
  - [Baga Pie](https://blendermarket.com/products/bagapie-assets): La versión gratis trae herramientas y generadores simples.
  - [Engon](https://blendermarket.com/products/engon/): Otra libería que tiene materiales y assets (con algunos paquetes gratis).
+ - [Simple Material Pack](https://heypictures.gumroad.com/l/zwhai): Pack gratis con unos 200 materiales procedurales de distinto tipo (ojo, procedural carga la escena). 
 
 &nbsp;
 
