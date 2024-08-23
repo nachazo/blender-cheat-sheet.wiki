@@ -28,6 +28,7 @@ Lo interesante aquí es:
   - Uso sencillo de varios UV maps en un shader en un solo objeto: https://www.youtube.com/watch?v=JArsx558uCw
   - ⭐ Técnicas básicas con texturas/shaders (variación de tiles, suciedad, displacement fácil): https://www.youtube.com/watch?v=MOb8_uumaFw
   - Cosas aleatorias en Shaders con nodos (_Object info ➝ Random y Color Ramp_): https://www.youtube.com/watch?v=h-TUsG9-hTA
+  - Con una sola imagen/textura, hacer PBR con nodos: https://www.youtube.com/watch?v=fJgO1hJsXdQ
 - Modelado
   - Generar personajes con MakeHuman con poses de mixamo: https://www.youtube.com/watch?v=a6Jd6rBDk-0
   - Molduras sencillas y rápidas con perfiles: https://www.youtube.com/watch?v=96hKdsLmvK0
