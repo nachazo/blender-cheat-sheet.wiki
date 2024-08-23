@@ -6,30 +6,36 @@ Lo interesante aquí es:
 
 ## Anotaciones, trucos, posibles cambios a futuro para cheatsheet etc
 
-- Corregir: en pág 2, en "Merge Base Names" añadir que hay que marcar "Auto Rename/Replace".
-- `ALT` + `P` → _Clear parent and keep transformation_: Elimina el manejador en objetos importados.
-- `M` en un nodo de Shader: Activa/desactiva el nodo!
-- En shading, cambia la unión de salida principal entre nodos pulsándolos con `CTRL` + `SHIFT` + `L`🖱
-- Si mueves pulsando `CTRL`, el objeto se pega a los cuadrados de la rejilla (grid).
-- Hacer suelo sencillo: Divisiones + Displacement, "New texture" -> Cloud.
-- Añadir/insistir en uso del nodo de Shader "ambient occlusion" para añadir detalles (con noise texture, otras texturas en mix, etc): https://www.youtube.com/watch?v=42K8Hc3fbtA
-- Uso de "lattice" en lugar de shrinkwrap (_Using the Lattice to deform high-poly meshes_): https://youtu.be/Kw-RRyAXumc?si=R6WgqEbA6ygCg6Ba&t=335
-- Mezclar texturas usando máscara: https://i.ibb.co/Y0TDm0G/mezclar-texturas-con-mascara.png
-- Nodo "Mussgrave", "Noise" o Grandient" Texture para usarlo como mapa automático de Factor en "mix" de texturas (con Text. Coordinate y UV controlas la pos.).
-- `ALT` + `R`: Resetea la posición de un objeto (por ejemplo, al importar un asset).
+- Correcciones/añadidos
+  - Corregir: en pág 2, en "Merge Base Names" añadir que hay que marcar "Auto Rename/Replace".
+  - `ALT` + `R`: Resetea la posición de un objeto (por ejemplo, al importar un asset).
+- Shaders
+  - `M` en un nodo de Shader: Activa/desactiva el nodo!
+  - En shading, cambia la unión de salida principal entre nodos pulsándolos con `CTRL` + `SHIFT` + `L`🖱
+  - Añadir/insistir en uso del nodo de Shader "ambient occlusion" para añadir detalles (con noise texture, otras texturas en mix, etc): https://www.youtube.com/watch?v=42K8Hc3fbtA
+  - Nodo "Mussgrave", "Noise" o Grandient" Texture para usarlo como mapa automático de Factor en "mix" de texturas (con Text. Coordinate y UV controlas la pos.).
+  - Mezclar texturas usando máscara: https://i.ibb.co/Y0TDm0G/mezclar-texturas-con-mascara.png
+- Otros
+  - `ALT` + `P` → _Clear parent and keep transformation_: Elimina el manejador en objetos importados.
+  - Si mueves pulsando `CTRL`, el objeto se pega a los cuadrados de la rejilla (grid).
+  - Hacer suelo sencillo: Divisiones + Displacement, "New texture" -> Cloud.
 
 ### Videos con procedimientos:
-- Añadir decals pintando con textura: https://www.youtube.com/watch?v=ilaD-V8R1gI
-- Uso de displacement para generar decoraciones/patrones: https://www.youtube.com/watch?v=iv4ka8uax6A
-- Uso de ivygen: https://www.youtube.com/watch?v=MVVeQD59T5g
-- Generar personajes con MakeHuman con poses de mixamo: https://www.youtube.com/watch?v=a6Jd6rBDk-0
-- Utilizar HDRi como entorno 3D: https://www.youtube.com/watch?v=rrZiSwXoBVA
-- Algunos trucos generales: https://www.youtube.com/watch?v=bhJFQAXyLpg
-- Molduras sencillas y rápidas con perfiles: https://www.youtube.com/watch?v=96hKdsLmvK0
-- Evitar repetición excesiva en texturas tileadas (interesante uso de voronoi y UV): https://www.youtube.com/watch?v=o0Mc8fjSAA0
-- Uso sencillo de varios UV maps en un shader en un solo objeto: https://www.youtube.com/watch?v=JArsx558uCw
-- ⭐ Técnicas básicas con texturas/shaders (variación de tiles, suciedad, displacement fácil): https://www.youtube.com/watch?v=MOb8_uumaFw
-- Cosas aleatorias en Shaders con nodos (_Object info ➝ Random y Color Ramp_): https://www.youtube.com/watch?v=h-TUsG9-hTA
+- Shaders/texturas
+  - Añadir decals pintando con textura: https://www.youtube.com/watch?v=ilaD-V8R1gI
+  - Uso de displacement para generar decoraciones/patrones: https://www.youtube.com/watch?v=iv4ka8uax6A
+  - Evitar repetición excesiva en texturas tileadas (interesante uso de voronoi y UV): https://www.youtube.com/watch?v=o0Mc8fjSAA0
+  - Uso sencillo de varios UV maps en un shader en un solo objeto: https://www.youtube.com/watch?v=JArsx558uCw
+  - ⭐ Técnicas básicas con texturas/shaders (variación de tiles, suciedad, displacement fácil): https://www.youtube.com/watch?v=MOb8_uumaFw
+  - Cosas aleatorias en Shaders con nodos (_Object info ➝ Random y Color Ramp_): https://www.youtube.com/watch?v=h-TUsG9-hTA
+- Modelado
+  - Generar personajes con MakeHuman con poses de mixamo: https://www.youtube.com/watch?v=a6Jd6rBDk-0
+  - Molduras sencillas y rápidas con perfiles: https://www.youtube.com/watch?v=96hKdsLmvK0
+- Otros
+  - Uso de "lattice" en lugar de shrinkwrap (_Using the Lattice to deform high-poly meshes_): https://youtu.be/Kw-RRyAXumc?si=R6WgqEbA6ygCg6Ba&t=335
+  - Uso de ivygen: https://www.youtube.com/watch?v=MVVeQD59T5g  
+  - Utilizar HDRi como entorno 3D: https://www.youtube.com/watch?v=rrZiSwXoBVA
+  - Algunos trucos generales: https://www.youtube.com/watch?v=bhJFQAXyLpg
 
 ### Otros enlaces:
 - Blender Shortcuts: https://hollisbrown.github.io/blendershortcuts
