@@ -168,6 +168,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
  - [Easy PBR](https://codeofart.gumroad.com/l/EasyPBR): Algunas facilidades para manejar texturas PBR (y bakear).
  - [Auto-bake Tools](https://github.com/GarikDog/autobake_tools): Bakeo fácil de texturas.
+ - ⭐️ [BakeMaster](https://github.com/KirilStrezikozin/BakeMaster-Blender-Addon): Otra para gestionar el bakeo de texturas. Muy completa, gratis desde github ([descripción](https://blendermarket.com/products/bakemaster)).
  - ⭐️ [Bystedts Blender Baker](https://3dbystedt.gumroad.com/l/JAqLT): Otra para gestionar el bakeo de texturas.
  - [KH Materials](https://www.youtube.com/watch?v=4xmzEXkKYww): Algunas herramientas rápidas para nodos de shaders (mezcla de color, bump, etc).
 
