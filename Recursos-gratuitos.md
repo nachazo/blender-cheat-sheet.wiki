@@ -326,7 +326,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
- - [Ragdoll](https://learn.ragdolldynamics.com/download/): Aplica físicas en tiempo real a tus animaciones (gratis no comercial).
+ - [Ragdoll Dynamics](https://learn.ragdolldynamics.com/download/): Aplica físicas en tiempo real a tus animaciones (gratis no comercial).
  - [meshcapade](https://meshcapade.com/): Aplicación web para exportar animaciones sobre modelos (librería y generación). Luego, importas en Blender.
 </details>
 &nbsp;
