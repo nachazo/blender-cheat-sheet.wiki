@@ -405,6 +405,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **CSM**: https://3d.csm.ai - *Herramienta IA online para generar modelos 3D simples desde imagen.*
 * **Spline**: https://spline.design - *Herramienta IA online para generar modelos 3D simples desde imagen.*
 * **HyperHuman**: https://hyperhuman.deemos.com/rodin - *Herramienta IA online para generar modelos 3D desde texto y/o imagen.*
+* **SF3D: Stable Fast 3D**: https://huggingface.co/spaces/stabilityai/stable-fast-3d - *Herramienta IA online para generar modelos 3D desde imagen.*
 
 &nbsp;
 
