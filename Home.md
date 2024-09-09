@@ -44,6 +44,7 @@ Lo interesante aquí es:
   - Utilizar HDRi como entorno 3D: https://www.youtube.com/watch?v=rrZiSwXoBVA
   - Algunos trucos generales: https://www.youtube.com/watch?v=bhJFQAXyLpg
   - La palabra clave `#frame` en cajas de valores se sustituye por el frame de animación, también con operadores matemáticos (`#frame/24`) ([visto aquí](https://www.youtube.com/watch?v=sxWJqMJdL04))
+  - Agua realista (con Modifier ➝ Ocean, Light Path, Caustics con Area Light, Principled Volume, etc): https://www.youtube.com/watch?v=sxWJqMJdL04
 
 ### Otros enlaces:
 - Blender Shortcuts: https://hollisbrown.github.io/blendershortcuts
