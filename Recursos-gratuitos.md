@@ -177,6 +177,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [MakeHuman MPFB](http://www.makehumancommunity.org/): Aplicación gratuita con integración en Blender para hacer modelados humanoides de calidad media.
  - [MB-Lab](https://github.com/animate1978/MB-Lab/): Creación de modelos humanoides ([archivo](https://web.archive.org/web/20240418233318/https://mb-lab-community.github.io/MB-Lab.github.io/)).
  - [Daz3D](https://www.daz3d.com/): Software de terceros para crear personajes. Permite exportar e importar a Blender.
+ - [Tiny Eye](https://tinynocky.gumroad.com/l/tinyeye): Generador procedural de ojos (con Geometry Nodes).
  - [Home Builder 3](https://creativedesigner3d.com/2023/03/03/home-builder-3/): Herramienta de arquitectura para diseño de interiores de viviendas.
 </details>
 &nbsp;
@@ -288,6 +289,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - ⭐️ [Smoke Scatter](https://cgcool.gumroad.com/l/ybsfu): Genera humo de forma sencilla.
   - ⭐️ [Fire Scatter](https://cgcool.gumroad.com/l/xrwyo): Genera fuego de forma sencilla.
   - ⭐️ [Smoke & Fire FX](https://studio.blender.org/films/charge/gallery/?asset=6132): Efecto de fuego y humo con geometry nodes.
+  - [Smoke simulation using GN](https://aaws424.gumroad.com/l/qujpm): Geometry Node para generar humo realista.
   - [Explode FX](https://blendermarket.com/products/explode-fx): La versión trial trae unos 20 VDB de fuego, humo, explosiones...
   - [Free Animated Vdb Pack](https://blendermarket.com/products/animated-vdb-pack): Otro pack con 27 animaciones VDB de fuego, humo, explosiones...  (del mismo: [dos nubes volumétricas free](https://blendermarket.com/products/204900) y [dos ropas free](https://blendermarket.com/products/204876))
   - [Real Time Explosion](https://blendermarket.com/products/real-time-explosion): Secuencia de explosiones en imagen PNG con fondo transparente para animar o render estáticos rápidos.
