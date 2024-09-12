@@ -303,6 +303,7 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
  - *Turnaround Camera*: Genera la animación de una camara rotando un objeto fácilmente.
+ - *Add Camera Rigs*: Permite añadir dos tipos de cámara con controles de elevación, giro, etc "tipo cine" para animar mejor.
  - ⭐️ *Rigify*: Rigs rápidos y automáticos.
  - [BoneDynamics Free](https://morelewd.gumroad.com/l/LhbhP): Mejora movimientos en bones.
  - [mixamo](https://www.adobe.com/products/substance3d/plugins/mixamo-in-blender.html): En un click, genera IK control rig y permite importar animaciones (de Adobe).
