@@ -38,6 +38,7 @@ Lo interesante aquí es:
 - Modelado
   - Generar personajes con MakeHuman con poses de mixamo: https://www.youtube.com/watch?v=a6Jd6rBDk-0
   - Molduras sencillas y rápidas con perfiles: https://www.youtube.com/watch?v=96hKdsLmvK0
+  - Telas rápidas: https://www.youtube.com/watch?v=cR4HPZvDwH8
 - Otros
   - Uso de "lattice" en lugar de shrinkwrap (_Using the Lattice to deform high-poly meshes_): https://youtu.be/Kw-RRyAXumc?si=R6WgqEbA6ygCg6Ba&t=335
   - Uso de ivygen: https://www.youtube.com/watch?v=MVVeQD59T5g  
