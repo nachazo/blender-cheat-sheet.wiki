@@ -340,7 +340,7 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
  - *Images as Planes*: Método más sencillo/rápido para importar imagenes planas.
- - ⭐️ *Scatter Objects*: Permite distribuir un objeto sobre el espacio de otro, con distintas opciones.
+ - ⭐️ *Scatter Objects*: Permite distribuir un objeto sobre el espacio de otro, con distintas opciones ([cómo se usa](https://www.youtube.com/watch?v=shPEZM1TQ1g)).
  - *Cell Fracture*: Herramienta para fracturar/romper objetos.
  - [Super Fast Render 3](https://pidgeontools.gumroad.com/l/SuperFastRender): Opciones para optimizar tiempo de renderizado.
  - [Camera Cull Pro](https://blenderlabs.gumroad.com/l/cameracullprov2): Elimina los modelados fuera del marco de cámara de renderizado (optimiza tiempos).
