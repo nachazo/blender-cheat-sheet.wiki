@@ -15,6 +15,7 @@ Lo interesante aquí es:
   - Añadir/insistir en uso del nodo de Shader "ambient occlusion" para añadir detalles (con noise texture, otras texturas en mix, etc): https://www.youtube.com/watch?v=42K8Hc3fbtA
   - Nodo "Mussgrave", "Noise" o Grandient" Texture para usarlo como mapa automático de Factor en "mix" de texturas (con Text. Coordinate y UV controlas la pos.).
   - Mezclar texturas usando máscara: https://i.ibb.co/Y0TDm0G/mezclar-texturas-con-mascara.png
+  - `CTRL` + `SHIFT` + `🖱`: Conecta el nodo actual al Material Output.
 - Otros
   - `ALT` + `P` → _Clear parent and keep transformation_: Elimina el manejador en objetos importados.
   - Si mueves pulsando `CTRL`, el objeto se pega a los cuadrados de la rejilla (grid).
