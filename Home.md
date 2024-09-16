@@ -33,7 +33,7 @@ Lo interesante aquí es:
   - https://www.youtube.com/watch?v=y9_dnFhIgrA
     1. Usar nodo `Voronoi Texture` para romper el tiling (repetición).
     2. Usar nodo `Bevel` en "Normal" para unión en bordes.
-    3. Nodo `Camera Data` para utilizar como factor de mezcla en función de distancia de la cámara.
+    3. Nodo `Camera Data` para utilizar como factor de mezcla en función de distancia de la cámara ([otro uso](https://www.youtube.com/watch?v=JcK9nu4UO7w)).
     4. Nodo `Ambient Oclussion`.
     5. Utilizar `Sheen` de BSDF para añadir detalle de polvo.
 - Modelado
