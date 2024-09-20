@@ -362,6 +362,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Mesh Tension](https://github.com/chiragraman/mesh-tension): Modificador para replicar "tensión" y arrugas en zonas comprimidas por fuerza de un objeto.
  - [KH Memory](https://www.youtube.com/watch?v=6kLQPC2B_qc): Algunas herramientas para limpiar memoria y alternar entre high poly y low poly.
  - [Bystedts cloth builder](https://3dbystedt.gumroad.com/l/bystedtsClothBuilder): Ayuda a generar el efecto de forma de la ropa.
+ - [Cascadeur](https://cascadeur.com/plans): Programa (tiene parte gratis) para generar animaciones con IA desde un video y otros.
 
 &nbsp;
 
