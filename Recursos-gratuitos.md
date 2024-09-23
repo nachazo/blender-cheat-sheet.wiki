@@ -250,7 +250,9 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Light Painter](https://extensions.blender.org/add-ons/lightpainter/): Genera iluminación pintando por zonas.
   - [Blender QLE](https://github.com/don1138/blender-qle): Genera un ambiente de iluminación rápido, en un click.
   - [Screen Space Global Illumination for Eevee](https://n0451.gumroad.com/l/PgyXc): Mejora la iluminación en el renderizador Eevee.
-  - [Curvify](https://blendermarket.com/products/curvify/): Versión gratis con algunos generadores (carreteras, cuerdas, etc).
+  - [HDRI Sun Aligner](https://github.com/akej74/hdri-sun-aligner): Automáticamente alinea un "Sun" con el punto más brillante de un HDRI.
+  - [Extra Lights](https://github.com/jlampel/extra_lights): Presets de iluminaciones fotográficas para añadir como un objeto de luz más.
+  - [LeoMoon LightStudio](https://leomoon.com/store/plugins/leomoon-lightstudio/): Para gestionar la iluminación: luces, presets, HDRIs...
 
 &nbsp;
 
@@ -260,6 +262,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Smudge Mask Generator](https://blenderesse.gumroad.com/l/smudgemaskgenerator): Geometrynode para generar suciedad.
  - [Free Cell Fracture](https://blenderaddons.store/b/free-cell-fracture-modifier-for-blender-4-1): Geometry node para fracturar objetos.
  - [Shatter Addon](https://cgcool.gumroad.com/l/pqgwb): Geometry node para fracturar proceduralmente objetos.
+ - [Curvify](https://blendermarket.com/products/curvify/): Versión gratis con algunos generadores (carreteras, cuerdas, etc).
 </details>
 &nbsp;
 
