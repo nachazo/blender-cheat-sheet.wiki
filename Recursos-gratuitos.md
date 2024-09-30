@@ -384,6 +384,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - Para esculpido de terreno: [pack 1 (11)](https://www.turbosquid.com/FullPreview/1311439), [pack 2 (11)](https://www.turbosquid.com/FullPreview/1311740) y [pack 3 (11)](https://www.turbosquid.com/FullPreview/1311743).
  - [6 para esculpido de troncos de árbol](https://www.turbosquid.com/FullPreview/1418715).
  - [16 para esculpido de terreno](https://brandonfunk.gumroad.com/l/16-landscape).
+ - [ZenShaders Brushes](https://blendermarket.com/products/zenshaders-free-library): Pinceles varios (unos 120 en total).
 </details>
 &nbsp;
 
