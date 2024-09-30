@@ -315,6 +315,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Rig Creator](https://blenderaddons.store/b/rig-creator): Alternativa gratuita a Auto Rig Pro (genera bones con Def, FK, Fingers, y IK generators).
  - [CloudRig](https://extensions.blender.org/add-ons/cloudrig/): Ayuda creando bones y controladores.
  - [Quick Attach](https://blendermarket.com/products/quick-attach--transfer-weight/): En un click adjunta objetos a modelos riggeados.
+ - [Lazy Animation](https://blendermarket.com/products/lazy-animation): Para crear animaciones simples rápidas de objetos en pocos clicks.
 
 &nbsp;
 
