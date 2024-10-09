@@ -49,6 +49,7 @@ Lo interesante aquí es:
   - La palabra clave `#frame` en cajas de valores se sustituye por el frame de animación, también con operadores matemáticos (`#frame/24`) ([visto aquí](https://www.youtube.com/watch?v=sxWJqMJdL04))
   - Agua realista (con Modifier ➝ Ocean, Light Path, Caustics con Area Light, Principled Volume, etc): https://www.youtube.com/watch?v=sxWJqMJdL04
   - Efecto de polvo sencillo: https://x.com/IlyasseL_/status/1835441822295875751
+  - Generar modelado con brushes: https://www.youtube.com/watch?v=plgT8g7e8uo
 
 ### Otros enlaces:
 - Blender Shortcuts: https://hollisbrown.github.io/blendershortcuts
