@@ -298,6 +298,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Real Time Explosion](https://blendermarket.com/products/real-time-explosion): Secuencia de explosiones en imagen PNG con fondo transparente para animar o render estáticos rápidos.
   - [Ultimate Lightning Pack](https://hellfx.gumroad.com/l/lightningpack): Genera rayos fácilmente.
   - [Blender Dynamic VFX](https://blendermarket.com/products/blender-dynamic-vfx---elemental-asset-pack): Otro pack con versión gratis para efectos de fuego, rayos, etc.
+  - [Melt Generator Geometry Node](https://shop.beacons.ai/blenderhub/869d6b57-e2fd-4060-be2c-930c9a2c2c43): Aplica una especie de efecto de quemado/lava a un objeto.
 </details>
 &nbsp;
 
@@ -374,6 +375,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Free Welder Objects](https://blender-addons.gumroad.com/l/free_welder_generator): "Mezcla" objetos de forma "natural" añadiendo un efecto de reborde en las uniones.
  - [MACHIN3tools](https://github.com/nessaki/MACHIN3tools): Paquete de herramientas para modelado avanzado en más detalle (versión 2021 gratis, [info de pago](https://machin3.gumroad.com/l/MACHIN3tools)).
  - [Parallax Occlusion Nodesetup](https://mrrolord.gumroad.com/l/BlenderPOM): Otra forma de generar geometria con displacement y normals.
+ - [Image Trace Generator](https://blendermarket.com/products/free-addon---trace-generator-from-image/): Convierte imagenes 2D a 3D, con algunas pocas opciones (más bien líneas, una especie de solidify).
 
 &nbsp;
 
