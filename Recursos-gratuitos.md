@@ -409,6 +409,8 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
 * **Marigold-LCM Depth Estimation**: https://huggingface.co/spaces/prs-eth/marigold-lcm - *Genera el displacement de una imagen con IA.*
+* **Toggle3D**: https://toggle3d.com/ai - *Distintas herramientas online de IA para generar materiales PBR.* [De momento no disponible en España]
+* **digimans.ai**: https://textures.digimans.ai - *De forma simple y rápida, convierte una foto de textura PBR, pero se descarga en calidad muy baja.*
 
 &nbsp;
 
