@@ -50,10 +50,15 @@ Lo interesante aquí es:
   - Agua realista (con Modifier ➝ Ocean, Light Path, Caustics con Area Light, Principled Volume, etc): https://www.youtube.com/watch?v=sxWJqMJdL04
   - Efecto de polvo sencillo: https://x.com/IlyasseL_/status/1835441822295875751
   - Generar modelado con brushes: https://www.youtube.com/watch?v=plgT8g7e8uo
-  - Truco para hacer árboles con imagenes fijas PNG: https://www.youtube.com/watch?v=PybkJD2kr_8
+  - Truco para hacer árboles con imágenes fijas PNG: https://www.youtube.com/watch?v=PybkJD2kr_8
   - https://www.youtube.com/watch?v=R_cn8Eoup4o
-    1. Usar `Emission` en un cubo para añadir niebla/partícula
-    2. Truco para masas de árboles con 2 pngs
+    1. Usar `Emission` en un cubo para añadir niebla/partículas.
+    2. Truco para masas de árboles con 2 pngs.
+  - https://www.youtube.com/watch?v=qekENc5-8aw
+    1. Usar imágenes en iluminación.
+    2. Truco para mejorar HDR en iluminación de skytexture de Blender.
+    3. Usar `Noise Texture` para reducir repetición de texturas.
+    4. Modificador `Multiresolution` te permite controlar las subdivisiones mejor.
 
 ### Otros enlaces:
 - Blender Shortcuts: https://hollisbrown.github.io/blendershortcuts
