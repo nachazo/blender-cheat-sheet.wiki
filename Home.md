@@ -37,6 +37,7 @@ Lo interesante aquí es:
     3. Nodo `Camera Data` para utilizar como factor de mezcla en función de distancia de la cámara ([otro uso](https://www.youtube.com/watch?v=JcK9nu4UO7w)).
     4. Nodo `Ambient Oclussion`.
     5. Utilizar `Sheen` de BSDF para añadir detalle de polvo.
+  - https://youtu.be/BkjyyNPQp8E?si=DzUimjKUmABwgHxs&t=209: Con la misma textura, añade cambios de color/manchas.
 - Modelado
   - Generar personajes con MakeHuman con poses de mixamo: https://www.youtube.com/watch?v=a6Jd6rBDk-0
   - Molduras sencillas y rápidas con perfiles: https://www.youtube.com/watch?v=96hKdsLmvK0
