@@ -166,6 +166,10 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
+ - [UV Packer](https://www.uv-packer.com/download/): Optimiza el empaquetado del mapeado UV de texturas.
+
+&nbsp;
+
  - [Easy PBR](https://codeofart.gumroad.com/l/EasyPBR): Algunas facilidades para manejar texturas PBR (y bakear).
  - [Auto-bake Tools](https://github.com/GarikDog/autobake_tools): Bakeo fácil de texturas.
  - ⭐️ [BakeMaster](https://github.com/KirilStrezikozin/BakeMaster-Blender-Addon): Otra para gestionar el bakeo de texturas. Muy completa, gratis desde github ([descripción](https://blendermarket.com/products/bakemaster)).
@@ -359,6 +363,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Painterly Planes](https://blenderaddons.store/b/1gFPe): Aplica un efecto de pintura acrílica artística a los objetos.
  - [Image 2 Mesh](https://www.youtube.com/watch?v=cXnETy9wHp4): Genera geometría desde imagenes.
  - [RetopoFlow](https://github.com/CGCookie/retopoflow): Repotología (optimización de modelos) para Blender.
+ - [Analyze Mesh](https://blendermarket.com/products/analyse-mesh): Chequea la retopología de un modelo (permite elegir por rangos de vértices, etc).
  - [JRemesh Tools](https://github.com/jayanam/jremesh-tools): Wrapper para la aplicación de repotología con [Instant Meshes](https://github.com/wjakob/instant-meshes).
  - [AI Render](https://airender.gumroad.com/l/ai-render): Haces una escena básica y la "renderizas" con IA (Stable Diffusion).
 
