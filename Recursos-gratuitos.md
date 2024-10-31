@@ -321,6 +321,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [CloudRig](https://extensions.blender.org/add-ons/cloudrig/): Ayuda creando bones y controladores.
  - [Quick Attach](https://blendermarket.com/products/quick-attach--transfer-weight/): En un click adjunta objetos a modelos riggeados.
  - [Lazy Animation](https://blendermarket.com/products/lazy-animation): Para crear animaciones simples rápidas de objetos en pocos clicks.
+ - [Lazy Bones](https://blendermarket.com/products/lazy-bones): Para crear bones de manera rápida desde un modelo.
 
 &nbsp;
 
@@ -377,6 +378,7 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
  - ⭐️ [Digital Lens Dirt Pack](https://hellfx.gumroad.com/l/digitallensdirt): Añade de forma sencilla un efecto de suciedad de lente.
+ - [Imperfect Aperture Maps For Perfect Cgi Bokeh](https://blendermarket.com/products/free-sample-imperfect-aperture-maps-for-perfect-cgi-bokeh): Otro para añadir efecto de suciedad rápido en la lente.
  - [Free Welder Objects](https://blender-addons.gumroad.com/l/free_welder_generator): "Mezcla" objetos de forma "natural" añadiendo un efecto de reborde en las uniones.
  - [MACHIN3tools](https://github.com/nessaki/MACHIN3tools): Paquete de herramientas para modelado avanzado en más detalle (versión 2021 gratis, [info de pago](https://machin3.gumroad.com/l/MACHIN3tools)).
  - [Parallax Occlusion Nodesetup](https://mrrolord.gumroad.com/l/BlenderPOM): Otra forma de generar geometria con displacement y normals.
