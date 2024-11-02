@@ -27,6 +27,7 @@ Lo interesante aquí es:
   - Añadir decals pintando con textura: https://www.youtube.com/watch?v=ilaD-V8R1gI
   - Uso de displacement para generar decoraciones/patrones: https://www.youtube.com/watch?v=iv4ka8uax6A
   - Evitar repetición excesiva en texturas tileadas (interesante uso de voronoi y UV): https://www.youtube.com/watch?v=o0Mc8fjSAA0
+  - En 4.3: `Gabor Texture` (como sustituto de voronoi).
   - Uso sencillo de varios UV maps en un shader en un solo objeto: https://www.youtube.com/watch?v=JArsx558uCw
   - ⭐ Técnicas básicas con texturas/shaders (variación de tiles, suciedad, displacement fácil): https://www.youtube.com/watch?v=MOb8_uumaFw
   - Cosas aleatorias en Shaders con nodos (_Object info ➝ Random y Color Ramp_): https://www.youtube.com/watch?v=h-TUsG9-hTA
