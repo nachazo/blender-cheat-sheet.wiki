@@ -61,6 +61,7 @@ Lo interesante aquí es:
     2. Truco para mejorar HDR en iluminación de skytexture de Blender.
     3. Usar `Noise Texture` para reducir repetición de texturas.
     4. Modificador `Multiresolution` te permite controlar las subdivisiones mejor.
+  - Dynamic LOD / Nanite: https://www.youtube.com/watch?v=Lc2KB8tIZaM
 
 ### Otros enlaces:
 - Blender Shortcuts: https://hollisbrown.github.io/blendershortcuts
