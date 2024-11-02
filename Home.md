@@ -62,6 +62,7 @@ Lo interesante aquí es:
     3. Usar `Noise Texture` para reducir repetición de texturas.
     4. Modificador `Multiresolution` te permite controlar las subdivisiones mejor.
   - Dynamic LOD / Nanite: https://www.youtube.com/watch?v=Lc2KB8tIZaM
+  - `SHIFT` + `W`: "Doblar" geometría seleccioanda (https://www.tiktok.com/@aeonnect/video/7345413627404487941).
 
 ### Otros enlaces:
 - Blender Shortcuts: https://hollisbrown.github.io/blendershortcuts
