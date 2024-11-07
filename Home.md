@@ -21,6 +21,7 @@ Lo interesante aquí es:
   - Si mueves pulsando `CTRL`, el objeto se pega a los cuadrados de la rejilla (grid).
   - Hacer suelo sencillo: Divisiones + Displacement, "New texture" -> Cloud.
   - Pulsar `G` para mover y luego `B` para seleccionar un punto "base" (cara, vértice...): ahora puedes mover en un plano de forma sencilla ([video](https://www.youtube.com/watch?v=UKFNTKIoad8)).
+  - `SHIFT` + `R`: Repite la última acción.
 
 ### Videos con procedimientos:
 - Shaders/texturas
