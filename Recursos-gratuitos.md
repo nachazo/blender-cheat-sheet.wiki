@@ -169,6 +169,7 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
  - [UV Packer](https://www.uv-packer.com/download/): Optimiza el empaquetado del mapeado UV de texturas.
+ - [Brushstroke Tools](https://extensions.blender.org/add-ons/brushstroke-tools/): Herramientas de acabado artístico de pintura mediante pinceles.
 
 &nbsp;
 
@@ -244,7 +245,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Real Clouds](https://cgcool.gumroad.com/l/pxmfd): Para generar nubes.
   - [KH-Cloud](https://www.youtube.com/watch?v=JWKrQoowQsY): Para generar nubes.
   - [Cloud Shader](https://advladart.gumroad.com/l/dmnvv): Para generar nubes.
-  - ⭐️ [https://maroc777772.gumroad.com/l/Cloud-Generator-V2](https://maroc777772.gumroad.com/l/Cloud-Generator-V2): Genera nubes a partir de un objeto.
+  - ⭐️ [Cloud Generator](https://maroc777772.gumroad.com/l/Cloud-Generator-V2): Genera nubes a partir de un objeto.
 
 &nbsp;
 
