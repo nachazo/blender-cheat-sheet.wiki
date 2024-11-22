@@ -234,7 +234,7 @@ Listado de recursos gratuitos para Blender y 3D.
   <summary>🌥️ <b>Iluminación, nubes, detalles y ambientación</b></summary>
 &nbsp;
 
-  - ⭐️ *Dinamic Sky*: Gestiona luz ambiente, cielo y nubles, con pocas opciones pero rápido.
+  - ⭐️ *Dynamic Sky*: Gestiona luz ambiente, cielo y nubles, con pocas opciones pero rápido.
   - ⭐️ [Easy HDRI](https://codeofart.gumroad.com/l/EasyHDRI): Ayuda a la gestión de iluminación HDRi.
   - [Gaffer](https://github.com/gregzaal/Gaffer): Gestión rápida de iluminación y HDRi.
 
