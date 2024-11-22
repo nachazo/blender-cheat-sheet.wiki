@@ -130,6 +130,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ *Node Wrangler*: Amplía funcionalidades de los nodos en Shaders (materiales).
  - *Node Arrange*: Para ordenar nodos de shading.
  - ⭐️ *Material Utilities*: Añade opciones de gestión en materiales y limpieza duplicados.
+ - *Material Library*: Este add-on nativo trae unos cuantos materiales procedurales comunes (configurables).
 
 &nbsp;
 
@@ -186,6 +187,8 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Daz3D](https://www.daz3d.com/): Software de terceros para crear personajes. Permite exportar e importar a Blender.
  - [Tiny Eye](https://tinynocky.gumroad.com/l/tinyeye): Generador procedural de ojos (con Geometry Nodes).
  - [Home Builder 3](https://creativedesigner3d.com/2023/03/03/home-builder-3/): Herramienta de arquitectura para diseño de interiores de viviendas.
+
+ - [Import As Decal](https://amanbairwal.gumroad.com/l/ImportAsDecal): Uno de los pocos add-ons gratuitos para añadir "decals" y con opciones para integrarlos bastante buenas.
 </details>
 &nbsp;
 
@@ -307,6 +310,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Ultimate Lightning Pack](https://hellfx.gumroad.com/l/lightningpack): Genera rayos fácilmente.
   - [Blender Dynamic VFX](https://blendermarket.com/products/blender-dynamic-vfx---elemental-asset-pack): Otro pack con versión gratis para efectos de fuego, rayos, etc.
   - [Melt Generator Geometry Node](https://shop.beacons.ai/blenderhub/869d6b57-e2fd-4060-be2c-930c9a2c2c43): Aplica una especie de efecto de quemado/lava a un objeto.
+  - [Smoke And Fire VFX Simulation Pack ](https://motionarray.com/stock-motion-graphics/smoke-and-fire-vfx-simulation-pack-765249): Pack gratis con una serie de humos, fuegos, etc animados en formato VDB.
 </details>
 &nbsp;
 
