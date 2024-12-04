@@ -120,6 +120,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Action Recorder](https://github.com/InamuraJIN/ActionRecorder): Te permite hacer "macros" (una serie de acciones repetitivas para re-aplicar con un solo click).
  - [Booltron](https://extensions.blender.org/add-ons/booltron): Opciones para booleanas más rápidas y sencillas.
  - ⭐️ [Advanced Array 01](https://shop.imeshh.com/product/advanced-array-01/): GeoNode que es un modificador de Array mucho más avanzado y con más opciones.
+ - [Simple Deform Helper](https://extensions.blender.org/add-ons/simple-deform-helper/): Añade un Modifier para deformar de forma sencilla y correcta objetos.
 </details>
 &nbsp;
 
@@ -359,6 +360,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
  - *Images as Planes*: Método más sencillo/rápido para importar imagenes planas.
  - ⭐️ *Scatter Objects*: Permite distribuir un objeto sobre el espacio de otro, con distintas opciones ([cómo se usa](https://www.youtube.com/watch?v=shPEZM1TQ1g)).
+ - ⭐️ [Colorista](https://extensions.blender.org/add-ons/colorista/): Permite editar color, contraste y muchas más características finales de la iamgen de forma sencilla.
  - *Cell Fracture*: Herramienta para fracturar/romper objetos.
  - [Super Fast Render 3](https://pidgeontools.gumroad.com/l/SuperFastRender): Opciones para optimizar tiempo de renderizado.
  - [Camera Cull Pro](https://blenderlabs.gumroad.com/l/cameracullprov2): Elimina los modelados fuera del marco de cámara de renderizado (optimiza tiempos).
