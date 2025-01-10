@@ -64,6 +64,7 @@ Lo interesante aquí es:
     4. Modificador `Multiresolution` te permite controlar las subdivisiones mejor.
   - Dynamic LOD / Nanite: https://www.youtube.com/watch?v=Lc2KB8tIZaM
   - `SHIFT` + `W`: "Doblar" geometría seleccioanda (https://www.tiktok.com/@aeonnect/video/7345413627404487941).
+  - Generar 3D desde imagen 2D con depth map: https://www.youtube.com/watch?v=RhfskbbljiQ
 
 ### Otros enlaces:
 - Blender Shortcuts: https://hollisbrown.github.io/blendershortcuts
