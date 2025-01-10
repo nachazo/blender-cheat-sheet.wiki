@@ -189,6 +189,8 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Tiny Eye](https://tinynocky.gumroad.com/l/tinyeye): Generador procedural de ojos (con Geometry Nodes).
  - [Home Builder 3](https://creativedesigner3d.com/2023/03/03/home-builder-3/): Herramienta de arquitectura para diseño de interiores de viviendas.
 
+&nbsp;
+
  - [Import As Decal](https://amanbairwal.gumroad.com/l/ImportAsDecal): Uno de los pocos add-ons gratuitos para añadir "decals" y con opciones para integrarlos bastante buenas.
 </details>
 &nbsp;
