@@ -101,7 +101,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
  - ⭐️ *Extra Objects*: Más formas y tipos de objeto, como base de modelados.
  - ⭐️ *Tissue*: Para aplicar un objeto sobre otro (para hacer patrones p.ej.) sustituyendo o superponiendo a su geometría de forma sencilla.
- - ⭐️ *Loop Tools*: Opciones extra cuando tienes un loop seleccionado.
+ - ⭐️ *[Loop Tools](https://extensions.blender.org/add-ons/looptools/)*: Opciones extra cuando tienes un loop seleccionado.
  - *Bool Tool*: Herramientas más rápidas para aplicar y usar booleanas.
  - *Copy Attributes Menu*: Al copiar objetos, más opciones para copiar-pegar distintos atributos (modificadores, escala...).
  - ⭐️ *Align Tools*: Alinea los objetos seleccionados respecto al objeto activo.
@@ -122,6 +122,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ [Advanced Array 01](https://shop.imeshh.com/product/advanced-array-01/): GeoNode que es un modificador de Array mucho más avanzado y con más opciones.
  - [Simple Deform Helper](https://extensions.blender.org/add-ons/simple-deform-helper/): Añade un Modifier para deformar de forma sencilla y correcta objetos.
  - [Modal Lattice Resolution](https://extensions.blender.org/add-ons/modal-lattice-resolution/): Facilita la creación de la técnica "lattice" para deformar mejor geometría.
+ - [EdgeFlow](https://extensions.blender.org/add-ons/edgeflow/): Permite adaptar formas curvas de forma más sencilla, con la geometría y cortes realizados.
 </details>
 &nbsp;
 
@@ -344,6 +345,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ [Camera Shakify](https://github.com/EatTheFuture/camera_shakify): Añade un pequeño movimiento que dota de realismo a la cámara en una animación.
  - [Physics Dropper](https://blendermarket.com/products/physics-dropper): Replica físicas para colocar objetos (link a la [versión gratis a github](https://github.com/Ladypoly/Serpens-Bledner-Addons/tree/main/PhysicsDropper) en el texto).
  - [Simplicage](https://blendermarket.com/products/simplicage/): Físicas simples (deformaciones etc) aprovechándose del sistema de ropa de Blender.
+ - ⭐️ [Quick Rigid](https://extensions.blender.org/add-ons/quick-rigid/): Coloca más fácilmente objeto con físicas simples. Elije un "activo" y un "pasivo" y los objetos se colocarán colisionando como indiques.
 
 &nbsp;
 
