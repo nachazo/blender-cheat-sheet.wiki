@@ -121,6 +121,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Booltron](https://extensions.blender.org/add-ons/booltron): Opciones para booleanas más rápidas y sencillas.
  - ⭐️ [Advanced Array 01](https://shop.imeshh.com/product/advanced-array-01/): GeoNode que es un modificador de Array mucho más avanzado y con más opciones.
  - [Simple Deform Helper](https://extensions.blender.org/add-ons/simple-deform-helper/): Añade un Modifier para deformar de forma sencilla y correcta objetos.
+ - [Modal Lattice Resolution](https://extensions.blender.org/add-ons/modal-lattice-resolution/): Facilita la creación de la técnica "lattice" para deformar mejor geometría.
 </details>
 &nbsp;
 
@@ -152,6 +153,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Ucupaint](https://extensions.blender.org/add-ons/ucupaint/): Para administrar/pintar capas de texturas.
  - [HAS Paint layers](https://hirourk.gumroad.com/l/haspaintlayers): Más para pintar por capas.
  - [Ravage 2](https://thefauxrogue.gumroad.com/l/ravage): Otro más con versión gratis que imita el workflow de programas tipo Substance Painter ([pequeño manual rápido](https://www.youtube.com/watch?v=UBHnCOmTXWY)).
+ - [Paint System](https://tawansunflower.gumroad.com/l/paint_system): Pintar con pinceles sobre el 3D con capas.
 
 &nbsp;
 
@@ -180,6 +182,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ [BakeMaster](https://github.com/KirilStrezikozin/BakeMaster-Blender-Addon): Otra para gestionar el bakeo de texturas. Muy completa, gratis desde github ([descripción](https://blendermarket.com/products/bakemaster)).
  - ⭐️ [Bystedts Blender Baker](https://3dbystedt.gumroad.com/l/JAqLT): Otra para gestionar el bakeo de texturas.
  - [KH Materials](https://www.youtube.com/watch?v=4xmzEXkKYww): Algunas herramientas rápidas para nodos de shaders (mezcla de color, bump, etc).
+ - ⭐️ [GrabDoc](https://github.com/oRazeD/GrabDoc): Para bakear. Crea una cámara concreta y permite bakear texturas tipo trim ([+ info](https://razed.gumroad.com/l/grabdoc)).
 
 &nbsp;
 
@@ -267,6 +270,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [HDRI Sun Aligner](https://github.com/akej74/hdri-sun-aligner): Automáticamente alinea un "Sun" con el punto más brillante de un HDRI.
   - [Extra Lights](https://github.com/jlampel/extra_lights): Presets de iluminaciones fotográficas para añadir como un objeto de luz más.
   - [LeoMoon LightStudio](https://leomoon.com/store/plugins/leomoon-lightstudio/): Para gestionar la iluminación: luces, presets, HDRIs...
+  - [Light Helper](https://extensions.blender.org/add-ons/lighthepler/): Permite excluir y afectar objetos de una fuente de luz de forma selectiva.
 
 &nbsp;
 
@@ -362,7 +366,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
  - *Images as Planes*: Método más sencillo/rápido para importar imagenes planas.
  - ⭐️ *Scatter Objects*: Permite distribuir un objeto sobre el espacio de otro, con distintas opciones ([cómo se usa](https://www.youtube.com/watch?v=shPEZM1TQ1g)).
- - ⭐️ [Colorista](https://extensions.blender.org/add-ons/colorista/): Permite editar color, contraste y muchas más características finales de la iamgen de forma sencilla.
+ - ⭐️ [Colorista](https://extensions.blender.org/add-ons/colorista/): Permite editar color, contraste y muchas más características finales de la imagen de forma sencilla.
  - *Cell Fracture*: Herramienta para fracturar/romper objetos.
  - [Super Fast Render 3](https://pidgeontools.gumroad.com/l/SuperFastRender): Opciones para optimizar tiempo de renderizado.
  - [Camera Cull Pro](https://blenderlabs.gumroad.com/l/cameracullprov2): Elimina los modelados fuera del marco de cámara de renderizado (optimiza tiempos).
