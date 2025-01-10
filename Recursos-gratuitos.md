@@ -338,6 +338,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Quick Attach](https://blendermarket.com/products/quick-attach--transfer-weight/): En un click adjunta objetos a modelos riggeados.
  - [Lazy Animation](https://blendermarket.com/products/lazy-animation): Para crear animaciones simples rápidas de objetos en pocos clicks.
  - [Lazy Bones](https://blendermarket.com/products/lazy-bones): Para crear bones de manera rápida desde un modelo.
+ - [Commotion](https://extensions.blender.org/add-ons/commotion/): Facilita animaciones avanzadas, como desplazar movimientos entre objetos y crear efectos dinámicos basados en proximidad
 
 &nbsp;
 
