@@ -237,6 +237,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Rock Generator Blender Geometry Nodes](https://blenderaddons.store/b/rock-generator-blender-geometry-nodes): Generador de rocas.
  - [Rock Cliff Maker](https://maroc777772.gumroad.com/l/rzhlr): Otro generado de rocas.
  - [Free Stair Generator Blender Geometry Node](https://blenderaddons.store/b/free-stair-generator-blender-geometry-node): Generador de escaleras (nº de escalones, tamaños, etc).
+ - [MTree](https://github.com/MaximeHerpin/modular_tree): Creación de árboles "proceduralmente" a través de nodos.
 </details>
 &nbsp;
 
@@ -339,6 +340,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Lazy Animation](https://blendermarket.com/products/lazy-animation): Para crear animaciones simples rápidas de objetos en pocos clicks.
  - [Lazy Bones](https://blendermarket.com/products/lazy-bones): Para crear bones de manera rápida desde un modelo.
  - [Commotion](https://extensions.blender.org/add-ons/commotion/): Facilita animaciones avanzadas, como desplazar movimientos entre objetos y crear efectos dinámicos basados en proximidad
+ - [Animation Nodes](https://animation-nodes.com/): Genera animaciones usando nodos de forma sencilla.
 
 &nbsp;
 
