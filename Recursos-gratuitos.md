@@ -385,6 +385,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [RetopoFlow](https://github.com/CGCookie/retopoflow): Repotología (optimización de modelos) para Blender.
  - [Analyze Mesh](https://blendermarket.com/products/analyse-mesh): Chequea la retopología de un modelo (permite elegir por rangos de vértices, etc).
  - [JRemesh Tools](https://github.com/jayanam/jremesh-tools): Wrapper para la aplicación de repotología con [Instant Meshes](https://github.com/wjakob/instant-meshes).
+ - [QRemeshify](https://github.com/ksami/QRemeshify): Sencillo para hacer retopología ([video](https://www.youtube.com/watch?v=pCEzOkmrAck)).
  - [AI Render](https://airender.gumroad.com/l/ai-render): Haces una escena básica y la "renderizas" con IA (Stable Diffusion).
 
 &nbsp;
