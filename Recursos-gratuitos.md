@@ -123,6 +123,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Simple Deform Helper](https://extensions.blender.org/add-ons/simple-deform-helper/): Añade un Modifier para deformar de forma sencilla y correcta objetos.
  - [Modal Lattice Resolution](https://extensions.blender.org/add-ons/modal-lattice-resolution/): Facilita la creación de la técnica "lattice" para deformar mejor geometría.
  - [EdgeFlow](https://extensions.blender.org/add-ons/edgeflow/): Permite adaptar formas curvas de forma más sencilla, con la geometría y cortes realizados.
+ - [Easy Pivot](https://blendermarket.com/products/easypivot): Cambia rápidamente el punto de pivotar un objeto.
 </details>
 &nbsp;
 
@@ -452,6 +453,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Spline**: https://spline.design - *Herramienta IA online para generar modelos 3D simples desde imagen.*
 * **HyperHuman**: https://hyperhuman.deemos.com/rodin - *Herramienta IA online para generar modelos 3D desde texto y/o imagen.*
 * **SF3D: Stable Fast 3D**: https://huggingface.co/spaces/stabilityai/stable-fast-3d - *Herramienta IA online para generar modelos 3D desde imagen.*
+* **Hunyuan 3D**: https://www.youtube.com/watch?v=4dZ2L7VY94A - *Herramienta IA local, instalable en tu equipo, para generar modelos 3D desde imagen.*
 
 &nbsp;
 
