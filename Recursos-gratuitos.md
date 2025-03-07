@@ -124,6 +124,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Modal Lattice Resolution](https://extensions.blender.org/add-ons/modal-lattice-resolution/): Facilita la creación de la técnica "lattice" para deformar mejor geometría.
  - [EdgeFlow](https://extensions.blender.org/add-ons/edgeflow/): Permite adaptar formas curvas de forma más sencilla, con la geometría y cortes realizados.
  - [Easy Pivot](https://blendermarket.com/products/easypivot): Cambia rápidamente el punto de pivotar un objeto.
+ - [Quick Menu](https://github.com/passivestar/quickmenu): Menú rápido con un montón de acciones sobre objetos automatizadas.
 </details>
 &nbsp;
 
@@ -344,6 +345,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Lazy Bones](https://blendermarket.com/products/lazy-bones): Para crear bones de manera rápida desde un modelo.
  - [Commotion](https://extensions.blender.org/add-ons/commotion/): Facilita animaciones avanzadas, como desplazar movimientos entre objetos y crear efectos dinámicos basados en proximidad
  - [Animation Nodes](https://animation-nodes.com/): Genera animaciones usando nodos de forma sencilla.
+ - [Cyanpuppets AI Motion Capture Plugin](https://cyanpuppets.myshopify.com/): Plugin de captura de movimiento AI: se conecta a una cámara 1080p, se ejecuta en ulocal 8 GB de VRAM ([version gratis en discord](https://discord.gg/jrHDeb3E9u)) ([demo](https://x.com/cyanpuppets/status/1897475610039214256)).
 
 &nbsp;
 
