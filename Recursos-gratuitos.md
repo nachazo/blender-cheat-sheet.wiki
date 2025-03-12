@@ -346,6 +346,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Commotion](https://extensions.blender.org/add-ons/commotion/): Facilita animaciones avanzadas, como desplazar movimientos entre objetos y crear efectos dinámicos basados en proximidad
  - [Animation Nodes](https://animation-nodes.com/): Genera animaciones usando nodos de forma sencilla.
  - [Cyanpuppets AI Motion Capture Plugin](https://cyanpuppets.myshopify.com/): Plugin de captura de movimiento AI: se conecta a una cámara 1080p, se ejecuta en ulocal 8 GB de VRAM ([version gratis en discord](https://discord.gg/jrHDeb3E9u)) ([demo](https://x.com/cyanpuppets/status/1897475610039214256)).
+ - [Uthana](https://uthana.com): Herramienta IA web (en beta/prueba) que dado un modelo rigeado (un personaje por ejemplo) puedes crear animaciones indicadas desde texto o un video simple.
 
 &nbsp;
 
