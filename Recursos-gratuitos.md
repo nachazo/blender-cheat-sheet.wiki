@@ -48,6 +48,9 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Quixel Mixer**: https://quixel.com/mixer
   * *Herramienta de edición de materiales y texturas que permite a los usuarios crear y personalizar materiales fotorealistas de manera intuitiva. De Epic Games (Unreal Engine). La **licencia** de SUS materiales es la misma que Megascans, si no los usas, es **gratis**.*
 
+* **Material Maker**: https://www.materialmaker.org/
+  * *Herramienta simple y gratis para crear materiales y texturas con nodos.*
+
 * **Adobe Substance 3D**: https://www.adobe.com/es/creativecloud/3d-ar.html
   * *Suite de herramientas líder en la industria para la creación de materiales, texturas y modelos 3D de alta calidad. **DE PAGO**.*
 
@@ -436,6 +439,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Polycam**: https://poly.cam - *Herramientas IA online para generar modelos 3D simples, capturas 3D y trabajo con texturas.* 
 * **lumalabs**: https://lumalabs.ai - *Herramientas IA online para generar modelos 3D simples o capturas escenas con Gaussian Splating.*
 * **3dpresso**: https://3dpresso.ai - *Herramienta IA para generar modelo 3D desde imagenes de video.*
+* **3DGS Render**: https://blendermarket.com/products/3dgs-render-by-kiri-engine - *Addon para trabajar e importar archivos/capturas Gaussian Splating.*
   
 &nbsp;
 
