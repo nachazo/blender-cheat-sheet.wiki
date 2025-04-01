@@ -462,6 +462,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **HyperHuman**: https://hyperhuman.deemos.com/rodin - *Herramienta IA online para generar modelos 3D desde texto y/o imagen.*
 * **SF3D: Stable Fast 3D**: https://huggingface.co/spaces/stabilityai/stable-fast-3d - *Herramienta IA online para generar modelos 3D desde imagen.*
 * **Hunyuan 3D**: https://www.youtube.com/watch?v=4dZ2L7VY94A - *Herramienta IA local, instalable en tu equipo, para generar modelos 3D desde imagen.*
+* **Tripo.ai**: https://www.tripo3d.ai - *Herramienta IA online para generar modelos 3D desde imagen. También para ejecutar desde tu equipo [[open source 1](https://github.com/VAST-AI-Research/TripoSG), [open source 2](https://github.com/VAST-AI-Research/TripoSF), [video](https://www.youtube.com/watch?v=kYB7N9HSzwA)].*
 
 &nbsp;
 
