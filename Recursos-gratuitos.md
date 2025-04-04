@@ -176,7 +176,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Anti-Seam](https://thatimster.gumroad.com/l/juLNpq): Elimina bordes repetitivos en texturas.
  - [Dream Textures](https://github.com/carson-katri/dream-textures): Integra la IA Stable Diffusion para crear texturas, upscale, etc (se ejecuta en local).
  - [DT2DB](https://amanbairwal.gumroad.com/l/dt2db): Combinado con Dream Textures, sirve para que no solo sea textura de imagen, si no PBR.
- - [Pbr Texture & Material Generator](https://blendermarket.com/products/pbr-texture-material-generator-for-blender): Desde una imagen plana, añade el resto de texturas para tener un material PBR (y otras opciones). Versión gratis solo dentro de Blender (no permite exportar).
+ - ⭐️ [Pbr Texture & Material Generator](https://blendermarket.com/products/pbr-texture-material-generator-for-blender): Desde una imagen plana, añade el resto de texturas para tener un material PBR (y otras opciones). Versión gratis solo dentro de Blender (no permite exportar).
 
 &nbsp;
 
@@ -266,6 +266,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [KH-Cloud](https://www.youtube.com/watch?v=JWKrQoowQsY): Para generar nubes.
   - [Cloud Shader](https://advladart.gumroad.com/l/dmnvv): Para generar nubes.
   - ⭐️ [Cloud Generator](https://maroc777772.gumroad.com/l/Cloud-Generator-V2): Genera nubes a partir de un objeto.
+  - [VDB Clouds](https://blendermarket.com/products/vdb-clouds-100-pack): Seis nubes gratuitas en formato VDB.
 
 &nbsp;
 
@@ -314,6 +315,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Liquid Bubble Addon](https://maroc777772.gumroad.com/l/Liquid-Bubble-Addon): Para generar líquidos.
   - ⭐️ [Dynamic Stylized Water](https://dnslv.gumroad.com/l/dynwaterGN): Geometry node para generar masas de agua.
   - [Aqua Shader](https://chuckcg.gumroad.com/l/sxbcnw): Pack de agua (y algún terreno) ([explicación](https://www.youtube.com/watch?v=eaC546fvv0o)).
+  - [Rain Simulator](https://blendermarket.com/products/rain): La versión gratis genera una lluvia y efectos de la misma de forma simple.
 
 &nbsp;
 
@@ -420,6 +422,10 @@ Listado de recursos gratuitos para Blender y 3D.
 
  - [T3D GN Presets](https://extensions.blender.org/add-ons/t3d-gn-presets/): Pack de nodos versátiles variados para Geometry Nodes. Algunas funciones intersantes listas para usar.
  - [PolyQuilt For Retopology](https://blenderaddons.store/b/polyquilt-free-addon-for-retopology-in-blender): Para retoplogía y crear malla sobre un objeto. Alternativa gratuita a Retopoflow.
+
+&nbsp;
+
+ - [BlendXWeb Viewer](https://github.com/berloop/blender-web-viewer): Visualiza tus resultados de Blender en la web, con un visualizador Javascript ([más info](https://blendermarket.com/products/blendxweb)).
 
 &nbsp;
 
