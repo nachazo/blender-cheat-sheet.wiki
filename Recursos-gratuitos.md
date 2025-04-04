@@ -178,6 +178,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Dream Textures](https://github.com/carson-katri/dream-textures): Integra la IA Stable Diffusion para crear texturas, upscale, etc (se ejecuta en local).
  - [DT2DB](https://amanbairwal.gumroad.com/l/dt2db): Combinado con Dream Textures, sirve para que no solo sea textura de imagen, si no PBR.
  - ⭐️ [Pbr Texture & Material Generator](https://blendermarket.com/products/pbr-texture-material-generator-for-blender): Desde una imagen plana, añade el resto de texturas para tener un material PBR (y otras opciones). Versión gratis solo dentro de Blender (no permite exportar).
+ - [Quick Roughness Layers](https://amanbairwal.gumroad.com/l/QRLAddon): Añade de forma rápida presets de roughness para añadir detalle de rayaduras, reflejos, etc.
 
 &nbsp;
 
@@ -203,7 +204,8 @@ Listado de recursos gratuitos para Blender y 3D.
 
 &nbsp;
 
- - [Import As Decal](https://amanbairwal.gumroad.com/l/ImportAsDecal): Uno de los pocos add-ons gratuitos para añadir "decals" y con opciones para integrarlos bastante buenas.
+ - ⭐️ [Import As Decal](https://amanbairwal.gumroad.com/l/ImportAsDecal): Uno de los pocos add-ons gratuitos para añadir "decals" y con opciones para integrarlos bastante buenas.
+ - [Transfer Images](https://amanbairwal.gumroad.com/l/TransferImages): Ayuda a mapear UV texturas desde una imagen normal o fotografía, de forma directa sin trabajar como textura.
 </details>
 &nbsp;
 
