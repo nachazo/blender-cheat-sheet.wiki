@@ -128,6 +128,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [EdgeFlow](https://extensions.blender.org/add-ons/edgeflow/): Permite adaptar formas curvas de forma más sencilla, con la geometría y cortes realizados.
  - [Easy Pivot](https://blendermarket.com/products/easypivot): Cambia rápidamente el punto de pivotar un objeto.
  - [Quick Menu](https://github.com/passivestar/quickmenu): Menú rápido con un montón de acciones sobre objetos automatizadas.
+ - [QuickSnap](https://github.com/JulienHeijmans/quicksnap): Pega/mueve de forma rápida caras/vertices/objetos a otras caras/vertices/objetos.
 </details>
 &nbsp;
 
@@ -213,7 +214,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - *ANT Landscape*: Para generar terrenos sencillos.
  - ⭐️ [The Plant Library](https://blendermarket.com/products/the-plant-library) + [Biome Reader](https://www.geoscatter.com/download.html#biome-reader): Add-on para vegetación, biomas y entorno natural.
  - ⭐️ [Gscatter](https://store.gscatter.com/account/gscatter): Add-on para vegetación, biomas y entorno natural.
- - [OpenScatter](https://github.com/GitMay3D/OpenScatter): Add-on para vegetación, biomas y entorno natural. Scatter gratuito con muchas opciones, sin librería de objetos ([tutorial](https://www.youtube.com/watch?v=cYpZm7c0KI8)).
+ - ⭐️ [OpenScatter](https://github.com/GitMay3D/OpenScatter): Add-on para vegetación, biomas y entorno natural. Scatter gratuito con muchas opciones, sin librería de objetos ([tutorial](https://www.youtube.com/watch?v=cYpZm7c0KI8)).
  - [Vegeta](https://cgcool.gumroad.com/l/wwxpyf): Añade vegetación sencilla en objetos, simple.
  - [Gaea](https://quadspinner.com/download): Software para generar entornos naturales, que luego se puede utilizar en Blender ([un tutorial](https://www.youtube.com/watch?v=so_cX_WR4r0)) ([otro software similar](https://www.world-machine.com/)).
  - [TreeIt](http://www.evolved-software.com/treeit/treeit): Generador gratuito de árboles, luego los puedes exportar ([video explicativo de uso](https://www.youtube.com/watch?v=MqtNiogv41U)).
@@ -467,7 +468,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Spline**: https://spline.design - *Herramienta IA online para generar modelos 3D simples desde imagen.*
 * **HyperHuman**: https://hyperhuman.deemos.com/rodin - *Herramienta IA online para generar modelos 3D desde texto y/o imagen.*
 * **SF3D: Stable Fast 3D**: https://huggingface.co/spaces/stabilityai/stable-fast-3d - *Herramienta IA online para generar modelos 3D desde imagen.*
-* **Hunyuan 3D**: https://www.youtube.com/watch?v=4dZ2L7VY94A - *Herramienta IA local, instalable en tu equipo, para generar modelos 3D desde imagen.*
+* **Hunyuan 3D**: https://www.youtube.com/watch?v=4dZ2L7VY94A & https://www.youtube.com/watch?v=i8wCTmJAVfw - *Herramienta IA local, instalable en tu equipo, para generar modelos 3D desde imagen.*
 * **Tripo.ai**: https://www.tripo3d.ai - *Herramienta IA online para generar modelos 3D desde imagen. También para ejecutar desde tu equipo [[open source 1](https://github.com/VAST-AI-Research/TripoSG), [open source 2](https://github.com/VAST-AI-Research/TripoSF), [video](https://www.youtube.com/watch?v=kYB7N9HSzwA)].*
 
 &nbsp;
