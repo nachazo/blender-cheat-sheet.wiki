@@ -356,6 +356,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Animation Nodes](https://animation-nodes.com/): Genera animaciones usando nodos de forma sencilla.
  - [Cyanpuppets AI Motion Capture Plugin](https://cyanpuppets.myshopify.com/): Plugin de captura de movimiento AI: se conecta a una cámara 1080p, se ejecuta en ulocal 8 GB de VRAM ([version gratis en discord](https://discord.gg/jrHDeb3E9u)) ([demo](https://x.com/cyanpuppets/status/1897475610039214256)).
  - [Uthana](https://uthana.com): Herramienta IA web (en beta/prueba) que dado un modelo rigeado (un personaje por ejemplo) puedes crear animaciones indicadas desde texto o un video simple.
+ - [Camera Controller Addon](https://blender-addons.gumroad.com/l/blender_camera_controller_addon): Te permite controlar la cámara con el móvil (se sincroniza con tu Blender).
 
 &nbsp;
 
