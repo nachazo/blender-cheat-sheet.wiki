@@ -129,6 +129,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Easy Pivot](https://blendermarket.com/products/easypivot): Cambia rápidamente el punto de pivotar un objeto.
  - [Quick Menu](https://github.com/passivestar/quickmenu): Menú rápido con un montón de acciones sobre objetos automatizadas.
  - [QuickSnap](https://github.com/JulienHeijmans/quicksnap): Pega/mueve de forma rápida caras/vertices/objetos a otras caras/vertices/objetos.
+ - ⭐️ [Auto-Constraints](https://superhivemarket.com/products/autoconstraints): Mejora el movimiento/transformación de objetos ajustándose a un plano, etc.
 </details>
 &nbsp;
 
