@@ -161,6 +161,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [HAS Paint layers](https://hirourk.gumroad.com/l/haspaintlayers): Más para pintar por capas.
  - [Ravage 2](https://thefauxrogue.gumroad.com/l/ravage): Otro más con versión gratis que imita el workflow de programas tipo Substance Painter ([pequeño manual rápido](https://www.youtube.com/watch?v=UBHnCOmTXWY)).
  - [Paint System](https://tawansunflower.gumroad.com/l/paint_system): Pintar con pinceles sobre el 3D con capas.
+ - [Tx Layer](https://bookyakuno.gumroad.com/l/tx-layer): Otro addon para texturizar y pintar por capas.
 
 &nbsp;
 
