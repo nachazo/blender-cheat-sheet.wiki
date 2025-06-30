@@ -234,6 +234,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Natural Set](https://chuckcg.gumroad.com/l/joGTC): Sistema sencillo de vegetación, configurable y con zonas de calor.
  - [Simple Geometry Nodes Scatter Tool](https://leonardoambrosini.gumroad.com/l/jhspyz): Sistema sencillo para poblar con vegetación mediante un Geometry Node.
  - [Terrain Sketcher](https://abhiraaid.gumroad.com/l/Terrain-Sketcher): Pack de geonodes para dibujar y configurar bases sencillas de terreno.
+ - [Terrain Mixer](https://extensions.blender.org/add-ons/terrainmixer/): Generado de terrenos avanzando para Cycles, con capas etc (antes de pago, ahora gratis) ([video explicativo de uso](https://www.youtube.com/watch?v=MR-N98T_HMc)).
 
 &nbsp;
 
