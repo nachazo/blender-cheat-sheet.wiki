@@ -133,6 +133,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ [Auto-Constraints](https://superhivemarket.com/products/autoconstraints): Mejora el movimiento/transformación de objetos ajustándose a un plano, etc.
  - [Mesh Align Plus](https://github.com/egtwobits/mesh_mesh_align_plus): Otro para alinear y mover, rotar objetos de forma sencilla.
  - [RePrimitive](https://github.com/eXzacT/RePrimitive): Permite volver a cambiar las características de objetos primitivos (cilindros, esferas, toros, cajas...) en cualquier momento (loops, tamaños, etc).
+ - ⭐️ [mio3 UV](https://extensions.blender.org/add-ons/mio3-uv/): Más opciones para UV unwrapping: alinear, ajustar, girar zonas...
 </details>
 &nbsp;
 
