@@ -130,6 +130,8 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Quick Menu](https://github.com/passivestar/quickmenu): Menú rápido con un montón de acciones sobre objetos automatizadas.
  - [QuickSnap](https://github.com/JulienHeijmans/quicksnap): Pega/mueve de forma rápida caras/vertices/objetos a otras caras/vertices/objetos.
  - ⭐️ [Auto-Constraints](https://superhivemarket.com/products/autoconstraints): Mejora el movimiento/transformación de objetos ajustándose a un plano, etc.
+ - [Mesh Align Plus](https://github.com/egtwobits/mesh_mesh_align_plus): Otro para alinear y mover, rotar objetos de forma sencilla.
+ - [RePrimitive](https://github.com/eXzacT/RePrimitive): Permite volver a cambiar las características de objetos primitivos (cilindros, esferas, toros, cajas...) en cualquier momento (loops, tamaños, etc).
 </details>
 &nbsp;
 
