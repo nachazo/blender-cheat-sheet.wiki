@@ -133,7 +133,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ [Auto-Constraints](https://superhivemarket.com/products/autoconstraints): Mejora el movimiento/transformación de objetos ajustándose a un plano, etc.
  - [Mesh Align Plus](https://github.com/egtwobits/mesh_mesh_align_plus): Otro para alinear y mover, rotar objetos de forma sencilla.
  - [RePrimitive](https://github.com/eXzacT/RePrimitive): Permite volver a cambiar las características de objetos primitivos (cilindros, esferas, toros, cajas...) en cualquier momento (loops, tamaños, etc).
- - ⭐️ [mio3 UV](https://extensions.blender.org/add-ons/mio3-uv/): Más opciones para UV unwrapping: alinear, ajustar, girar zonas...
+ - ⭐️ [Mio3 UV](https://extensions.blender.org/add-ons/mio3-uv/): Más opciones para UV unwrapping: alinear, ajustar, girar zonas...
 </details>
 &nbsp;
 
@@ -364,6 +364,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Cyanpuppets AI Motion Capture Plugin](https://cyanpuppets.myshopify.com/): Plugin de captura de movimiento AI: se conecta a una cámara 1080p, se ejecuta en ulocal 8 GB de VRAM ([version gratis en discord](https://discord.gg/jrHDeb3E9u)) ([demo](https://x.com/cyanpuppets/status/1897475610039214256)).
  - [Uthana](https://uthana.com): Herramienta IA web (en beta/prueba) que dado un modelo rigeado (un personaje por ejemplo) puedes crear animaciones indicadas desde texto o un video simple.
  - [Camera Controller Addon](https://blender-addons.gumroad.com/l/blender_camera_controller_addon): Te permite controlar la cámara con el móvil (se sincroniza con tu Blender).
+ - [FT Anim Picker](https://munorr.gumroad.com/l/ft-anim-picker-blender): Facilita animaciones con un interfaz de selección, controladores, rigs...
 
 &nbsp;
 
