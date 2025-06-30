@@ -83,6 +83,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [3DExport](https://es.3dexport.com/free-3d-models) | `7` | Gratis, royalty free | ~13.000 | De todo un poco |
 | [Maxtree Plant Vol 60](https://maxtree.org/products/plant-models-vol-60/) | `6` | Gratis, sí uso comercial | ~20 | 🌳 Pack de plantas/árboles de buena calidad |
 | [iMeshh](https://shop.imeshh.com/product-category/free-products/) | `6` | Gratis, royalty free | ~140 | Sobretodo para interiores |
+| [Free3D.io](https://free3d.io) | `6` | Gratis, comercial, acreditar | ~900 | Interiores y simples |
 | [Clara.io](https://clara.io/library) | `6` | Dominio público o CC | ~100.000 | No mucha calidad |
 | [wolfstudio.io Furniture](https://wolfstudio.io/assets/) | `6` | CC0 | ~60 | Muebles de hogar buenos |
 | [poly.piza](https://poly.pizza/) | `6` | Varias, hay CC-BY, CC0, etc | ~9.400 | Modelos low poly |
