@@ -461,6 +461,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Stable Projectorz**: https://stableprojectorz.com - *Genera texturas mediante IA en local, con Stable Diffusion.* 
 * **Texture Lab**: https://www.texturelab.xyz - *Herramienta IA online para generar texturas simples.*
 * **Skybox AI**: https://skybox.blockadelabs.com - *Herramienta IA online para generar HDRi desde texto.*
+* **Blender MCP**: https://github.com/ahujasid/blender-mcp - *MCP es un estandar para comunicar agentes IA con un software. Este permite, por ejemplo, utilizar Claude para modelar, etc.*
 
 &nbsp;
 
