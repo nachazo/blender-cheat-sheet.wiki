@@ -67,6 +67,7 @@ Lo interesante aquí es:
   - `SHIFT` + `W`: "Doblar" geometría seleccioanda (https://www.tiktok.com/@aeonnect/video/7345413627404487941).
   - Generar 3D desde imagen 2D con depth map: https://www.youtube.com/watch?v=RhfskbbljiQ
   - Otro para generar 3D desde imagen, por ejemplo un fondo con una foto: https://www.youtube.com/shorts/K4KgTe4mZu8
+  - Cielos, shaders por defecto y HDRIi: https://www.youtube.com/watch?v=6JW88Xtol7A
 
 ### Otros enlaces:
 - Blender Shortcuts: https://hollisbrown.github.io/blendershortcuts
