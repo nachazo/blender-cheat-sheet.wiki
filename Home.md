@@ -66,6 +66,7 @@ Lo interesante aquí es:
   - Dynamic LOD / Nanite: https://www.youtube.com/watch?v=Lc2KB8tIZaM
   - `SHIFT` + `W`: "Doblar" geometría seleccioanda (https://www.tiktok.com/@aeonnect/video/7345413627404487941).
   - Generar 3D desde imagen 2D con depth map: https://www.youtube.com/watch?v=RhfskbbljiQ
+  - Generar 3D desde imagen 2D con depth map generado por IA: https://www.youtube.com/watch?v=cSalVDqfo4c
   - Otro para generar 3D desde imagen, por ejemplo un fondo con una foto: https://www.youtube.com/shorts/K4KgTe4mZu8
   - Cielos, shaders por defecto y HDRIi: https://www.youtube.com/watch?v=6JW88Xtol7A
 
