@@ -43,6 +43,9 @@ Listado de recursos gratuitos para Blender y 3D.
 
 ### ● Aplicaciones de texturas
 
+* **InstaMAT**: https://instamaterial.com/licensing/?pioneer=true
+  * *Aplicación **gratuita** para beneficios de menos de 100.000$. Potente creador de texturas con nodos y sistemas parecidos a Substance 3D.*
+
 * **Materialize**: https://boundingboxsoftware.com/materialize
   * *Aplicación **gratuita** que facilita la conversión de imágenes en mapas de texturas y materiales PBR (Physically Based Rendering) para su uso en entornos 3D.*
 
