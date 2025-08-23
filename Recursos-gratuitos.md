@@ -344,6 +344,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Blender Dynamic VFX](https://blendermarket.com/products/blender-dynamic-vfx---elemental-asset-pack): Otro pack con versión gratis para efectos de fuego, rayos, etc.
   - [Melt Generator Geometry Node](https://shop.beacons.ai/blenderhub/869d6b57-e2fd-4060-be2c-930c9a2c2c43): Aplica una especie de efecto de quemado/lava a un objeto.
   - [Smoke And Fire VFX Simulation Pack ](https://motionarray.com/stock-motion-graphics/smoke-and-fire-vfx-simulation-pack-765249): Pack gratis con una serie de humos, fuegos, etc animados en formato VDB.
+  - [Zibra Free VDB Effects](https://www.zibra.ai/zibravdb-free-effects): Cuatro efectos gratis en vdb (explosión, humo, fuego...).
 </details>
 &nbsp;
 
