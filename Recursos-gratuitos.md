@@ -138,6 +138,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Mesh Align Plus](https://github.com/egtwobits/mesh_mesh_align_plus): Otro para alinear y mover, rotar objetos de forma sencilla.
  - [RePrimitive](https://github.com/eXzacT/RePrimitive): Permite volver a cambiar las características de objetos primitivos (cilindros, esferas, toros, cajas...) en cualquier momento (loops, tamaños, etc).
  - ⭐️ [Mio3 UV](https://extensions.blender.org/add-ons/mio3-uv/): Más opciones para UV unwrapping: alinear, ajustar, girar zonas...
+ - [Easy Blend Normals](https://superhivemarket.com/products/easy-blend-normals): Fusiona suavemente dos objetos, eliminando discontinuidades de superficie.
 </details>
 &nbsp;
 
