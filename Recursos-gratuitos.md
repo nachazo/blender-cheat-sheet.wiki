@@ -506,6 +506,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 * **Jawset Postshot**: https://www.jawset.com - *Aplicación para convertir videos a splats 3D con Gaussian Splatting [tutorial rápido](https://www.youtube.com/watch?v=Xn4h0vJ-wYQ).*
 * **3D Gaussian Splatting Blender Addon**: https://github.com/ReshotAI/gaussian-splatting-blender-addon - *Add-on para cargar escenas de Gaussian Splatting en Blender, experimental.*
+* **Splat Forge**: https://superhivemarket.com/products/splatforge - *Otro add-on para cargar y usar escenas de Gaussian Splatting en Blender.*
  
 &nbsp;
 
