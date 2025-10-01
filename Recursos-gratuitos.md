@@ -346,6 +346,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Melt Generator Geometry Node](https://shop.beacons.ai/blenderhub/869d6b57-e2fd-4060-be2c-930c9a2c2c43): Aplica una especie de efecto de quemado/lava a un objeto.
   - [Smoke And Fire VFX Simulation Pack ](https://motionarray.com/stock-motion-graphics/smoke-and-fire-vfx-simulation-pack-765249): Pack gratis con una serie de humos, fuegos, etc animados en formato VDB.
   - [Zibra Free VDB Effects](https://www.zibra.ai/zibravdb-free-effects): Cuatro efectos gratis en vdb (explosión, humo, fuego...).
+  - [Physical Volume Generator](https://superhivemarket.com/products/physical-volume-generator-free): Genera volúmenes como humo, nubes, etc proceduralmente con físicas y colisiones.
 </details>
 &nbsp;
 
