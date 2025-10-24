@@ -17,6 +17,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [sharetextures](https://www.sharetextures.com/) | `7` | CC0 | ~1.475 | No (pocos) | No | No | - |
 | [cgbookcase.com](https://www.cgbookcase.com) | `7` | CC0 | ~530 | No  | No | No | - |
 | [TextureCan](https://www.texturecan.com) | `7` | CC0 | ~600 | No  | No | Sí | - |
+| [Polyverse](https://hello.polyverse.cloud/Assets/1d366481-0876-4814-bb72-7bd313587f64) | `7` | Gratis hasta 100K | ~600 | Sí | No | No | - |
 | [Quixel Megascans](https://quixel.com/megascans/home?category=surface) | `?` | Gratis. Licencia solo para Unreal. Fuera, de pago | ~10.000 | **Sí** (top) | No | No | Fuera de Unreal Engine **necesita licencia de pago** (19$/mes?) |
 | [HDRi Haven](https://hdri-haven.com/) | `7` | CC0 | ~700 | No | **Sí** | No | Interesantes HDRi |
 | [Material Maker Assets](https://www.materialmaker.org/materials) | `6` | CC-BY, CC0 | ~1000 | No | Sí | Parecido | Materiales procedurales para Material Makers |
