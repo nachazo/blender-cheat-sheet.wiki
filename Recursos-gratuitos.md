@@ -501,7 +501,8 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
 * **Instant Meshes**: https://github.com/wjakob/instant-meshes - *Aplicación de retopología de mallas en quads, para optimizar modelos.*
-* **MeshLab**: https://www.meshlab.net - *Aplicación para gestión, procesdo y limpiado de mallas y modelados*
+* **MeshLab**: https://www.meshlab.net - *Aplicación para gestión, procesdo y limpiado de mallas y modelados.*
+* **InstaLOD**: https://instalod.com/licensing/?pioneer=true - *Optimización de assets y procesado de fotogrametría (gratis menos 100.000$)*
 
 &nbsp;
 
