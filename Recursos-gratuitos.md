@@ -140,6 +140,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [RePrimitive](https://github.com/eXzacT/RePrimitive): Permite volver a cambiar las características de objetos primitivos (cilindros, esferas, toros, cajas...) en cualquier momento (loops, tamaños, etc).
  - ⭐️ [Mio3 UV](https://extensions.blender.org/add-ons/mio3-uv/): Más opciones para UV unwrapping: alinear, ajustar, girar zonas...
  - [Easy Blend Normals](https://superhivemarket.com/products/easy-blend-normals): Fusiona suavemente dos objetos, eliminando discontinuidades de superficie.
+ - [Simply Loopy](https://superhivemarket.com/products/simply-loopy): Complemento que simplifica la malla de un objeto, eliminando bucles y aristas innecesarios (optimiza el modelado).
 </details>
 &nbsp;
 
