@@ -14,6 +14,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [Poly Haven](https://polyhaven.com/) | `7` | CC0 | ~420 | No | Sí⭐️ | No | [Add-on no oficial](https://github.com/strike-digital/asset_bridge) (*Asset Bridge*) |
 | [MaterialX Library AMD](https://matlib.gpuopen.com) | `7` | MIT (Dominio público) | ~450 | No | No | No | - |
 | [3dassets.one](https://3dassets.one) | `7` | Meta buscador | ~ | **Sí** | Sí | Sí | Meta buscador |
+| [PBRPX](https://pbrpx.com/) | `7` | CC0 | ~600 | Sí | No | No | Y además 200 assets |
 | [sharetextures](https://www.sharetextures.com/) | `7` | CC0 | ~1.475 | No (pocos) | No | No | - |
 | [cgbookcase.com](https://www.cgbookcase.com) | `7` | CC0 | ~530 | No  | No | No | - |
 | [TextureCan](https://www.texturecan.com) | `7` | CC0 | ~600 | No  | No | Sí | - |
