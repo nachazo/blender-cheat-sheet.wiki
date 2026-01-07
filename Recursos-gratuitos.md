@@ -471,7 +471,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Polycam**: https://poly.cam - *Herramientas IA online para generar modelos 3D simples, capturas 3D y trabajo con texturas.* 
 * **lumalabs**: https://lumalabs.ai - *Herramientas IA online para generar modelos 3D simples o capturas escenas con Gaussian Splating.*
 * **3dpresso**: https://3dpresso.ai - *Herramienta IA para generar modelo 3D desde imagenes de video.*
-* **3DGS Render**: https://blendermarket.com/products/3dgs-render-by-kiri-engine - *Addon para trabajar e importar archivos/capturas Gaussian Splating.*
+* **3DGS Render**: https://github.com/Kiri-Innovation/3dgs-render-blender-addon - *Addon para trabajar e importar archivos/capturas Gaussian Splating. Uso con [SkySplat](https://github.com/kyjohnso/skysplat_blender) y [COLMAP](https://github.com/colmap/colmap): [Video](https://www.youtube.com/watch?v=iO48fxcsAys).*
   
 &nbsp;
 
