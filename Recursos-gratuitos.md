@@ -519,7 +519,7 @@ Listado de recursos gratuitos para Blender y 3D.
  
 &nbsp;
 
-### ● Librerías de imagenes gratuitas
+### ● Librerías de imagenes y recursos gratuitos
 
 Para fondos, cielos, imagenes de referencia u otros.
 
@@ -527,6 +527,7 @@ Para fondos, cielos, imagenes de referencia u otros.
 * https://pixabay.com/images/search
 * https://dareful.com
 * https://resourceboy.com/textures - **También texturas, pinceles, decals, etc**.
+* https://opengameart.org - Muchos recursos de todo tipo orientado a juegos (sonidos, etc). También texturas.
 
 &nbsp;
 
