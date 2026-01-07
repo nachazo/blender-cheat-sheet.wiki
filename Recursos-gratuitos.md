@@ -526,6 +526,7 @@ Para fondos, cielos, imagenes de referencia u otros.
 * https://unsplash.com
 * https://pixabay.com/images/search
 * https://dareful.com
+* https://resourceboy.com/textures - **También texturas, pinceles, decals, etc**.
 
 &nbsp;
 
