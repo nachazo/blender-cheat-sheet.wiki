@@ -528,6 +528,7 @@ Para fondos, cielos, imagenes de referencia u otros.
 * https://dareful.com
 * https://resourceboy.com/textures - **También texturas, pinceles, decals, etc**.
 * https://opengameart.org - Muchos recursos de todo tipo orientado a juegos (sonidos, etc). También texturas.
+* https://www.texturemax.com - Texturas, pero más como decals, no están preparadas para 3D.
 
 &nbsp;
 
