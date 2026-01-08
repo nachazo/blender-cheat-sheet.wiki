@@ -24,6 +24,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [Material Maker Assets](https://www.materialmaker.org/materials) | `6` | CC-BY, CC0 | ~1000 | No | Sí | Parecido | Materiales procedurales para Material Makers |
 | [2G Academy](https://www.2gacademy.net/resources?Category=All) | `6` | Gratis, sí comercial | ~100 | Sí | Sí⭐️ | No | Buenos HDRi limpios |
 | [SketchupTextureClub](https://www.sketchuptextureclub.com/textures/free-pbr-textures) | `6` | Royalty free | 55 free | Sí | No | No | Más algunos modelos arquitectura, packs 🌳 y fondos png |
+| [Everytexture](https://everytexture.com/) | `6` | Gratis, sí uso comercial | ~2500 | No | No | No | - |
 | [HDRMaps](https://hdrmaps.com/freebies/) | `6` | CC-BY | ~200 | No | **Sí** | No | Interesantes HDRi Tiene add-on |
 | [LotPixel](https://www.lotpixel.com) | `6` | Parte gratis, sí uso comercial | ~1.300 free | No (ninguno gratis) | No | No | - |
 | [PatternPanda](https://patternpanda.org) | `6` | CC-BY | ~200 | No | Sí | No | Además unos pocos pinceles/scratches |
