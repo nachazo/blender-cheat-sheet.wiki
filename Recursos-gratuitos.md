@@ -26,6 +26,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [SketchupTextureClub](https://www.sketchuptextureclub.com/textures/free-pbr-textures) | `6` | Royalty free | 55 free | Sí | No | No | Más algunos modelos arquitectura, packs 🌳 y fondos png |
 | [HDRMaps](https://hdrmaps.com/freebies/) | `6` | CC-BY | ~200 | No | **Sí** | No | Interesantes HDRi Tiene add-on |
 | [LotPixel](https://www.lotpixel.com) | `6` | Parte gratis, sí uso comercial | ~1.300 free | No (ninguno gratis) | No | No | - |
+| [PatternPanda](https://patternpanda.org) | `6` | CC-BY | ~200 | No | Sí | No | Además unos pocos pinceles/scratches |
 | [PBR Materials](https://pbrmaterials.com/) | `6` | CC0 | ~200 free | No | No | No | - |
 | [CGAxis](https://cgaxis.com/all-access/?ep-tax-assets=7273) | `6` | Royalty free | ~100 free | No | No | Sí | Parte gratis pequeña |
 | [CGMood](https://cgmood.com) | `6` | Gratis, no especifica uso comerical | ~320 free | Sí | No | No | Principalmente arquitectura |
