@@ -504,6 +504,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Tripo.ai**: https://www.tripo3d.ai - *Herramienta IA online para generar modelos 3D desde imagen. También para ejecutar desde tu equipo [[open source 1](https://github.com/VAST-AI-Research/TripoSG), [open source 2](https://github.com/VAST-AI-Research/TripoSF), [video](https://www.youtube.com/watch?v=kYB7N9HSzwA)].*
 * **Hitem3D**: https://www.hitem3d.ai - *Otra herramienta para generar modelado 3D desde imagen.*
 * **VizMaker**: https://vizmaker.vizacademy.co.uk - *Herramienta para usar varios modelos de generación de imagen y conversión a 3D, usando tipo nodos.*
+* **Modddif**: https://www.modddif.com - *Crea texturas, refina modelos 3D etc - herramientas varias de IA.*
 
 &nbsp;
 
