@@ -55,7 +55,7 @@ Listado de recursos gratuitos para Blender y 3D.
   * *Aplicación **gratuita** que facilita la conversión de imágenes en mapas de texturas y materiales PBR (Physically Based Rendering) para su uso en entornos 3D.*
 
 * **Quixel Mixer**: https://quixel.com/mixer
-  * *Herramienta de edición de materiales y texturas que permite a los usuarios crear y personalizar materiales fotorealistas de manera intuitiva. De Epic Games (Unreal Engine). La **licencia** de SUS materiales es la misma que Megascans, si no los usas, es **gratis**.*
+  * *Herramienta de edición de materiales y texturas que permite a los usuarios crear y personalizar materiales fotorealistas de manera intuitiva. De Epic Games (Unreal Engine). La **licencia** de SUS materiales es la misma que Megascans, si no los usas, es **gratis**. Descontinúan su desarrollo, pero puede bajarse y usarse (con su librería de materiales) la última versión de 2023. Entra con tu cuenta en: https://quixel.com/account y descarga.*
 
 * **Material Maker**: https://www.materialmaker.org/
   * *Herramienta simple y gratis para crear materiales y texturas con nodos.*
