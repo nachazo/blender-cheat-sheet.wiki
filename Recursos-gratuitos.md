@@ -150,6 +150,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Easy Blend Normals](https://superhivemarket.com/products/easy-blend-normals): Fusiona suavemente dos objetos, eliminando discontinuidades de superficie.
  - [Simply Loopy](https://superhivemarket.com/products/simply-loopy): Complemento que simplifica la malla de un objeto, eliminando bucles y aristas innecesarios (optimiza el modelado).
  - ⭐️ [Kushiro Tools](https://superhivemarket.com/products/kushiro-tools): Muchas herramientas de modelado: atachear y mover caras, cortes, loops, triangulación, equilibrar tamaño de caras, etc etc.
+ - [Mesh Wrap](https://superhivemarket.com/products/mesh-wrap-by-kiri-engine): A veces Shrinkwrap da muchos problemas adaptando geometrías, sobretodo para entornos. Este addon lo solventa.
 </details>
 &nbsp;
 
