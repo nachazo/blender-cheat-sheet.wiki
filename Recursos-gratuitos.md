@@ -151,6 +151,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Simply Loopy](https://superhivemarket.com/products/simply-loopy): Complemento que simplifica la malla de un objeto, eliminando bucles y aristas innecesarios (optimiza el modelado).
  - ⭐️ [Kushiro Tools](https://superhivemarket.com/products/kushiro-tools): Muchas herramientas de modelado: atachear y mover caras, cortes, loops, triangulación, equilibrar tamaño de caras, etc etc.
  - [Mesh Wrap](https://superhivemarket.com/products/mesh-wrap-by-kiri-engine): A veces Shrinkwrap da muchos problemas adaptando geometrías, sobretodo para entornos y terrenos. Este addon lo solventa.
+ - [Export Helper Pro](https://michaelbridges.gumroad.com/l/ExportHelperPro): Facilita la exportación de modelos para engines, etc.
 </details>
 &nbsp;
 
@@ -449,6 +450,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Free Welder Objects](https://blender-addons.gumroad.com/l/free_welder_generator): "Mezcla" objetos de forma "natural" añadiendo un efecto de reborde en las uniones.
  - [MACHIN3tools](https://github.com/nessaki/MACHIN3tools): Paquete de herramientas para modelado avanzado en más detalle (versión 2021 gratis, [info de pago](https://machin3.gumroad.com/l/MACHIN3tools)).
  - [Parallax Occlusion Nodesetup](https://mrrolord.gumroad.com/l/BlenderPOM): Otra forma de generar geometria con displacement y normals.
+ - ⭐️ [Parallax Node](https://extensions.blender.org/add-ons/parallax-node/): Otra forma de generar geometria con displacement y normals (parece mejor que la anterior).
  - [Image Trace Generator](https://blendermarket.com/products/free-addon---trace-generator-from-image/): Convierte imagenes 2D a 3D, con algunas pocas opciones (más bien líneas, una especie de solidify).
 
 &nbsp;
