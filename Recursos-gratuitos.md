@@ -105,6 +105,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [RenderHub](https://www.renderhub.com/free-3d-models) | `5` | Gratis, NO uso comercial | ~? | Personajes |
 | [Freepik](https://www.freepik.com/3d-models) | `5` | Gratis, sí uso comercial | ~? | Arquitectura |
 | [3D Warehouse](https://3dwarehouse.sketchup.com) | `4` | Varias | ~? | Sobretodo arquitectura |
+| [Chaos Cosmos V-Ray](https://cosmos.chaos.com) | `?` | Gratis, uso comercial| ~? | Usa V-Ray Community Edition Free |
 
 &nbsp;
 
