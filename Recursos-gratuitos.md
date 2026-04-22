@@ -68,6 +68,9 @@ Listado de recursos gratuitos para Blender y 3D.
 
 * **xNormal**: https://xnormal.net
   * *Aplicación gratis para bakear mapas de texturas (como normal maps o ambient occlusion).*
+
+* **Ministry of Flat**: https://www.quelsolaar.com/ministry_of_flat
+  * *Aplicación gratis con un algoritmo diferente para hacer mapeos UV supuestamente mejores y más lógicos.*
  
 * Alternativas gratuitas _open source_ a Photoshop para edición de imagen (también texturas): [Krita](https://krita.org/es) (+[AI Diffusion](https://github.com/Acly/krita-ai-diffusion)), [GIMP](https://www.gimp.org), [paint.net](https://www.getpaint.net), [Inkscape](https://inkscape.org/es/)
 
