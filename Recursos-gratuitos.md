@@ -93,6 +93,7 @@ Listado de recursos gratuitos para Blender y 3D.
 | [Free3D](https://free3d.com/3d-models/) | `7` | Varias, hay free | ~10.000 | - |
 | [MyMiniFactory](https://www.myminifactory.com) | `7` | Varias, CC-BY, no comercial, de pago, etc | ~? | Sobretodo impresión 3D de juegos de mesa |
 | [3DExport](https://es.3dexport.com/free-3d-models) | `7` | Gratis, royalty free | ~13.000 | De todo un poco |
+| [Chaos Cosmos V-Ray](https://cosmos.chaos.com) | `6,5` | Gratis, uso comercial| ~8.000 | Usa V-Ray Community Edition Free |
 | [Amazon Berkeley Objects (ABO)](https://amazon-berkeley-objects.s3.amazonaws.com) | `6` | CC-BY 4.0 | ~8.000 | Interiores, pack único 160 GB. [Add-on de pago](https://superhivemarket.com/products/abo-connect-access-8000-free-high-quality-3d-models) |
 | [Maxtree Plant Vol 60](https://maxtree.org/products/plant-models-vol-60/) | `6` | Gratis, sí uso comercial | ~20 | 🌳 Pack de plantas/árboles de buena calidad |
 | [iMeshh](https://shop.imeshh.com/product-category/free-products/) | `6` | Gratis, royalty free | ~140 | Sobretodo para interiores |
@@ -105,7 +106,6 @@ Listado de recursos gratuitos para Blender y 3D.
 | [RenderHub](https://www.renderhub.com/free-3d-models) | `5` | Gratis, NO uso comercial | ~? | Personajes |
 | [Freepik](https://www.freepik.com/3d-models) | `5` | Gratis, sí uso comercial | ~? | Arquitectura |
 | [3D Warehouse](https://3dwarehouse.sketchup.com) | `4` | Varias | ~? | Sobretodo arquitectura |
-| [Chaos Cosmos V-Ray](https://cosmos.chaos.com) | `?` | Gratis, uso comercial| ~? | Usa V-Ray Community Edition Free |
 
 &nbsp;
 
