@@ -156,6 +156,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ [Kushiro Tools](https://superhivemarket.com/products/kushiro-tools): Muchas herramientas de modelado: atachear y mover caras, cortes, loops, triangulación, equilibrar tamaño de caras, etc etc.
  - [Mesh Wrap](https://superhivemarket.com/products/mesh-wrap-by-kiri-engine): A veces Shrinkwrap da muchos problemas adaptando geometrías, sobretodo para entornos y terrenos. Este addon lo solventa.
  - [Export Helper Pro](https://michaelbridges.gumroad.com/l/ExportHelperPro): Facilita la exportación de modelos para engines, etc.
+ - ⭐️ [3D Print Toolbox](https://extensions.blender.org/add-ons/print3d-toolbox): Herramienta para corregir y mejorar la malla/geometría de un objeto de forma rápida y sencilla.
 </details>
 &nbsp;
 
