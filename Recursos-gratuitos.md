@@ -512,7 +512,8 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Hitem3D**: https://www.hitem3d.ai - *Otra herramienta para generar modelado 3D desde imagen.*
 * **VizMaker**: https://vizmaker.vizacademy.co.uk - *Herramienta para usar varios modelos de generación de imagen y conversión a 3D, usando tipo nodos.*
 * **Modddif**: https://www.modddif.com - *Crea texturas, refina modelos 3D etc - herramientas varias de IA.*
-* **TRELLIS.2**: https://huggingface.co/spaces/microsoft/TRELLIS.2 - *IA de Microsoft (2026) para convertir de imagen a 3D. Demo, pero enlace al modelo ahí.*
+* **TRELLIS.2**: https://huggingface.co/spaces/microsoft/TRELLIS.2 - *IA de Microsoft (2026) para convertir de imagen a 3D. Demo, pero enlace al modelo ahí. [Proceso en video en local](https://www.youtube.com/watch?v=FuFm8zBHDWI).*
+* **Kimodo**: https://www.youtube.com/watch?v=nNmeuvew8LY - *Proceso para crear animaciones con IA en local como [Kimodo](https://research.nvidia.com/labs/sil/projects/kimodo/) + [Mixamo](https://www.mixamo.com/) + [Rokoko](https://www.rokoko.com/integrations/blender) (addon gratis).*
 
 &nbsp;
 
