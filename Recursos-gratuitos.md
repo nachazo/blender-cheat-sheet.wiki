@@ -377,7 +377,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - ⭐️ *Rigify*: Rigs rápidos y automáticos.
  - [BoneDynamics Free](https://morelewd.gumroad.com/l/LhbhP): Mejora movimientos en bones.
  - [mixamo](https://www.adobe.com/products/substance3d/plugins/mixamo-in-blender.html): En un click, genera IK control rig y permite importar animaciones (de Adobe).
- - [Mesh2Motion](https://github.com/scottpetrovic/mesh2motion-app): Similar a mixamo pero open source (genera IK control rig y añade un nº de animaciones, menor pero deja listo el modelo para otras animaciones).
+ - [Mesh2Motion](https://github.com/scottpetrovic/mesh2motion-app): Similar a mixamo pero open source (genera IK control rig y añade un nº de animaciones, menor pero deja listo el modelo para otras animaciones). Vía web: https://mesh2motion.org
  - [Plask](https://plask.ai/): Software que con IA convierte un video real a animación. Versión free con límite de tiempo.
  - [BlenRig](https://blendermarket.com/products/blenrig): Mejoras en rigging.
  - [Rig Creator](https://blenderaddons.store/b/rig-creator): Alternativa gratuita a Auto Rig Pro (genera bones con Def, FK, Fingers, y IK generators).
