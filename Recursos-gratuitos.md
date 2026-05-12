@@ -500,6 +500,8 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Marigold-LCM Depth Estimation**: https://huggingface.co/spaces/prs-eth/marigold-lcm - *Genera el displacement de una imagen con IA.*
 * **Toggle3D**: https://toggle3d.com/ai - *Distintas herramientas online de IA para generar materiales PBR.* [De momento no disponible en España]
 * **digimans.ai**: https://textures.digimans.ai - *De forma simple y rápida, convierte una foto de textura PBR, pero se descarga en calidad muy baja.*
+* **Ubisoft Chord**: https://ubisoft-laforge.github.io/world/chord - *Modelo de IA para generar texturas y materiales PBR. [Como usarlo en ConfyUI](https://www.youtube.com/watch?v=K1ca0NaH5AA).*
+* **Patina AI**: https://patinaai.org - *IA para generar texturas y material PBR completo. Incluso desde una foto normal. Basado en Chord. [Servicio para usarla de pago](https://fal.ai/models/fal-ai/patina) - [En local?](https://github.com/lovisdotio/fal-texture-pbr-generator).*
 
 &nbsp;
 
