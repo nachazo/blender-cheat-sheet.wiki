@@ -436,6 +436,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Painterly Planes](https://blenderaddons.store/b/1gFPe): Aplica un efecto de pintura acrílica artística a los objetos.
  - [Image 2 Mesh](https://www.youtube.com/watch?v=cXnETy9wHp4): Genera geometría desde imagenes.
  - [RetopoFlow](https://github.com/CGCookie/retopoflow): Repotología (optimización de modelos) para Blender.
+ - [AutoRemesher](https://github.com/huxingyi/autoremesher): Repotología (optimización de modelos), tanto como aplicación de externa [como desde add-on](https://github.com/adriflex/autoremesher-blender-bridge) ([video](https://www.youtube.com/watch?v=SEj2ws5XAtQ)).
  - [Analyze Mesh](https://blendermarket.com/products/analyse-mesh): Chequea la retopología de un modelo (permite elegir por rangos de vértices, etc).
  - [JRemesh Tools](https://github.com/jayanam/jremesh-tools): Wrapper para la aplicación de repotología con [Instant Meshes](https://github.com/wjakob/instant-meshes).
  - [QRemeshify](https://github.com/ksami/QRemeshify): Sencillo para hacer retopología ([video](https://www.youtube.com/watch?v=pCEzOkmrAck)).
