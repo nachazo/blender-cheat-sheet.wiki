@@ -228,6 +228,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [MakeHuman MPFB](http://www.makehumancommunity.org/): Aplicación gratuita con integración en Blender para hacer modelados humanoides de calidad media ([en Blender Extensions](https://extensions.blender.org/add-ons/mpfb/)).
  - [MB-Lab](https://github.com/animate1978/MB-Lab/): Creación de modelos humanoides ([archivo](https://web.archive.org/web/20240418233318/https://mb-lab-community.github.io/MB-Lab.github.io/)).
  - [Daz3D](https://www.daz3d.com/): Software de terceros para crear personajes. Permite exportar e importar a Blender.
+ - [GNM Head Importer](https://nathandickson365.gumroad.com/l/GNMImporter): Add-on para utilizar el proyecto de Google GNM para crear cabezas de personajes (esperando a que mejore en capacidades en el futuro).
  - [Tiny Eye](https://tinynocky.gumroad.com/l/tinyeye): Generador procedural de ojos (con Geometry Nodes).
  - [Home Builder 3](https://creativedesigner3d.com/2023/03/03/home-builder-3/): Herramienta de arquitectura para diseño de interiores de viviendas.
 
