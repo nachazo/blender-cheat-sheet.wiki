@@ -199,6 +199,7 @@ Listado de recursos gratuitos para Blender y 3D.
  - [Procedural Coating Effect](https://maroc777772.gumroad.com/l/Procedural-Coating-Effect): Efecto procedural para recubir un objeto (con aspecto líquido, semi sólido, etc).
  - [Noise Nodes](https://extensions.blender.org/add-ons/noise-nodes/): Añade más tipos de nodos de ruido para texturas procedurales o utilizar en la opción de Shading.
  - [Jinny](https://connect.clo-set.com/jinny): Aplicación de terceros para añadir y generar ropa a modelos ([video](https://www.youtube.com/watch?v=KFu3Z6re-Os)).
+ - [Sci-Fi Panel Generator](https://maroc777772.gumroad.com/l/apmkh): Generador mediante Geometry Nodes para crear paneles futuristas de estilo sci-fi sencillo y rápido.
 
 &nbsp;
  
