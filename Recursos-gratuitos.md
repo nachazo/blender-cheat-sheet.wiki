@@ -546,6 +546,10 @@ Listado de recursos gratuitos para Blender y 3D.
  
 &nbsp;
 
+* **ByHand**: https://truongcgartist.gumroad.com/l/byhand - *Herramienta totalmente gratuita de esculpido ([vista general](https://www.youtube.com/watch?v=5NzA9Ug8VGc)).*
+
+&nbsp;
+
 ### ● Librerías de imagenes y recursos gratuitos
 
 Para fondos, cielos, imagenes de referencia u otros.
