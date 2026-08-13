@@ -546,7 +546,8 @@ Listado de recursos gratuitos para Blender y 3D.
  
 &nbsp;
 
-* **ByHand**: https://truongcgartist.gumroad.com/l/byhand - *Herramienta totalmente gratuita de esculpido ([vista general](https://www.youtube.com/watch?v=5NzA9Ug8VGc)).*
+* **ByHand**: https://truongcgartist.gumroad.com/l/byhand - *Herramienta totalmente gratuita de esculpido ([resumen de uso](https://www.youtube.com/watch?v=5NzA9Ug8VGc)).*
+* **Textract **: https://github.com/simonsanchezart/textract - *Herramienta gratuita que facailita generar texturas (solo albedo-color) desde una foto, perspectiva, cortes, etc ([resumen de uso](https://www.youtube.com/watch?v=5NzA9Ug8VGc)).*
 
 &nbsp;
 
