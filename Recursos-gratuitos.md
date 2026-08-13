@@ -303,6 +303,7 @@ Listado de recursos gratuitos para Blender y 3D.
   - [Cloud Shader](https://advladart.gumroad.com/l/dmnvv): Para generar nubes.
   - ⭐️ [Cloud Generator](https://maroc777772.gumroad.com/l/Cloud-Generator-V2): Genera nubes a partir de un objeto.
   - [VDB Clouds](https://blendermarket.com/products/vdb-clouds-100-pack): Seis nubes gratuitas en formato VDB.
+  - [Procedural Clouds Shader](https://thomasmarcoscom.gumroad.com/l/procedural-clouds-shader-lite): Otro generador procedural de nubes gratuito y fácil de usar.
 
 &nbsp;
 
@@ -548,12 +549,14 @@ Listado de recursos gratuitos para Blender y 3D.
 &nbsp;
 
 * **ByHand**: https://truongcgartist.gumroad.com/l/byhand - *Herramienta totalmente gratuita de esculpido ([resumen de uso](https://www.youtube.com/watch?v=5NzA9Ug8VGc)).*
-* **Textract **: https://github.com/simonsanchezart/textract - *Herramienta gratuita que facailita generar texturas (solo albedo-color) desde una foto, perspectiva, cortes, etc ([resumen de uso](https://www.youtube.com/watch?v=5NzA9Ug8VGc)).*
+* **Textract**: https://github.com/simonsanchezart/textract - *Herramienta gratuita que facailita generar texturas (solo albedo-color) desde una foto, perspectiva, cortes, etc ([resumen de uso](https://www.youtube.com/watch?v=5NzA9Ug8VGc)).*
 * **Sisir**: https://sisir.sisir-hairtool.workers.dev/ - *Herramienta gratuita para generar pelo y peinados ([resumen de uso](https://www.youtube.com/watch?v=y4E0G0_bDxo)).*
 
 &nbsp;
 
 ### ● Librerías de imagenes y recursos gratuitos
+
+* https://www.blender.org/download/demo-files - Muchos recursos y archivos de prueba gratuitos de la propia Blender.
 
 Para fondos, cielos, imagenes de referencia u otros.
 
