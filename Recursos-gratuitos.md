@@ -548,6 +548,7 @@ Listado de recursos gratuitos para Blender y 3D.
 
 * **ByHand**: https://truongcgartist.gumroad.com/l/byhand - *Herramienta totalmente gratuita de esculpido ([resumen de uso](https://www.youtube.com/watch?v=5NzA9Ug8VGc)).*
 * **Textract **: https://github.com/simonsanchezart/textract - *Herramienta gratuita que facailita generar texturas (solo albedo-color) desde una foto, perspectiva, cortes, etc ([resumen de uso](https://www.youtube.com/watch?v=5NzA9Ug8VGc)).*
+* **Sisir**: https://sisir.sisir-hairtool.workers.dev/ - *Herramienta gratuita para generar pelo y peinados ([resumen de uso](https://www.youtube.com/watch?v=y4E0G0_bDxo)).*
 
 &nbsp;
 
@@ -562,6 +563,7 @@ Para fondos, cielos, imagenes de referencia u otros.
 * https://opengameart.org - Muchos recursos de todo tipo orientado a juegos (sonidos, etc). También texturas.
 * https://www.texturemax.com - Texturas, pero más como decals, no están preparadas para PBR 3D.
 * https://texturelabs.org - Idem.
+* https://artistreferencephotos.com
 
 &nbsp;
 
