@@ -71,6 +71,9 @@ Listado de recursos gratuitos para Blender y 3D.
 
 * **Ministry of Flat**: https://www.quelsolaar.com/ministry_of_flat
   * *Aplicación gratis con un algoritmo diferente para hacer mapeos UV supuestamente mejores y más lógicos.*
+
+* **Polydex **: https://www.poliigon.com/polydex
+  * *Aplicación gratis para ordenar y gestionar texturas y assets en tu disco duro y online y usarlas directamente en Blender ([video](https://www.youtube.com/watch?v=hqo4izm0-V4)).*
  
 * Alternativas gratuitas _open source_ a Photoshop para edición de imagen (también texturas): [Krita](https://krita.org/es) (+[AI Diffusion](https://github.com/Acly/krita-ai-diffusion)), [GIMP](https://www.gimp.org), [paint.net](https://www.getpaint.net), [Inkscape](https://inkscape.org/es/)
 
