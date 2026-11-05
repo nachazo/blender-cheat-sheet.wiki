@@ -70,7 +70,7 @@ Listado de recursos gratuitos para Blender y 3D.
   * *Aplicación gratis para bakear mapas de texturas (como normal maps o ambient occlusion).*
 
 * **UVgami**: https://uvgami.com/
-  * *Aplicación open source con un algoritmo diferente para hacer mapeos UV supuestamente mejores y más lógicos. También tiene add-on de Blender.*
+  * *Aplicación open source con un algoritmo diferente para hacer mapeos UV supuestamente mejores y más lógicos. Deja gestionar las líneas de costura. También tiene add-on de Blender ([video](https://www.youtube.com/watch?v=Ntt-am2-wKw)).*
 
 * **Ministry of Flat**: https://www.quelsolaar.com/ministry_of_flat
   * *Aplicación gratis con un algoritmo diferente para hacer mapeos UV supuestamente mejores y más lógicos.*
