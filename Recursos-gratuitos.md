@@ -532,6 +532,7 @@ Listado de recursos gratuitos para Blender y 3D.
 * **Kimodo**: https://www.youtube.com/watch?v=nNmeuvew8LY - *Proceso para crear animaciones con IA en local como [Kimodo](https://research.nvidia.com/labs/sil/projects/kimodo/) + [Mixamo](https://www.mixamo.com/) + [Rokoko](https://www.rokoko.com/integrations/blender) (addon gratis).*
 * **3D Gen Studio**: https://www.3dgenstudio.com - *Otro set de herramientas con IA para generar 3D, UV unwrapping o edición de texturas. Gratis y local.*
 * **Modly**: https://github.com/lightningpixel/modly - *Aplicación local que permite usar varios modelos de IA (Hunyuan3D, Trellis, etc) para convertir de imagen a 3D.*
+* **RGB MoCap**: https://github.com/toyxyz/toyxyz_RGBMocap - *Aplicación para que usando varias opciones de modelos de IA puedas hacer buen motion capture simplemente un video de calidad normal o baja, solo de cuerpo parece ser.*
 
 &nbsp;
 
