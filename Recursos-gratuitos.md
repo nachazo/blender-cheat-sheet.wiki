@@ -515,7 +515,8 @@ Listado de recursos gratuitos para Blender y 3D.
 * **digimans.ai**: https://textures.digimans.ai - *De forma simple y rápida, convierte una foto de textura PBR, pero se descarga en calidad muy baja.*
 * **Ubisoft Chord**: https://ubisoft-laforge.github.io/world/chord - *Modelo de IA para generar texturas y materiales PBR. [Como usarlo en ConfyUI](https://www.youtube.com/watch?v=K1ca0NaH5AA).*
 * **Patina AI**: https://patinaai.org - *IA para generar texturas y material PBR completo. Incluso desde una foto normal. Basado en Chord. [Servicio para usarla de pago](https://fal.ai/models/fal-ai/patina) - [En local?](https://github.com/lovisdotio/fal-texture-pbr-generator).*
-* **Zero Texture** (addon Comfy UI): https://esperandoelrender.com/zero-texture/ - *Usando COmfy IU, addon completo para generar texturas PBR con IA en local [video](https://www.youtube.com/watch?v=GarLdQflXvQ).*
+* **Zero Texture** (addon Comfy UI): https://esperandoelrender.com/zero-texture/ - *Usando Comfy IU, addon completo para generar texturas PBR con IA en local [video](https://www.youtube.com/watch?v=GarLdQflXvQ).*
+* **Comfy Tatami**: https://comfy.org/comfy-tatami/ - *De los propios autores de Comfy, modelo para generar texturas PBR desde imagen o texto (también seamless, etc). Se puede usar fácil desde Comy Desktop.*
 
 &nbsp;
 
